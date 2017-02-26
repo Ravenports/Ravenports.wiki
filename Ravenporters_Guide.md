@@ -5,7 +5,7 @@
 1. [Introduction](Chapter-1)
 1. [Making a new port](Chapter-2)
 1. [Specification](Chapter-3)
-1. Descriptions
+1. [Descriptions](Chapter-4)
 1. Distinfo file
 1. Manifests
 1. Files and Patches
