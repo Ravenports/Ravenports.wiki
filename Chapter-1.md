@@ -1,6 +1,4 @@
-# Chapter 1.
-
-## Introduction
+# Introduction
 
 Ravenports is cross-platform third-party software and package repository builder.  Unlike previous package projects, Ravenports is not anchored to any platform.  If Ravenports advertises support for an operating system, all initial packages and updates are tested against that system (unless the package specifically marks that system as unsupported, of course). 
 
