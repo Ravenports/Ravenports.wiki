@@ -10,5 +10,5 @@ Many ports, especially those that map to a language repository, such as CPAN or 
 
 The ports will be updated en-masse on a regular interval (e.g. every 2-4 weeks on a specific day) and will feature the latest version.  These are free for use by whomever finds them useful.  Older versions of the ports may be available on a commercial basis for companies with specific requirements beyond the scope of a FOSS project. 
 
-| [home](Ravenporters_Guide) | Next Chapter: [Making a New Port](../Chapter-2)  |
+| [home](Ravenporters_Guide) | Next Chapter: [Making a New Port](../wiki/Chapter-2)  |
 | ----- | -----:|
