@@ -29,6 +29,7 @@ Similarly to Make, variables can be manipulated upon expansion although the opti
 * Head, **:H** (keep all but last delimiter + field)
 * Tail, **:T** (keep only last field)
 * Remove suffix, **:R** (equivalent to :DL=.:H)
+* Keep suffix, **:E** (equivalent to :DL=.:T)
 
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
