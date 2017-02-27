@@ -46,3 +46,17 @@
 |x11_servers            | X-Windows servers |
 |x11_toolkits           | X-Windows development tools |
 |x11_wm                 | X-Windows windows managers |
+
+| Computer language subcategories |
+| :------------------------------ |
+|ada |
+|c++ |
+|csharp |
+|java |
+|javascript |
+|lisp |
+|perl |
+|php |
+|python |
+|ruby |
+|scheme |
