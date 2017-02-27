@@ -140,7 +140,7 @@ One buildsheet can contain instructions to build multiple variations of the port
 ```
 VARIANTS=               standard lite
 ```
-Requirements: list, optional, first item must be "standard" if defined, 15-character limit.
+Requirements: list, requires at least one item, first item must be "standard", 15-character limit.
 
 ### SDESC
 
