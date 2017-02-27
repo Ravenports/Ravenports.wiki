@@ -30,7 +30,7 @@ An error will be raised if:
 * A tab character is present anywhere in a comment.
 * A "blank" line contains spaces or tabs.
 
-As a general rule, trailing whitespace or spaces followed by tabs will always be flags as a fatal style error.
+As a general rule, trailing whitespace or spaces followed by tabs will always be flagged as fatal style errors.
 
 ### Custom variable definition
 
