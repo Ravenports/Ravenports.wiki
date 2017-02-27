@@ -110,5 +110,15 @@ EPOCH=                  1
 ```
 Requirements: single, optional (defaults to "0")
 
+### KEYWORDS
+
+The keywords are used for search and classification purposes.  They play no role in the actual building of the package, although they will appear in the package manifest as "categories".  The full list is found in [Appendix A. Keywords](Keywords).  Many are identical to categories found in the FreeBSD Ports Collection and pkgsrc.
+
+At least one keyword must be defined, but multiple may be used in order to improve user searches.  There is no priority in order, so alphabetize the list.  Two tabs must precede the definition.
+```
+KEYWORDS=               editors java
+```
+Requirements: list, requires at least one item
+
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
