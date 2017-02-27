@@ -137,8 +137,8 @@ In additional to the full length package description provided by separate [Descr
 * Must not start with an indefinite article (e.g. A, An)
 * Must not end in a period
 ```
-SDESC[standard]=        Joe's own Editor
-SDESC[lite]=            Joe's own Editor without spellcheck
+SDESC[standard]=        Joe's Own Editor
+SDESC[lite]=            Joe's Own Editor without spellcheck
 ```
 Requirements: String, Mandatory, one per variant, meets enforceable guidelines listed above
 
