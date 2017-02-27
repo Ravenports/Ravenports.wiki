@@ -1,3 +1,6 @@
+The specification requires at least one keyword be defined.
+There are no limits; use as many as is applicable (within reason).
+
 | Keyword      | Description  |
 | -------------| :------------|
 |accessibility          | Targeted at disabled users |
@@ -60,3 +63,17 @@
 |python |
 |ruby |
 |scheme |
+
+| Language/Region specific categories |
+| :---------------------------------- |
+| Arabic |
+| Chinese |
+| French |
+| German |
+| Italian |
+| Japanese |
+| Korean |
+| Portuguese |
+| Russian |
+| Spanish |
+| Vietnamese |
