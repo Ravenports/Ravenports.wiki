@@ -61,5 +61,31 @@ VERSION=                4.2
 ```
 Requirements: single, mandatory
 
+### REVISION
+
+The REVISION is a monotonically increasing value which is reset to 0 with every increase of VERSION.  The REVISION contributes to the resulting packages identifiers, so a change in REVISION will trigger a rebuild of the package.
+
+The REVISION must be increased each time a change is made to the port that changes the generated packages in any way.  That includes changes that only affect packages built with non-default options.
+
+Examples of when REVISION must be bumped:
+* Addition of patches to correct security vulnerabilities, bugs, or to add new functionality to the port.
+* Changes to the specification that enable or disable compile-time options in the package.
+* Changes in the manifest or the install-time behavior of the package. For example, a change to a script which generates initial data for the package, like ssh(1) host keys.
+* changes to the port distfile which have significant functional differences. For example, changes to the distfile requiring a correction to distinfo with no corresponding change to VERSION, where a diff -ru of the old and new versions shows non-trivial changes to the code.
+* Version bump of a port's shared library dependency (in this case, someone trying to install the old package after installing a newer version of the dependency will fail since it will look for the old libfoo.x instead of libfoo.(x+1)).
+
+Examples of changes which do not require a REVISION bump:
+* Non-functional changes to the specification (e.g. the changing or addition of comments)
+* Changes to DL_SITES or other functional changes to the port which do not affect the resulting package.
+* Trivial patches to the distfile such as correction of typos, which are not important enough that users of the package have to go to the trouble of upgrading.
+* Build fixes which cause a package to become compilable where it was previously failing. As long as the changes do not introduce any functional change on any other platforms on which the port did previously build. Since REVISION reflects the content of the package, if the package was not previously buildable then there is no need to increase REVISION to mark a change.
+
+A rule of thumb is to decide whether a change committed to a port is something which some people would benefit from having. Either because of an enhancement, fix, or by virtue that the new package will actually work at all. Then weigh that against that fact that it will cause everyone who regularly updates their ports tree to be compelled to update. If yes, REVISION must be bumped.
+
+```
+REVISION=               1
+```
+Requirements: single, optional (defaults to "0")
+
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
