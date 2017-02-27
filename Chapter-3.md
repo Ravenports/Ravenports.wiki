@@ -6,6 +6,18 @@ The specification provides the technical details about the port and resultant pa
 
 Some components are mandatory, while others provide default values.  Some components must be null or single values while others may be lists.  The definition order and formatting is enforced by the ravenadm tool.
 
+### Comments and blank lines
+
+All lines starting with "#" followed by a space are ignored, as well as all blank lines.
+An error will be raised if:
+* The first character is "#" but is followed by anything other than a space.
+* The comment line exceeds 79 characters.
+* There is trailing whitespace on the comment line.
+* A tab character is present anywhere in a comment.
+* A "blank" line contains spaces or tabs.
+
+As a general rule, trailing whitespace or spaces followed by tabs will always be flags as a fatal style error.
+
 ### Custom variable definition
 
 It is possible to use variable substitution in the specification, similar to how Makefiles handle variables.  Since the ravenadm tool scans the specification in a single pass, these variables must be defined before any other components.  Custom variables are single values, not lists.  Once defined, a variable may be used in the definition of subsequent custom variables.
