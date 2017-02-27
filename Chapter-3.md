@@ -122,11 +122,25 @@ Requirements: list, requires at least one item
 
 ### VARIANTS
 
-One buildsheet can contain instructions to build multiple variations of the port.  A variant is characterized by an immutable set of configured options.  Every port has at least one variant named "standard", which is used when the port has no options or has no option sets defined.  It is only necessary to define VARIANTS when there is more than one.
+One buildsheet can contain instructions to build multiple variations of the port.  A variant is characterized by an immutable set of configured options.  Every port has at least one variant named "standard", which is used when the port has no options or has no option sets defined.  It is only necessary to define VARIANTS when there is more than one.  The variant name is limited to 15 characters.
 ```
 VARIANTS=               standard lite
 ```
-Requirements: list, optional, first item must be "standard" if defined.
+Requirements: list, optional, first item must be "standard" if defined, 15-character limit.
+
+### SDESC
+
+In additional to the full length package description provided by separate [Descriptions](../wiki/Chapter-4) files, a short description must also be provided for each variant.  For each subpackage, the subpackage identifier is appended to the short description to provide uniqueness to each.  Guidelines and requirements:
+* The defined string is limited to 50 characters
+* Does not contain package name or version (redundant)
+* Must start with a capital letter
+* Must not start with an indefinite article (e.g. A, An)
+* Must not end in a period
+```
+SDESC[standard]=        Joe's own Editor
+SDESC[lite]=            Joe's own Editor without spellcheck
+```
+Requirements: String, Mandatory, one per variant, meets enforceable guidelines listed above
 
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
