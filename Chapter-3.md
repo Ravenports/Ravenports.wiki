@@ -31,5 +31,7 @@ Similarly to Make, variables can be manipulated upon expansion although the opti
 * Remove suffix, **:R** (equivalent to :DL=.:H)
 * Keep suffix, **:E** (equivalent to :DL=.:T)
 
+Variables are surrounded with "${" and "}" to expand them, and modifiers are applied sequentially from right to left.
+
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
