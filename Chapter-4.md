@@ -48,6 +48,11 @@ This is the examples subpackage of the <<two-part origin>> port.
 
 **descriptions/desc.complete:**
 ```
-This is the <<two-part origin>> metaport.
+This is the <<two-part origin>> metapackage.
 It pulls in all subpackages of <<two-part origin>>.
 ```
+
+A well-written description is complete enough that users would not have to consult the documentation or visit the website to understand what the software does, how it can be useful, or what particularly nice features it has. Mentioning certain requirements like a graphical toolkit, heavy dependencies, runtime environment, or implementation languages help users decide whether this package will work for them.
+
+The description must be limited to 22 lines.  Each line is limited to a maximum of 75 characters.
+Do not include a web URL.  This is provided in the specification already.
