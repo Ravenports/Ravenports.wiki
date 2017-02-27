@@ -57,5 +57,5 @@ A well-written description is complete enough that users would not have to consu
 The description must be limited to 22 lines.  Each line is limited to a maximum of 75 characters.
 Do not include a web URL.  This is provided in the specification already.
 
-| Previous Chapter: [Specification](../wiki/Chapter-3) | [home](Ravenporters_Guide) | Next Chapter: [??](../wiki/Chapter-5)  |
+| Previous Chapter: [Specification](../wiki/Chapter-3) | [home](Ravenporters_Guide) | Next Chapter: [Distinfo](../wiki/Chapter-5)  |
 | ----- |:-----:| -----:|
