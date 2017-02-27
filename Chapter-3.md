@@ -6,6 +6,20 @@ The specification provides the technical details about the port and resultant pa
 
 Some components are mandatory, while others provide default values.  Some components must be null or single values while others may be lists.  The definition order and formatting is enforced by the ravenadm tool.
 
+Lists can cover multiple lines by proceeding the next item with three hard tabs.  The following are equivalent:
+```
+VARIANTS=               standard lite super
+```
+```
+VARIANTS=               standard lite
+                        super
+```
+```
+VARIANTS=               standard
+                        lite
+                        super
+```
+
 ### Comments and blank lines
 
 All lines starting with "#" followed by a space are ignored, as well as all blank lines.
