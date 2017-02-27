@@ -51,6 +51,15 @@ The NAMEBASE is a unique identifier for the base port.  Conventionally it matche
 ```
 NAMEBASE=               joe
 ```
+Requirements: single, mandatory
+
+### VERSION
+
+The VERSION normally matches that which is assigned by the vendor to describe the release.  If the software was released without a version, it may be appropriate to assign a date in the format YYYYMMDD or YYYY-MM-DD.  In any case, the version is used by the pkg(8) tool to check dependency requirements, so it's a core part of the resulting packages identifiers.   There are two tabs preceding the definition.
+```
+VERSION=                4.2
+```
+Requirements: single, mandatory
 
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
