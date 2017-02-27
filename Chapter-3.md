@@ -87,5 +87,28 @@ REVISION=               1
 ```
 Requirements: single, optional (defaults to "0")
 
+### EPOCH
+
+From time to time, the RELEASE is changed to something that is numerically less than the previous iteration.  This can happen with a change in release version formatting, an intentional port regression, or a simple mistake by someone maintaining the port.  Example: RELEASE changes from "20000801" to "1.0"  where the former will be incorrectly treated as a newer version since 20000801 is a numerically greater value than 1.
+
+> **Tip**  
+> The results of version number comparisons are not always obvious.  pkg version (see pkg-version(8)) can be used to test the comparison of two version number strings. For example:
+> ```
+> % pkg version -t 0.031 0.29
+> >
+> ```
+> The > output indicates that version 0.031 is considered greater than version 0.29, which may not have been obvious to the porter.
+
+In situations such as this, EPOCH must be increased. If EPOCH is nonzero it is appended to the package name. The EPOCH must never be decreased or reset to zero, because that would cause comparison to a package from an earlier epoch to fail. 
+
+The EPOCH will not be used for the majority of ports, and that sensible use of VERSION can often preempt it becoming necessary if a future release of the software changes the version structure. However, care is needed by porters when a vendor release is made without an official version number — such as a code “snapshot” release. The temptation is to label the release with the release date, which will cause problems as in the example above when a new “official” release is made.
+
+For example, if a snapshot release is made on the date 20000917, and the previous version of the software was version 1.2, do not use 20000917 for VERSION. The correct way is setting to VERSION of 1.2.20000917, or similar, so that the succeeding release, say 1.3, is still a numerically greater value.
+
+```
+EPOCH=                  1
+```
+Requirements: single, optional (defaults to "0")
+
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
