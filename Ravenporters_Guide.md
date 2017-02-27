@@ -17,4 +17,4 @@
 1. TBD
 1. Appendix
 
-   A. [Keywords list](Appendix/Keywords)
+   A. [Keywords list](Keywords)
