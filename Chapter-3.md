@@ -12,9 +12,9 @@ It is possible to use variable substitution in the specification, similar to how
 
 The format is "DEF[{name of variable}]={tab}({tab})<value>", e.g.
 ```
-DEF[STYLE_MOVER]=	helper
-DEF[MQVER]=		27.2
-DEF[GEN2]=		${MQVER:R}
+DEF[STYLE_MOVER]=       helper
+DEF[MQVER]=             27.2
+DEF[GEN2]=              ${MQVER:R}
 ```
 The variable name is limited to 17 characters.  If the name is less than 10 characters long, two tabs must follow the equals sign so that alignment on the 24th column is maintained.
 
