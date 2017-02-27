@@ -37,13 +37,20 @@ Similarly to Make, variables can be manipulated upon expansion although the opti
 * Convert to upper case, **:UC**
 * Convert to lower case, **:LC**
 * Simple substring substitution, **:S/old/new/** (or **:S|old|new|**)
-* New delimiter, **:DL=char** (by default, delimiter is "/")
+* New delimiter, **:DL="string"** (by default, delimiter is "/")
 * Head, **:H** (keep all but last delimiter + field)
 * Tail, **:T** (keep only last field)
-* Remove suffix, **:R** (equivalent to :DL=.:H)
-* Keep suffix, **:E** (equivalent to :DL=.:T)
+* Remove suffix, **:R** (equivalent to :DL=".":H)
+* Keep suffix, **:E** (equivalent to :DL=".":T)
 
 Variables are surrounded with "${" and "}" to expand them, and modifiers are applied sequentially from right to left.
+
+### NAMEBASE
+
+The NAMEBASE is a unique identifier for the base port.  Conventionally it matches the name of the software given by the vendor.  By convention, use lower case preferentially unless mixed case is significant (e.g. perl ports).  Uniqueness is determined by case-insensitivity (in other words "MySQL and "mysql" are identical in this sense).  There are two tabs preceding the definition.
+```
+NAMEBASE=               joe
+```
 
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
