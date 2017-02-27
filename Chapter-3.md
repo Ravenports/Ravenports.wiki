@@ -120,5 +120,13 @@ KEYWORDS=               editors java
 ```
 Requirements: list, requires at least one item
 
+### VARIANTS
+
+One buildsheet can contain instructions to build multiple variations of the port.  A variant is characterized by an immutable set of configured options.  Every port has at least one variant named "standard", which is used when the port has no options or has no option sets defined.  It is only necessary to define VARIANTS when there is more than one.
+```
+VARIANTS=               standard lite
+```
+Requirements: list, optional, first item must be "standard" if defined.
+
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
