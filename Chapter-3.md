@@ -50,7 +50,7 @@ Similarly to Make, variables can be manipulated upon expansion although the opti
 
 * Convert to upper case, **:UC**
 * Convert to lower case, **:LC**
-* Simple substring substitution, **:S/old/new/** (or **:S|old|new|**)
+* Simple substring substitution, **:S/old/new/[g]** (or **:S|old|new|[g]**)
 * New delimiter, **:DL="string"** (by default, delimiter is "/")
 * Head, **:H** (keep all but last delimiter + field)
 * Tail, **:T** (keep only last field)
