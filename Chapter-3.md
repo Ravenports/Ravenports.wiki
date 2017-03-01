@@ -146,6 +146,7 @@ Requirements: list, requires at least one item, first item must be "standard", 1
 
 In additional to the full length package description provided by separate [Descriptions](../wiki/Chapter-4) files, a short description must also be provided for each variant.  For each subpackage, the subpackage identifier is appended to the short description to provide uniqueness to each.  Guidelines and requirements:
 * The defined string is limited to 50 characters
+* The defined string must be a minimum of 12 characters long
 * Does not contain package name or version (redundant)
 * Must start with a capital letter
 * Must not start with an indefinite article (e.g. A, An)
