@@ -157,5 +157,23 @@ SDESC[lite]=            Joe's Own Editor without spellcheck
 ```
 Requirements: String, Mandatory, one per variant, meets enforceable guidelines listed above
 
+### CONTACT
+
+The contact field is used to provide the name and email address of all persons charged with the primary maintenance of the port.  If the port is generated, the CONTACT is defined as "automaton".  If the port has no current maintainers, but is available to be assigned, the CONTACT is defined as "nobody".  Up to three points of contact can be assigned, and all are to be considered equivalent (that is, any of them can alter the port and it's assumed they communique between them).
+
+Requirements:
+* **nobody**, **automaton**, and contact definitions are mutually exclusive
+* Limited to 3 points of contact
+* Format for contact definition is "{first_name}_{last_name}[{valid email address}]"
+The full (real) name is required of maintainers.  Maintenance under just an email address is not allowed.
+```
+CONTACT=                Jimmy_Kimmel[jimmy@kimmel.live]
+                        Jay_Leno[jay@aarp.org]
+``` 
+```
+CONTACT=                nobody
+```
+Requirements: list, requires at least one item, see above list for additional requirements
+
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
