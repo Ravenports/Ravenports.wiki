@@ -2,7 +2,7 @@
 
 The specification provides the technical details about the port and resultant packages.  It also describes the effect any defined options has on the build.  The specification is used to dynamically generate a BSD-style Makefile at build time as a function of global and local option settings.
 
-## Structural Components
+## Formatting notes
 
 Some components are mandatory, while others provide default values.  Some components must be null or single values while others may be lists.  The definition order and formatting is enforced by the ravenadm tool.
 
@@ -19,6 +19,18 @@ VARIANTS=               standard
                         lite
                         super
 ```
+
+If it is desired to refer to an internal Makefile variable, it's possible to that by wrapping it with a double-set of curly braces.
+```
+PATCH_WRKSRC=           {{WRKDIR}}
+```
+This example would be translated to
+```
+PATCH_WRKSRC=           ${WRKDIR}
+```
+in the generated Makefile.
+
+## Structural Components
 
 ### Comments and blank lines
 
