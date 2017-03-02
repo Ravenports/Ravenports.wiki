@@ -527,5 +527,29 @@ MAKE_ENV=               XDG_CONFIG_HOME=/dev/null  OFLAGS="{{CFLAGS}}"
 ```
 Requirement: optional list.  May contain spaces if contained within quotes.
 
+### MAKE_ARGS
+
+The MAKE_ARGS is a list of extra arguments to sub-make in build and install stages.  It contains the DESTDIR definition by default.
+```
+MAKE_ARGS=              PROG=${PORTNAME} CXX="${CXX}" LIB="-pthread"
+```
+Requirement: optional list.  May contain spaces if contained within quotes.
+
+### DESTDIRNAME
+
+The DESTDIRNAME variable defines the _name of the variable_ definition then temporary staging area for the installation (to iterate: it's not defining the path, but the variable name).  The default is "DESTDIR".
+```
+DESTDIRNAME=            INSTALL_ROOT
+```
+Requirement: optional string
+
+### DESTDIR_VIA_ENV
+
+If DESTDIR_VIA_ENV is defined to "yes" then set ${DESTDIRNAME} in MAKE_ENV instead of MAKE_ARGS.  It is used extremely rarely.
+```
+DESTDIR_VIA_ENV=        yes
+```
+Requirements: optional, but must be set to "yes" if defined.
+
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
