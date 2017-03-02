@@ -477,5 +477,13 @@ CONFIGURE_ENV=          --disable-nls --with-docdir=no
 ```
 Requirement: optional list.  May contain spaces if contained within quotes.
 
+### APPLY_F10_FIX
+
+If APPLY_F10_FIX is defined and the port is being built on FreeBSD, the autotools will be automated adjusted to fix identification issues with FreeBSD 10 and later.  It should only be set for older vendor distributions that would otherwise be unbuildable on FreeBSD 10+.
+```
+APPLY_F10_FIX           yes
+```
+Requirements: optional, but must be set to "yes" if defined.
+
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
