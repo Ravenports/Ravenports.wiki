@@ -264,5 +264,26 @@ VOPTS[static]=          IPV6=ON DEBUG=OFF LDAP=OFF SHARED=OFF SSL=ON GNUTLS=OFF
 ```
 Requirements: lists, mandatory for each non-main variant.  Must cover every available option.
 
+### OPTON
+
+This array establishes the default options for the main variant.  The user can modify the settings.  The indices must conform to the following:
+
+| Index | Purpose |
+| :---:      | :---    |
+| all | These options are unconditionally set "ON" by default
+| freebsd   | These options are set "ON" if OPSYS is "FreeBSD".
+| dragonfly | These options are set "ON" if OPSYS is "DragonFly".
+| netbsd    | These options are set "ON" if OPSYS is "NetBSD"
+| openbsd   | These options are set "ON" if OPSYS is "OpenBSD"
+| linux     | These options are set "ON" if OPSYS is "Linux"
+| sunos     | These options are set "ON" if OPSYS is "SunOS"
+| macos     | These options are set "ON" if OPSYS is "Darwin"
+| x86_64    | These options are set "ON" if ARCH is "amd64" or "x86_64"
+| i386      | These options are set "ON" if ARCH is "i[3456]86"
+| aarch64   | These options are set "ON" if ARCH is "aarch64"
+
+None of the options listed in non-"all" lists can be present in "all" list.
+This table will expand as additional operating systems and architectures are supported.
+
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
