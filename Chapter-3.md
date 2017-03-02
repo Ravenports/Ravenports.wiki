@@ -309,10 +309,19 @@ Requirements: optional, defaults to ${DF_INDEX}
 
 ### EXTRACT_WITH_UNZIP
 
-The tar tool that comes in the ravenports build environment can handle zip archives fine most of the time.  If necessary, zip archives can be unpacked with a dedicated unzip tool that ravenports also provides.  Set EXTRACT_ZIP to the distribution file index to use unzip.
+The tar tool that comes in the ravenports build environment can handle zip archives fine most of the time.  If necessary, zip archives can be unpacked with a dedicated unzip tool that ravenports also provides.  Set EXTRACT_WITH_ZIP to the distribution file index to use unzip.
 
 ```
 EXTRACT_WITH_UNZIP=     2
+```
+Requirements: optional, no default.
+
+### EXTRACT_WITH_7Z
+
+If the ravenports tar tool is insufficient, a pre-build requirement on the 7z port can be established so that a native 7z unarchiver can be used to unpack a specific distribution file.  Set EXTRACT_WITH_7z to the distribution file index to use 7z tool.
+
+```
+EXTRACT_WITH_7Z=     1
 ```
 Requirements: optional, no default.
 
