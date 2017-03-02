@@ -360,7 +360,17 @@ The convention for distribution files is to place them in a directory and then a
 DIRTY_EXTRACT[1]=       yes
 DIRTY_EXTRACT[3]=       yes
 ```
-requirements: required for all distribution files that do not unpack into a single directory.
+Requirements: required for all distribution files that do not unpack into a single directory.
+
+## Patching-Related Components
+
+### PATCH_WRKSRC
+
+The PATCH_WRKSRC variable reflects the directory that is the basis for applying patches.  There's only one setting that applies to all patches.  The default value is ${WRKSRC}.
+```
+PATCH_WRKSRC=           {{WRKDIR}}
+```
+Requirements: optional.
 
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
