@@ -307,5 +307,23 @@ EXTRACT_ONLY=           1 2
 ```
 Requirements: optional, defaults to ${DF_INDEX}
 
+### EXTRACT_WITH_UNZIP
+
+The tar tool that comes in the ravenports build environment can handle zip archives fine most of the time.  If necessary, zip archives can be unpacked with a dedicated unzip tool that ravenports also provides.  Set EXTRACT_ZIP to the distribution file index to use unzip.
+
+```
+EXTRACT_WITH_UNZIP=     2
+```
+Requirements: optional, no default.
+
+### EXTRACT_HEAD / EXTRACT_TAIL
+
+These setting provide exact control over the extraction of a specific distribution file.  The concept of operation is "(cd ${WRKDIR} && ${EXTRACT_HEAD[x]} ${path-to-distribution-file} ${EXTRACT_TAIL[x]}".  These values are normally taken care of by ravenports, so it's rare to need to set these.  You should always set both; they are a pair.  The index has to match one of the items of ${DF_INDEX}.
+```
+EXTRACT_HEAD[2]=        /usr/bin/tar -xJf
+EXTRACT_TAIL[2]=        --no-same-owner
+```
+Requirements: optional
+
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
