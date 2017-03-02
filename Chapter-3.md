@@ -204,7 +204,6 @@ DISTFILE[2]=            ada-bootstrap.i386.freebsd.100B.tar.bz2:bootstrap
 DISTFILE[3]=            ada-bootstrap.x86_64.dragonfly.41.tar.bz2:bootstrap
 DISTFILE[4]=            ada-bootstrap.x86_64.freebsd.100B.tar.bz2:bootstrap
 DISTFILE[5]=            ada-bootstrap.aarch64.freebsd.120.tar.bz2:bootstrap
-DISTFILE[6]=            ada-bootstrap.aarch64.freebsd.120.tar.bz2:bootstrap
 ```
 Requirements: mandatory if DOWNLOAD_SITES is not defined to "none", first entry must have index of "1" and each subsequent must increment previous index by 1.
 
