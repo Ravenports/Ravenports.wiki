@@ -2,7 +2,7 @@
 
 The specification provides the technical details about the port and resultant packages.  It also describes the effect any defined options has on the build.  The specification is used to dynamically generate a BSD-style Makefile at build time as a function of global and local option settings.
 
-## Components of the Specification
+## Structural Components
 
 Some components are mandatory, while others provide default values.  Some components must be null or single values while others may be lists.  The definition order and formatting is enforced by the ravenadm tool.
 
@@ -217,7 +217,7 @@ Requirements: optional, single value
 
 ### DF_INDEX
 
-The DF_INDEX is a list of DISTFILE array indices to be fetched.  This is the base value which defaults to "1".  It can be modified by variant helpers and option helpers.
+The DF_INDEX is a list of DISTFILE array indices to be fetched.  This is the base value which defaults to "1".  It can be modified by option helpers.
 ```
 DF_INDEX=               1 3
 ```
@@ -296,6 +296,16 @@ OPT_ON[i386]=           DEBUG
 OPT_ON[aarch]=          INTEGRATED_AS
 ```
 Requirements: optional
+
+## Extraction-Related Components
+
+### EXTRACT_ONLY
+
+Some ports with multiple distribution files may require that one or more of those files not be automatically unpacked during the extraction phase.  By default, all active distribution files are unpacked, so setting EXTRACT_ONLY explicitly will control which are unpacked.  This is the base definition which is potentially augmented by option helpers, and it references the distribution indices.  The default is the evaluation of ${DF_INDEX}.
+```
+EXTRACT_ONLY=           1 2
+```
+Requirements: optional, defaults to ${DF_INDEX}
 
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
