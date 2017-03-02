@@ -346,13 +346,21 @@ Requirements: optional
 ### DISTNAME
 
 The ${WRKSRC} directory appears under the ${WRKDIR} directory.  The ${WRKSRC} directory holds the contents of the unpacked distribution file.  By definition, WRKSRC is defined as ${WRKDIR}/${DISTNAME}.  By default, DISTNAME is ${NAMEBASE}-${VERSION}.  After extraction, the value of ${WRKSRC} must match where the extract files are actually located.
-Related, DISTNAME also influences the single distribution file defaults of GitHub.
+Related, DISTNAME also influences the single distribution file defaults of GitHub.  The effect of DISTNAME on ${WRKSRC} will be negated if DIRTY_EXTRACT[1] is set.
 ```
 DISTNAME=               QProg
 ```
 Requirements: optional.
 
+### DIRTY_EXTRACT
 
+The convention for distribution files is to place them in a directory and then archive that directory so that when the tarball is unpacked, all the files will fall neatly back into that directory.  Unfortunately, many tarballs add files directly without the encapsulation of a directly which can cause issues for build system.  By setting DIRTY_EXTRACT for each distribution file with this issue, ravenports will create a directory under WRKDIR called ${NAMEBASE}_<#> where "<#>" represents the DF_INDEX given to DIRTY_EXTRACT.   If DIRTY_EXTRACT[1] is defined, it will set WRKSRC to ${WRKDIR}/${NAMEBASE}_1 and ignore any override of DISTNAME.
+
+```
+DIRTY_EXTRACT[1]=       yes
+DIRTY_EXTRACT[3]=       yes
+```
+requirements: required for all distribution files that do not unpack into a single directory.
 
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
