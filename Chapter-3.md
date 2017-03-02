@@ -209,13 +209,14 @@ Requirements: mandatory if DOWNLOAD_SITES is not defined to "none", one definiti
 
 ### DISTFILE
 
-The DISTFILE array defines every distribution file that is potentially used.  In other words, any distribution file used on any option on any variant on any platform *must* be listed.  Morever, the suffix ":{group}" is mandatory.  One and only one download group must be defined per distfile.  Unlike other systems (e.g. FreeBSD and pkgsrc), these distfile definitions are not calculated, suffices are not assumed, and so they must be explicitly defined.
+The DISTFILE array defines every distribution file that is potentially used.  In other words, any distribution file used on any option on any variant on any platform *must* be listed.  Morever, the suffix ":{group}" is mandatory.  One and only one download group must be defined per distfile.  Unlike other systems (e.g. FreeBSD and pkgsrc), these distfile definitions are not calculated, suffices are not assumed, and so they must be explicitly defined.  Note that downloaded patches are considered distfiles.
 ```
 DISTFILE[1]=            gcc-${VERSION}.tar.bz2:main
 DISTFILE[2]=            ada-bootstrap.i386.freebsd.100B.tar.bz2:bootstrap
 DISTFILE[3]=            ada-bootstrap.x86_64.dragonfly.41.tar.bz2:bootstrap
 DISTFILE[4]=            ada-bootstrap.x86_64.freebsd.100B.tar.bz2:bootstrap
 DISTFILE[5]=            ada-bootstrap.aarch64.freebsd.120.tar.bz2:bootstrap
+DISTFILE[6]=            security-fix.patch:cve
 ```
 Requirements: mandatory if DOWNLOAD_SITES is not defined to "none", first entry must have index of "1" and each subsequent must increment previous index by 1.
 
@@ -383,6 +384,14 @@ The PATCH_WRKSRC variable reflects the directory that is the basis for applying 
 PATCH_WRKSRC=           {{WRKDIR}}
 ```
 Requirements: optional.
+
+### PATCHFILES
+
+The PATCHFILES variable is another one that holds distfile indices.  As seen the DISTFILES section, downloadable patches are considered distfiles and are defined in DISTFILES.  The PATCHFILES indicates which DISTFILES are patches and must be applied during the patch file.  The variable can be augmented by option helpers.
+```
+PATCHFILES=             6 7
+```
+Requirements: optional, must be represented in DISTFILES.
 
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
