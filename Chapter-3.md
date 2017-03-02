@@ -343,5 +343,16 @@ EXTRACT_TAIL[2]=        --no-same-owner
 ```
 Requirements: optional
 
+### DISTNAME
+
+The ${WRKSRC} directory appears under the ${WRKDIR} directory.  The ${WRKSRC} directory holds the contents of the unpacked distribution file.  By definition, WRKSRC is defined as ${WRKDIR}/${DISTNAME}.  By default, DISTNAME is ${NAMEBASE}-${VERSION}.  After extraction, the value of ${WRKSRC} must match where the extract files are actually located.
+Related, DISTNAME also influences the single distribution file defaults of GitHub.
+```
+DISTNAME=               QProg
+```
+Requirements: optional.
+
+
+
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
