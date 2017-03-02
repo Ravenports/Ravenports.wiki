@@ -409,5 +409,14 @@ PATCHFILES_STRIP=       -p3
 ```
 Requirement: optional
 
+### EXTRA_PATCHES
+
+The EXTRA_PATCHES array holds "extra" patches that are applied after the vendor patches and the automatically applied common + opsys patches.  They are typically set by option helpers or condition checks (otherwise they could be converted to automatic patches which are simpler).  The values of EXTRA_PATCHES must be proceeded by either "patches/" or the lowercase version of a supported operating system (e.g. "freebsd/") in the case of an OS-specific extra patch.
+```
+EXTRA_PATCHES=          files/extra-patch-map
+                        files/extra-patch-usb
+```
+Requirement: optional, list, preceded by "files/" or "{opsys}/"
+
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
