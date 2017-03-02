@@ -395,7 +395,7 @@ Requirements: optional, must be represented in DISTFILES.
 
 ### PATCH_STRIP
 
-The PATCH_STRIP variable affects the arguments to the patch tool for patches that come with the port.  The default is "-p0" and is typically not necessary to change.
+The PATCH_STRIP variable affects the arguments to the patch tool for patches that come with the port, including EXTRA_PATCHES.  The default is "-p0" and is typically not necessary to change.
 ```
 PATCH_STRIP=            -p1
 ```
@@ -416,7 +416,7 @@ The EXTRA_PATCHES array holds "extra" patches that are applied after the vendor 
 EXTRA_PATCHES=          files/extra-patch-map
                         files/extra-patch-usb
 ```
-Requirement: optional, list, preceded by "files/" or "{opsys}/"
+Requirement: optional, list, preceded by "files/" or "${opsys}/"
 
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
