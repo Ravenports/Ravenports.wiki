@@ -420,13 +420,23 @@ Requirement: optional, list, preceded by "files/" or "${opsys}/"
 
 ## Configuration-Related Components
 
-## MUST_CONFIGURE
+### MUST_CONFIGURE
 
 If the configure phase is to be executed, the MUST_CONFIGURE variable has to be set to either "yes" or "gnu".  The latter affects the defaults and behavior of the phase as it indicates use of the widespread GNU configure tools.
 ```
 MUST_CONFIGURE=         gnu
 ```
 Requirement: mandatory if configure phase is needed.  Limited to "yes" or "gnu" in value.
+
+### CONFIGURE_WRKSRC
+
+This indicates the current working directory when the ${CONFIGURE_SCRIPT} is executed.  The default value is ${WRKSRC}.
+```
+CONFIGURE_WRKSRC=       {{WRKSRC}}/conf
+```
+Requirement: Optional
+
+
 
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
