@@ -436,7 +436,13 @@ CONFIGURE_WRKSRC=       {{WRKSRC}}/conf
 ```
 Requirement: Optional
 
+### CONFIGURE_SCRIPT
 
+The CONFIGURE_SCRIPT variable defines the name of the configure script relative to the ${CONFIGURE_WRKSRC} directory.  By default, it is set to "configure" or "Makefile.PL", depending on Perl settings.
+```
+CONFIGURE_SCRIPT=       configure.sh
+```
+Requirement: Optional
 
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
