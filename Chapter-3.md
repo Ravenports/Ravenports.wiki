@@ -434,7 +434,7 @@ This indicates the current working directory when the ${CONFIGURE_SCRIPT} is exe
 ```
 CONFIGURE_WRKSRC=       {{WRKSRC}}/conf
 ```
-Requirement: optional
+Requirement: optional, single string
 
 ### CONFIGURE_SCRIPT
 
@@ -442,7 +442,7 @@ The CONFIGURE_SCRIPT variable defines the name of the configure script relative 
 ```
 CONFIGURE_SCRIPT=       configure.sh
 ```
-Requirement: optional
+Requirement: optional, single string
 
 ### GNU_CONFIGURE_PREFIX
 
@@ -450,7 +450,7 @@ The value of GNU_CONFIGURE_PREFIX is provided to GNU configure scripts as the pr
 ```
 GNU_CONFIGURE_PREFIX=   {{PREFIX}}/lib/erlang/lib
 ```
-Requirement: optional
+Requirement: optional, single string
 
 ### CONFIGURE_TARGET
 
@@ -458,7 +458,15 @@ The value of CONFIGURE_TARGET is provided to GNU configure scripts as the target
 ```
 CONFIGURE_TARGET=       amd64-pc-freebsd{{OSREL}}
 ```
-Requirement: optional
+Requirement: optional, single string
+
+### CONFIGURE_ENV
+
+The CONFIGURE_ENV is a list of name-value pairs to set in the environment before calling the ${CONFIGURE_SCRIPT}.  They are additional to a few NV pairs set by the framework.  Default is nothing.
+```
+CONFIGURE_ENV=          OS_SYS="/usr/include" LINGUAS="*"
+```
+Requirement: optional list.  May contain spaces if contained within quotes.
 
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
