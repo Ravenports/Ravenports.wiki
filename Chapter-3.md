@@ -291,7 +291,7 @@ This table will expand as additional operating systems and architectures are sup
 ```
 OPT_ON[all]=            SHARED
 OPT_ON[freebsd]=        SSL/10.0 SHARED DTRACE//i386|x86_64
-OPT_ON[dragonfly]=      SSL SHARED
+OPT_ON[dragonfly]=      SSL LDAP
 OPT_ON[i386]=           DEBUG
 OPT_ON[aarch]=          INTEGRATED_AS
 ```
