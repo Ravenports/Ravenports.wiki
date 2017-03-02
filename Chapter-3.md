@@ -393,5 +393,21 @@ PATCHFILES=             6 7
 ```
 Requirements: optional, must be represented in DISTFILES.
 
+### PATCH_STRIP
+
+The PATCH_STRIP variable affects the arguments to the patch tool for patches that come with the port.  The default is "-p0" and is typically not necessary to change.
+```
+PATCH_STRIP=            -p1
+```
+Requirement: optional
+
+### PATCHFILES_STRIP
+
+The PATCHFILES_STRIP variable affects the arguments to the patch tool for patches that are listed in DISTFILES to be downloaded.  The default is "-p0"
+```
+PATCHFILES_STRIP=       -p3
+```
+Requirement: optional
+
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
