@@ -505,11 +505,27 @@ Requirements: optional, but must be set to "yes" if defined.
 
 ### BUILD_WRKSRC
 
-This indicates the current working directory when the ${MAKEFILE} is executed.  The default value is ${WRKSRC}.
+This indicates the current working directory when the ${MAKEFILE} is executed on the default build target.  The default value is ${WRKSRC}.
 ```
 BUILD_WRKSRC=           {{WRKSRC}}/bindings/mono
 ```
 Requirement: optional, single string
+
+### MAKEFILE
+
+This is the name of the makefile executed by the default build target.  The default value is "Makefile".
+```
+MAKEFILE=               makefile.unix
+```
+Requirement: optional, single single
+
+### MAKE_ENV
+
+The MAKE_ENV is a list of name-value pairs to set in the environment before executed the default build target.  It is empty by default.
+```
+MAKE_ENV=               XDG_CONFIG_HOME=/dev/null  OFLAGS="{{CFLAGS}}"
+```
+Requirement: optional list.  May contain spaces if contained within quotes.
 
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
