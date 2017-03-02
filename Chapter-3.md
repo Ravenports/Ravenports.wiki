@@ -208,5 +208,13 @@ DISTFILE[6]=            ada-bootstrap.aarch64.freebsd.120.tar.bz2:bootstrap
 ```
 Requirements: mandatory if DOWNLOAD_SITES is not defined to "none", first entry must have index of "1" and each subsequent must increment previous index by 1.
 
+### DIST_SUBDIR
+
+IF a port requires many files to be fetched, or needs to fetch a file that might have a name conflict with distribution files from other ports, or has one or more distribution files that are subject to rerolls (the amateur move of repacking but keeping the same name to destroy the digest), then the use of distfiles subdirectory is in order.  When the optional DIST_SUBDIR variable is set, the port's distribution files will be downloaded to ${DISTDIR}/${DIST_SUBDIR} rather than ${DISTDIR}.  It may be useful to use a version or date as part of the subdirectory name.
+```
+DIST_SUBDIR=            squeak-20140614
+```
+Requirements: optional, single value
+
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
