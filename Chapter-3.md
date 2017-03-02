@@ -132,7 +132,7 @@ At least one keyword must be defined, but multiple may be used in order to impro
 ```
 KEYWORDS=               editors java
 ```
-Requirements: list, requires at least one item
+Requirements: list, mandatory, requires at least one item
 
 ### VARIANTS
 
@@ -140,7 +140,7 @@ One buildsheet can contain instructions to build multiple variations of the port
 ```
 VARIANTS=               standard lite
 ```
-Requirements: list, requires at least one item, first item must be "standard", 15-character limit.
+Requirements: list, optional, requires at least one item, first item must be "standard", 15-character limit.
 
 ### SDESC
 
@@ -173,7 +173,7 @@ CONTACT=                Jimmy_Kimmel[jimmy@kimmel.live]
 ```
 CONTACT=                nobody
 ```
-Requirements: list, requires at least one item, see above list for additional requirements
+Requirements: list, mandatory, requires at least one item, see above list for additional requirements
 
 ### DOWNLOAD_GROUPS
 
@@ -183,7 +183,7 @@ Many ports have multiple distribution files.  When all the files can be download
 ```
 DOWNLOAD_GROUPS=        main bootstrap
 ```
-Requirements: list, requires at least one item ("none" or "main" which are mutually exclusive)
+Requirements: list, mandatory, requires at least one item ("none" or "main" which are mutually exclusive)
 
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
