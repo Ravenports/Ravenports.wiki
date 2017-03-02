@@ -216,5 +216,13 @@ DIST_SUBDIR=            squeak-20140614
 ```
 Requirements: optional, single value
 
+### DF_INDEX
+
+The DF_INDEX is a list of DISTFILE array indices to be fetched.  This is the base value which defaults to "1".  It can be modified by variant helpers and option helpers.
+```
+DF_INDEX=               1 3
+```
+Requirements: optional list, integers only (matches DISTFILE indices exactly)
+
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
