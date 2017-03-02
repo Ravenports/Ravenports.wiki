@@ -1,4 +1,5 @@
 This section contains reference information.
 
 A. [Keywords List](Keywords)  
-B. [SITES Abbreviations](Sites)
+B. [SITES Abbreviations](Sites)  
+C. [Standard options and their descriptions](Options)
