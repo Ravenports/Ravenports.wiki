@@ -251,9 +251,18 @@ requirements: mandatory list, one per variant, use predefined names appropriatel
 This defines the total set of options known to the port.  All non-main variants have immutable option definitions.  The main variant will use a subset of the total options, and will assign default ON/OFF values to that subset which the user can alter.  The options names are fully capitalized.  Do not worry about option grouping; this is a superset.  If the port has no options, define to "none" (note lowercase).  Whenever possible, use standard option definition ([Appendix C. Standard Options](Options)).
 
 ```
-OPTIONS_AVAILABLE=      IP6 DEBUG LDAP SHARED DOCS SSL GNUTLS
+OPTIONS_AVAILABLE=      IPV6 DEBUG LDAP SHARED SSL GNUTLS
 ```
 Requirements: mandatory list, all-caps items, define as "none" if no options 
+
+### VOPTS
+
+Variants are distinguished by options.  Thus if there is more than one variant, the OPTIONS_AVAILABLE setting must not be "none".  All non-main variants must have VOPTS defined.  For every option listed in OPTIONS_AVAILABLE, there must be the same option set in VOPTS to either "ON" or "OFF".
+```
+VOPTS[experimental]=    IPV6=ON DEBUG=OFF LDAP=OFF SHARED=ON SSL=OFF GNUTLS=ON
+VOPTS[static]=          IPV6=ON DEBUG=OFF LDAP=OFF SHARED=OFF SSL=ON GNUTLS=OFF
+```
+Requirements: lists, mandatory for each non-main variant.  Must cover every available option.
 
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
