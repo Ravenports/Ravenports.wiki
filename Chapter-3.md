@@ -477,6 +477,14 @@ CONFIGURE_ARGS=         --disable-nls --with-docdir=no
 ```
 Requirement: optional list.  May contain spaces if contained within quotes.
 
+### CONFIGURE_OUTSOURCE
+
+If CONFIGURE_OUTSOURCE is defined to "yes", it will run the configure script in an empty directory.  A good example of this are the GCC ports.  This will affect the defaults for the CONFIGURE_WRKSRC, BUILD_WRKSRC, INSTALL_WRKSRC and TEST_WRKSRC variables accordingly.  
+```
+CONFIGURE_OUTSOURCE     yes
+```
+Requirements: optional, but must be set to "yes" if defined.
+
 ### APPLY_F10_FIX
 
 If APPLY_F10_FIX is defined and the port is being built on FreeBSD, the autotools will be automated adjusted to fix identification issues with FreeBSD 10 and later.  It should only be set for older vendor distributions that would otherwise be unbuildable on FreeBSD 10+.
