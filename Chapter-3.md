@@ -495,5 +495,21 @@ Requirements: optional, but must be set to "yes" if defined.
 
 ## Building-Related Components
 
+### SKIP_BUILD
+
+If there is nothing to build, the SKIP_BUILD variable has to be set to "yes".  This skips the build phase complete.
+```
+SKIP_BUILD=             yes
+```
+Requirements: optional, but must be set to "yes" if defined.
+
+### BUILD_WRKSRC
+
+This indicates the current working directory when the ${MAKEFILE} is executed.  The default value is ${WRKSRC}.
+```
+BUILD_WRKSRC=           {{WRKSRC}}/bindings/mono
+```
+Requirement: optional, single string
+
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
