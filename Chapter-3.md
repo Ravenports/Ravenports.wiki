@@ -264,7 +264,7 @@ VOPTS[static]=          IPV6=ON DEBUG=OFF LDAP=OFF SHARED=OFF SSL=ON GNUTLS=OFF
 ```
 Requirements: lists, mandatory for each non-main variant.  Must cover every available option.
 
-### OPTON
+### OPT_ON
 
 This array establishes the default options for the main variant.  The user can modify the settings.  The indices must conform to the following:
 
@@ -282,8 +282,20 @@ This array establishes the default options for the main variant.  The user can m
 | i386      | These options are set "ON" if ARCH is "i[3456]86"
 | aarch64   | These options are set "ON" if ARCH is "aarch64"
 
-None of the options listed in non-"all" lists can be present in "all" list.
+* None of the options listed in non-"all" lists can be present in "all" list.
+* For the opsys types, options "on" can also be conditional on release.  The format is "/{release}" which means that starting with the indicated release, the option is "ON" be default.
+* A second condition can be added to limit it further by arch.  The format is "/${release}/{arch1}|${arch2}".  There's no limit to listed arches (other than ravenports support) and the release is set to zero-length string if there's no release condition.
+
 This table will expand as additional operating systems and architectures are supported.
+
+```
+OPT_ON[all]=            SHARED
+OPT_ON[freebsd]=        SSL/10.0 SHARED DTRACE//i386|x86_64
+OPT_ON[dragonfly]=      SSL SHARED
+OPT_ON[i386]=           DEBUG
+OPT_ON[aarch]=          INTEGRATED_AS
+```
+Requirements: optional
 
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
