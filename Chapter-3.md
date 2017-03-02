@@ -175,5 +175,15 @@ CONTACT=                nobody
 ```
 Requirements: list, requires at least one item, see above list for additional requirements
 
+### DOWNLOAD_GROUPS
+
+The majority of ports have a single distribution file or nothing to download at all.  Ports that have no distribution files must define DOWNLOAD_GROUPS as "none" and those with a single file must define it as "main".
+
+Many ports have multiple distribution files.  When all the files can be download from the same site, the definition will still be "main".  If multiple sites are required to retrieve the distribution files, two or more site groups must be defined.  An example could be a compiler port that requires a bootstrap compiler to build and that's not distributed with the source, e.g.
+```
+DOWNLOAD_GROUPS=        main bootstrap
+```
+Requirements: list, requires at least one item ("none" or "main" which are mutually exclusive)
+
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
