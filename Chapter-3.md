@@ -472,7 +472,7 @@ Requirement: optional list.  May contain spaces if contained within quotes.
 
 The CONFIGURE_ARGS variable is a list of switches to pass to the configure script.  For non-GNU scripts, it is empty by default.  For GNU configure scripts, the following switches are potentially set pending support by the target script: --prefix, --localstatedir, --mandir, --disable-silent-rules, --infodir, and --build.
 ```
-CONFIGURE_ENV=          --disable-nls --with-docdir=no
+CONFIGURE_ARGS=         --disable-nls --with-docdir=no
                         --enable-default-catalog={{PREFIX}}/share/sgml/catalog
 ```
 Requirement: optional list.  May contain spaces if contained within quotes.
@@ -484,6 +484,8 @@ If APPLY_F10_FIX is defined and the port is being built on FreeBSD, the autotool
 APPLY_F10_FIX           yes
 ```
 Requirements: optional, but must be set to "yes" if defined.
+
+## Building-Related Components
 
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
