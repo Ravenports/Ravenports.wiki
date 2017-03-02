@@ -179,11 +179,21 @@ Requirements: list, mandatory, requires at least one item, see above list for ad
 
 The majority of ports have a single distribution file or nothing to download at all.  Ports that have no distribution files must define DOWNLOAD_GROUPS as "none" and those with a single file must define it as "main".
 
-Many ports have multiple distribution files.  When all the files can be download from the same site, the definition will still be "main".  If multiple sites are required to retrieve the distribution files, two or more site groups must be defined.  An example could be a compiler port that requires a bootstrap compiler to build and that's not distributed with the source, e.g.
+Many ports have multiple distribution files.  When all the files can be download from the same site, the definition will still be "main".  If multiple sites are required to retrieve the distribution files, two or more site groups must be defined.  The site group names have a 15-character limit.  An example could be a compiler port that requires a bootstrap compiler to build and that's not distributed with the source, e.g.
 ```
 DOWNLOAD_GROUPS=        main bootstrap
 ```
 Requirements: list, mandatory, requires at least one item ("none" or "main" which are mutually exclusive)
+
+### SITES
+
+External sites must be defined for all DOWNLOAD_GROUPS which are not defined as "none".  These are groups, so each SITES variable must have at least one item, but there are no limits to how many may be defined.
+```
+SITES[main]=            GCC/releases-6.3.0/
+sites[bootstrap]=       http://downloads.dragonlace.net/src/
+                        http://mirror.ada.org/compilers/                       
+```
+Requirements: mandatory if DOWNLOAD_SITES is not defined to "none", one definition per group.
 
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
