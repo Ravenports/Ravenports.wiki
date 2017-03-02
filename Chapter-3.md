@@ -187,10 +187,10 @@ Requirements: list, mandatory, requires at least one item ("none" or "main" whic
 
 ### SITES
 
-External sites must be defined for all DOWNLOAD_GROUPS which are not defined as "none".  These are groups, so each SITES variable must have at least one item, but there are no limits to how many may be defined.
+External sites must be defined for all DOWNLOAD_GROUPS which are not defined as "none".  These are groups, so each SITES variable must have at least one item, but there are no limits to how many may be defined.  Codes may be used to reflect standard sites or clusters of URLS; see [Appendix B. Sites](Sites). 
 ```
 SITES[main]=            GCC/releases-6.3.0/
-sites[bootstrap]=       http://downloads.dragonlace.net/src/
+SITES[bootstrap]=       http://downloads.dragonlace.net/src/
                         http://mirror.ada.org/compilers/                       
 ```
 Requirements: mandatory if DOWNLOAD_SITES is not defined to "none", one definition per group.
