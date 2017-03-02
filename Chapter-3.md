@@ -468,5 +468,14 @@ CONFIGURE_ENV=          OS_SYS="/usr/include" LINGUAS="*"
 ```
 Requirement: optional list.  May contain spaces if contained within quotes.
 
+### CONFIGURE_ARGS
+
+The CONFIGURE_ARGS variable is a list of switches to pass to the configure script.  For non-GNU scripts, it is empty by default.  For GNU configure scripts, the following switches are potentially set pending support by the target script: --prefix, --localstatedir, --mandir, --disable-silent-rules, --infodir, and --build.
+```
+CONFIGURE_ENV=          --disable-nls --with-docdir=no
+                        --enable-default-catalog={{PREFIX}}/share/sgml/catalog
+```
+Requirement: optional list.  May contain spaces if contained within quotes.
+
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
