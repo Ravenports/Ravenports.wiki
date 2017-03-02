@@ -246,5 +246,10 @@ SPKGS[experimental]=    complete server client examples
 ```
 requirements: mandatory list, one per variant, use predefined names appropriately.
 
+### OPTIONS_AVAILABLE
+
+This defines the total set of options known to the port.  All non-main variants have immutable option definitions.  The main variant will use a subset of the total options, and will assign default ON/OFF values to that subset which the user can alter.  The options names are fully capitalized.
+
+
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
