@@ -434,7 +434,7 @@ This indicates the current working directory when the ${CONFIGURE_SCRIPT} is exe
 ```
 CONFIGURE_WRKSRC=       {{WRKSRC}}/conf
 ```
-Requirement: Optional
+Requirement: optional
 
 ### CONFIGURE_SCRIPT
 
@@ -442,7 +442,23 @@ The CONFIGURE_SCRIPT variable defines the name of the configure script relative 
 ```
 CONFIGURE_SCRIPT=       configure.sh
 ```
-Requirement: Optional
+Requirement: optional
+
+### GNU_CONFIGURE_PREFIX
+
+The value of GNU_CONFIGURE_PREFIX is provided to GNU configure scripts as the prefix setting.  It is set to "${PREFIX}" by default.
+```
+GNU_CONFIGURE_PREFIX=   {{PREFIX}}/lib/erlang/lib
+```
+Requirement: optional
+
+### CONFIGURE_TARGET
+
+The value of CONFIGURE_TARGET is provided to GNU configure scripts as the target setting.  It is set to "${ARCH}-raven-${OPSYS:tl}${OSREL}" by default.
+```
+CONFIGURE_TARGET=       amd64-pc-freebsd{{OSREL}}
+```
+Requirement: optional
 
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
