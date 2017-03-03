@@ -250,10 +250,10 @@ Every variant can create 1 or more mutually exclusive packages.  These are famil
 
 SPKGS must be defined for every variant.  The "complete" subpackage always comes first.  Individual subpackages can be installed, so there is no purpose to define a variant just to change the "complete" package composition.
 ```
-SPKGS[main]=            complete primary docs examples
+SPKGS[standard]=        complete primary docs examples
 ```
 ```
-SPKGS[main]=            complete server client docs
+SPKGS[standard]=        complete server client docs
 SPKGS[all_engines]=     single
 SPKGS[experimental]=    complete server client examples
 ```
