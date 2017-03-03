@@ -2,14 +2,14 @@ The setting of every option can modify specification variables.  This is a compl
 
 | Name of variable  | Opt X | Result |
 | :---              | :---: | :---   |
-| OPT1_ALL_TARGET[x]       | **ON** | Add content to ALL_TARGET list
-| OPT1_CFLAGS[x]           | **ON** | Add content to CFLAGS list
-| OPT0_CMAKE[X]            | OFF    | Add content to CMAKE_ARGS 
-| OPT1_CMAKE[X]            | **ON** | Add content to CMAKE_ARGS
-| OPT2_CMAKE_BOOL_T[X]     | OFF    | Add "-D{content}:BOOL=false" to CMAKE_ARGS
-| " "                      | **ON** | Add "-D{content}:BOOL=true" to CMAKE_ARGS
-| OPT2_CMAKE_BOOL_F[X]     | OFF    | Add "-D{content}:BOOL=true" to CMAKE_ARGS
-| " "                      | **ON** | Add "-D{content}:BOOL=false" to CMAKE_ARGS
+| [\[x]].1.ALL_TARGET       | **ON** | Add content to ALL_TARGET list
+| [\[x]].1.CFLAGS           | **ON** | Add content to CFLAGS list
+| [\[x]].0.CMAKE_ARGS       | OFF    | Add content to CMAKE_ARGS list
+| [\[x]].1.CMAKE_ARGS       | **ON** | Add content to CMAKE_ARGS list
+| [\[x]].2.CMAKE_BOOL_T     | OFF    | Add "-D{content}:BOOL=false" to CMAKE_ARGS
+| " "                       | **ON** | Add "-D{content}:BOOL=true" to CMAKE_ARGS
+| [\[x]].2.CMAKE_BOOL_F     | OFF    | Add "-D{content}:BOOL=true" to CMAKE_ARGS
+| " "                       | **ON** | Add "-D{content}:BOOL=false" to CMAKE_ARGS
 | OPT0_CONFIGURE_ARGS[X]   | OFF    | Add content to CONFIGURE_ARGS list
 | OPT1_CONFIGURE_ARGS[X]   | **ON** | Add content to CONFIGURE_ARGS list
 | OPT2_CONFIGURE_ENABLE[X] | OFF    | Add "--disable-{content}" to CONFIGURE_ARGS list
