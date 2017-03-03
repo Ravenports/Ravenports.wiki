@@ -354,6 +354,17 @@ NOT_FOR_ARCHES=         aarch64 i386
 ```
 requirement: optional, use once.
 
+### DEPRECATED and EXPIRATION_DATE
+
+If a port remains BROKEN for an extended amount of time, it should be removed with warning.  If it becomes obsolete or unacceptably vulnerable, the same should occur.  The DEPRECATED variable contains a message explaining why the port will be removed and possibly a recommendation for users.  The EXPIRATION_DATE is an ISO 8601 format string noting the earliest date that will occur.
+
+The minimum notice time is measured in weeks, typically between 2 and 8, but it can be 6 months or more if a long deprecation period is deemed prudent.
+```
+DEPRECATED=             Deprecated by upstream
+EXPIRATION_DATE=        2017-03-01
+```
+Requirement: optional
+
 ## Extraction-Related Components
 
 ### EXTRACT_ONLY
