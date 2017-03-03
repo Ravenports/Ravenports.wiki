@@ -328,6 +328,31 @@ There are several variations:
 | BROKEN_${OPSYS}_${MAJOR}=     | BROKEN_FreeBSD_10= something     | Skips port on FreeBSD 10
 | BROKEN_${OPSYS}\_${MAJOR}\_${ARCH}= | BROKEN_FreeBSD_12_aarch64 = something | Skips port on FreeBSD 12 ARM64
 
+Requirement: optional, use as many unique variations as necessary
+
+### NOT_FOR_OPSYS
+
+When a port is certain not to build on any release of a specific operating system, use this setting to identify these systems.  This results in the automatic setting of IGNORE on them.
+```
+NOT_FOR_OPSYS=          linux sunos openbsd
+```
+requirement: optional, use once.  Cannot be used with ONLY_FOR_OPSYS
+
+### ONLY_FOR_OPSYS
+
+When the support for a port is limited to just a few or one operating systems, it's more efficient to designate the platforms that it does build on.  These systems are excluded from the automatic setting of IGNORE.
+```
+ONLY_FOR_OPSYS=         freebsd dragonfly
+```
+requirement: optional, use once.  Cannot be used with NOT_FOR_OPSYS
+
+### NOT_FOR_ARCHES
+
+When a port is known not to support a specific architecture, list it at NOT_FOR_ARCHES.  Given the current small number of architectures supported by Ravenports, there is not yet a counterpart "ONLY_FOR_ARCHES".  This could change when more architectures are added.
+```
+NOT_FOR_ARCHES=         aarch64 i386
+```
+requirement: optional, use once.
 
 ## Extraction-Related Components
 
