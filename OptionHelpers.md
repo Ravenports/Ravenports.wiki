@@ -2,40 +2,44 @@ The setting of every option can modify specification variables.  This is a compl
 
 | Name of variable  | Opt X | Result |
 | :---              | :---: | :---   |
-| OPT1_ALL_TARGET[x]     | **ON** | Add content to ALL_TARGET list
-| OPT1_CFLAGS[x]         | **ON** | Add content to CFLAGS list
-| OPT0_CMAKE[X]          | OFF    | Add content to CMAKE_ARGS 
-| OPT1_CMAKE[X]          | **ON** | Add content to CMAKE_ARGS
-| OPT0_CMAKE_BOOL_T[X]   | OFF    | Add "-D{content}:BOOL=false" to CMAKE_ARGS
-| OPT1_CMAKE_BOOL_T[X]   | **ON** | Add "-D{content}:BOOL=true" to CMAKE_ARGS
-| OPT0_CMAKE_BOOL_F[X]   | OFF    | Add "-D{content}:BOOL=true" to CMAKE_ARGS
-| OPT1_CMAKE_BOOL_F[X]   | **ON** | Add "-D{content}:BOOL=false" to CMAKE_ARGS
-| OPT1_CONFIGURE_ENV[x]  | **ON** | Add content to CONFIGURE_ENV list
-| OPT0_CONFIGURE_ARGS[X] | OFF    | Add content to CONFIGURE_ARGS list
-| OPT1_CONFIGURE_ARGS[X] | **ON** | Add content to CONFIGURE_ARGS list
-| OPT1_CPPFLAGS[x]       | **ON** | Add content to CPPFLAGS list
-| OPT1_DF_INDEX[x]       | **ON** | Add content to DF_INDEX list
-| OPT1_EXTRA_PATCHES[x]  | **ON** | Add content to EXTRA_PATCHES list
-| OPT1_EXTRACT_ONLY[x]   | **ON** | Add content to EXTRA_PATCHES list
-| OPT1_GH_ACCOUNT[x]     | **ON** | Add content to GH_ACCOUNT list
-| OPT1_GH_PROJECT[x]     | **ON** | Add content to GH_PROJECT list
-| OPT1_GH_SUBDIR[x]      | **ON** | Add content to GH_SUBDIR list
-| OPT1_GH_TAGNAME[x]     | **ON** | Add content to GH_TAGNAME list
-| OPT1_GH_TUPLE[x]       | **ON** | Add content to GH_TUPLE list
-| OPT1_INFO[x]           | **ON** | Add content to INFO list
-| OPT1_INSTALL_TARGET[x] | **ON** | Add content to INSTALL_TARGET list
-| OPT1_KEYWORDS[x]       | **ON** | Add content to KEYWORDS list
-| OPT1_LDFLAGS[x]        | **ON** | Add content to LDFLAGS list
-| OPT1_MAKE_ARGS[x]      | **ON** | Add content to MAKE_ARGS list
-| OPT1_MAKE_ENV[x]       | **ON** | Add content to MAKE_ENV list
-| OPT1_PATCHFILES[x]     | **ON** | Add content to PATCHFILES list
-| OPT1_PLIST_SUB[x]      | **ON** | Add content to PLIST_SUB list
-| OPT0_QMAKE[X]          | OFF    | Add content to QMAKE_ARGS
-| OPT1_QMAKE[X]          | **ON** | Add content to QMAKE_ARGS
-| OPT1_SUB_FILES[x]      | **ON** | Add content to SUB_FILES list
-| OPT1_SUB_LIST[x]       | **ON** | Add content to SUB_LIST list
-| OPT1_TEST_TARGET[x]    | **ON** | Add content to TEST_TARGET list
-| OPT1_USES[x]           | **ON** | Add content to USES list
+| OPT1_ALL_TARGET[x]       | **ON** | Add content to ALL_TARGET list
+| OPT1_CFLAGS[x]           | **ON** | Add content to CFLAGS list
+| OPT0_CMAKE[X]            | OFF    | Add content to CMAKE_ARGS 
+| OPT1_CMAKE[X]            | **ON** | Add content to CMAKE_ARGS
+| OPT2_CMAKE_BOOL_T[X]     | OFF    | Add "-D{content}:BOOL=false" to CMAKE_ARGS
+| " "                      | **ON** | Add "-D{content}:BOOL=true" to CMAKE_ARGS
+| OPT2_CMAKE_BOOL_F[X]     | OFF    | Add "-D{content}:BOOL=true" to CMAKE_ARGS
+| " "                      | **ON** | Add "-D{content}:BOOL=false" to CMAKE_ARGS
+| OPT2_CONFIGURE_ENABLE[X] | OFF    | Add "--disable-{content}" to CONFIGURE_ARGS list
+| " "                      | **ON** | Add "--enable-{content}" to CONFIGURE_ARGS list
+| OPT2_CONFIGURE_WITH[X]   | OFF    | Add "--without-{content}" to CONFIGURE_ARGS list
+| " "                      | **ON** | Add "--with-{content}" to CONFIGURE_ARGS list
+| OPT1_CONFIGURE_ENV[x]    | **ON** | Add content to CONFIGURE_ENV list
+| OPT0_CONFIGURE_ARGS[X]   | OFF    | Add content to CONFIGURE_ARGS list
+| OPT1_CONFIGURE_ARGS[X]   | **ON** | Add content to CONFIGURE_ARGS list
+| OPT1_CPPFLAGS[x]         | **ON** | Add content to CPPFLAGS list
+| OPT1_DF_INDEX[x]         | **ON** | Add content to DF_INDEX list
+| OPT1_EXTRA_PATCHES[x]    | **ON** | Add content to EXTRA_PATCHES list
+| OPT1_EXTRACT_ONLY[x]     | **ON** | Add content to EXTRA_PATCHES list
+| OPT1_GH_ACCOUNT[x]       | **ON** | Add content to GH_ACCOUNT list
+| OPT1_GH_PROJECT[x]       | **ON** | Add content to GH_PROJECT list
+| OPT1_GH_SUBDIR[x]        | **ON** | Add content to GH_SUBDIR list
+| OPT1_GH_TAGNAME[x]       | **ON** | Add content to GH_TAGNAME list
+| OPT1_GH_TUPLE[x]         | **ON** | Add content to GH_TUPLE list
+| OPT1_INFO[x]             | **ON** | Add content to INFO list
+| OPT1_INSTALL_TARGET[x]   | **ON** | Add content to INSTALL_TARGET list
+| OPT1_KEYWORDS[x]         | **ON** | Add content to KEYWORDS list
+| OPT1_LDFLAGS[x]          | **ON** | Add content to LDFLAGS list
+| OPT1_MAKE_ARGS[x]        | **ON** | Add content to MAKE_ARGS list
+| OPT1_MAKE_ENV[x]         | **ON** | Add content to MAKE_ENV list
+| OPT1_PATCHFILES[x]       | **ON** | Add content to PATCHFILES list
+| OPT1_PLIST_SUB[x]        | **ON** | Add content to PLIST_SUB list
+| OPT0_QMAKE[X]            | OFF    | Add content to QMAKE_ARGS
+| OPT1_QMAKE[X]            | **ON** | Add content to QMAKE_ARGS
+| OPT1_SUB_FILES[x]        | **ON** | Add content to SUB_FILES list
+| OPT1_SUB_LIST[x]         | **ON** | Add content to SUB_LIST list
+| OPT1_TEST_TARGET[x]      | **ON** | Add content to TEST_TARGET list
+| OPT1_USES[x]             | **ON** | Add content to USES list
 
 
 
