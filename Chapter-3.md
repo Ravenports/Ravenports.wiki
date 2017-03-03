@@ -266,7 +266,7 @@ This defines the total set of options known to the port.  All non-main variants 
 ```
 OPTIONS_AVAILABLE=      IPV6 DEBUG LDAP SHARED SSL GNUTLS
 ```
-Requirements: mandatory list, all-caps items, define as "none" if no options 
+Requirements: mandatory list, all-caps items, define as "none" if no options, 14-character length limit per option name
 
 ### VOPTS
 
