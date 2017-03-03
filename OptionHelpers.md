@@ -3,6 +3,7 @@ The setting of every option can modify specification variables.  This is a compl
 | Name of variable  | Opt X | Result |
 | :---              | :---: | :---   |
 | [\[x]].1.ALL_TARGET       | **ON** | Add content to ALL_TARGET list
+| [\[x]].1.BROKEN           | **ON** | Add content to BROKEN list
 | [\[x]].1.BUILD_DEPENDS    | **ON** | Add content to BUILD_DEPENDS list
 | [\[x]].1.CFLAGS           | **ON** | Add content to CFLAGS list
 | [\[x]].0.CMAKE_ARGS       | OFF    | Add content to CMAKE_ARGS list
