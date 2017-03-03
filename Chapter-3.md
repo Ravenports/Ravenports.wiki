@@ -320,9 +320,9 @@ There are several variations:
 
 | Pattern | Example |
 | :---    | :---    |
-| BROKEN= | BROKEN= Unfetchable, upstream disappeared (Skips port unconditionally)
-| BROKEN_${ARCH_STANDARD}= | BROKEN_x86_64= segfault at runtime (Skips port on amd64 and x86_64 machines on all platforms)
-| BROKEN_${OPSYS}= | BROKEN_DragonFly= camera driver not implemented (Skips port on specific OS (consider using NOT_FOR_OPSYS))
+| BROKEN= | BROKEN= Unfetchable (Skips port unconditionally)
+| BROKEN_${ARCH_STANDARD}= | BROKEN_x86_64= runtime segfault (Skips port on amd64 and x86_64 machines on all platforms)
+| BROKEN_${OPSYS}= | BROKEN_DragonFly= driver missing (Skips port on specific OS (consider using NOT_FOR_OPSYS))
 | BROKEN_LTE_${OPSYS}_${MAJOR}= | BROKEN_LTE_FreeBSD_11= something (Skips port on FreeBSD 11 and earlier)
 | BROKEN_GTE_${OPSYS}_${MAJOR}= | BROKEN_GTE_FreeBSD_10= something (Skips port on FreeBSD 10 and later)
 | BROKEN_${OPSYS}_${MAJOR}=     | BROKEN_FreeBSD_10= something (Skips port on FreeBSD 10)
