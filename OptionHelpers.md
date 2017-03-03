@@ -42,6 +42,7 @@ The setting of every option can modify specification variables.  This is a compl
 | OPT1_SUB_LIST[x]         | **ON** | Add content to SUB_LIST list
 | OPT1_TEST_TARGET[x]      | **ON** | Add content to TEST_TARGET list
 | OPT1_USES[x]             | **ON** | Add content to USES list
-
+| OPT0_VARS[x]_= FOO=bar_  | OFF    | Set or append FOO with "bar" 
+| OPT1_VARS[x]_= FOO=bar_  | **ON** | Set or append FOO with "bar"
 
 
