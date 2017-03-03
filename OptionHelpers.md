@@ -7,16 +7,16 @@ The setting of every option can modify specification variables.  This is a compl
 | [\[x]].0.CMAKE_ARGS       | OFF    | Add content to CMAKE_ARGS list
 | [\[x]].1.CMAKE_ARGS       | **ON** | Add content to CMAKE_ARGS list
 | [\[x]].2.CMAKE_BOOL_T     | OFF    | Add "-D{content}:BOOL=false" to CMAKE_ARGS
-| " "                       | **ON** | Add "-D{content}:BOOL=true" to CMAKE_ARGS
+|                           | **ON** | Add "-D{content}:BOOL=true" to CMAKE_ARGS
 | [\[x]].2.CMAKE_BOOL_F     | OFF    | Add "-D{content}:BOOL=true" to CMAKE_ARGS
-| " "                       | **ON** | Add "-D{content}:BOOL=false" to CMAKE_ARGS
+|                           | **ON** | Add "-D{content}:BOOL=false" to CMAKE_ARGS
 | [\[x]].0.CONFIGURE_ARGS   | OFF    | Add content to CONFIGURE_ARGS list
 | [\[x]].1.CONFIGURE_ARGS   | **ON** | Add content to CONFIGURE_ARGS list
 | [\[x]].2.CONFIGURE_ENABLE | OFF    | Add "--disable-{content}" to CONFIGURE_ARGS list
-| " "                       | **ON** | Add "--enable-{content}" to CONFIGURE_ARGS list
+|                           | **ON** | Add "--enable-{content}" to CONFIGURE_ARGS list
 | [\[x]].1.CONFIGURE_ENV    | **ON** | Add content to CONFIGURE_ENV list
 | [\[x]].2.CONFIGURE_WITH   | OFF    | Add "--without-{content}" to CONFIGURE_ARGS list
-| " "                       | **ON** | Add "--with-{content}" to CONFIGURE_ARGS list
+|                           | **ON** | Add "--with-{content}" to CONFIGURE_ARGS list
 | [\[x]].1.CPPFLAGS         | **ON** | Add content to CPPFLAGS list
 | [\[x]].1.DF_INDEX         | **ON** | Add content to DF_INDEX list
 | [\[x]].1.EXTRA_PATCHES    | **ON** | Add content to EXTRA_PATCHES list
@@ -44,5 +44,3 @@ The setting of every option can modify specification variables.  This is a compl
 | [\[x]].1.USES             | **ON** | Add content to USES list
 | [\[x]].0.VARS_= FOO=bar_  | OFF    | Set or append FOO with "bar" 
 | [\[x]].1.VARS_= FOO=bar_  | **ON** | Set or append FOO with "bar"
-
-
