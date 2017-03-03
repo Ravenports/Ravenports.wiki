@@ -11,6 +11,8 @@ The setting of every option can modify specification variables.  This is a compl
 | OPT0_CMAKE_BOOL_F[X]   | OFF    | Add "-D{content}:BOOL=true" to CMAKE_ARGS
 | OPT1_CMAKE_BOOL_F[X]   | **ON** | Add "-D{content}:BOOL=false" to CMAKE_ARGS
 | OPT1_CONFIGURE_ENV[x]  | **ON** | Add content to CONFIGURE_ENV list
+| OPT0_CONFIGURE_ARGS[X] | OFF    | Add content to CONFIGURE_ARGS list
+| OPT1_CONFIGURE_ARGS[X] | **ON** | Add content to CONFIGURE_ARGS list
 | OPT1_CPPFLAGS[x]       | **ON** | Add content to CPPFLAGS list
 | OPT1_DF_INDEX[x]       | **ON** | Add content to DF_INDEX list
 | OPT1_EXTRA_PATCHES[x]  | **ON** | Add content to EXTRA_PATCHES list
