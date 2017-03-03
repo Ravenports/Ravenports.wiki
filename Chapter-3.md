@@ -326,7 +326,7 @@ There are several variations:
 | BROKEN_LTE_${OPSYS}_${MAJOR}= | BROKEN_LTE_FreeBSD_11= something (Skips port on FreeBSD 11 and earlier)
 | BROKEN_GTE_${OPSYS}_${MAJOR}= | BROKEN_GTE_FreeBSD_10= something (Skips port on FreeBSD 10 and later)
 | BROKEN_${OPSYS}_${MAJOR}=     | BROKEN_FreeBSD_10= something (Skips port on FreeBSD 10)
-| BROKEN_${OPSYS}\_${MAJOR}\_${ARCH_STANDARD}= | BROKEN_FreeBSD_12_aarch64 = something (Skips port on FreeBSD 12 ARM64)
+| BROKEN_${OPSYS}\_${MAJOR}\_ ${ARCH_STANDARD}= | BROKEN_FreeBSD_12_aarch64 = something (Skips port on FreeBSD 12 ARM64)
 
 Requirement: optional, use as many unique variations as necessary
 
