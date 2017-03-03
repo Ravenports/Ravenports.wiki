@@ -10,13 +10,13 @@ The setting of every option can modify specification variables.  This is a compl
 | " "                      | **ON** | Add "-D{content}:BOOL=true" to CMAKE_ARGS
 | OPT2_CMAKE_BOOL_F[X]     | OFF    | Add "-D{content}:BOOL=true" to CMAKE_ARGS
 | " "                      | **ON** | Add "-D{content}:BOOL=false" to CMAKE_ARGS
-| OPT2_CONFIGURE_ENABLE[X] | OFF    | Add "--disable-{content}" to CONFIGURE_ARGS list
-| " "                      | **ON** | Add "--enable-{content}" to CONFIGURE_ARGS list
-| OPT2_CONFIGURE_WITH[X]   | OFF    | Add "--without-{content}" to CONFIGURE_ARGS list
-| " "                      | **ON** | Add "--with-{content}" to CONFIGURE_ARGS list
-| OPT1_CONFIGURE_ENV[x]    | **ON** | Add content to CONFIGURE_ENV list
 | OPT0_CONFIGURE_ARGS[X]   | OFF    | Add content to CONFIGURE_ARGS list
 | OPT1_CONFIGURE_ARGS[X]   | **ON** | Add content to CONFIGURE_ARGS list
+| OPT2_CONFIGURE_ENABLE[X] | OFF    | Add "--disable-{content}" to CONFIGURE_ARGS list
+| " "                      | **ON** | Add "--enable-{content}" to CONFIGURE_ARGS list
+| OPT1_CONFIGURE_ENV[x]    | **ON** | Add content to CONFIGURE_ENV list
+| OPT2_CONFIGURE_WITH[X]   | OFF    | Add "--without-{content}" to CONFIGURE_ARGS list
+| " "                      | **ON** | Add "--with-{content}" to CONFIGURE_ARGS list
 | OPT1_CPPFLAGS[x]         | **ON** | Add content to CPPFLAGS list
 | OPT1_DF_INDEX[x]         | **ON** | Add content to DF_INDEX list
 | OPT1_EXTRA_PATCHES[x]    | **ON** | Add content to EXTRA_PATCHES list
@@ -26,6 +26,7 @@ The setting of every option can modify specification variables.  This is a compl
 | OPT1_GH_SUBDIR[x]        | **ON** | Add content to GH_SUBDIR list
 | OPT1_GH_TAGNAME[x]       | **ON** | Add content to GH_TAGNAME list
 | OPT1_GH_TUPLE[x]         | **ON** | Add content to GH_TUPLE list
+| OPT1_IMPLIES[x]          | **ON** | Causes content to be set ON also
 | OPT1_INFO[x]             | **ON** | Add content to INFO list
 | OPT1_INSTALL_TARGET[x]   | **ON** | Add content to INSTALL_TARGET list
 | OPT1_KEYWORDS[x]         | **ON** | Add content to KEYWORDS list
@@ -34,6 +35,7 @@ The setting of every option can modify specification variables.  This is a compl
 | OPT1_MAKE_ENV[x]         | **ON** | Add content to MAKE_ENV list
 | OPT1_PATCHFILES[x]       | **ON** | Add content to PATCHFILES list
 | OPT1_PLIST_SUB[x]        | **ON** | Add content to PLIST_SUB list
+| OPT1_PREVENTS            | **ON** | Causes content to set content OFF
 | OPT0_QMAKE[X]            | OFF    | Add content to QMAKE_ARGS
 | OPT1_QMAKE[X]            | **ON** | Add content to QMAKE_ARGS
 | OPT1_SUB_FILES[x]        | **ON** | Add content to SUB_FILES list
