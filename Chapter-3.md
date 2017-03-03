@@ -310,6 +310,25 @@ OPT_ON[aarch]=          INTEGRATED_AS
 ```
 Requirements: optional
 
+## Relevance-Related Components
+
+### BROKEN variations
+
+The BROKEN designation is reserved for ports that currently do not compile, install, deinstall, or run correctly. Use it for ports where the problem is believed to be temporary.  It is also used on OS releases where the port builds on at least one other release of the same operating system.
+
+There are several variations:
+
+| Pattern | Example | Description |
+| :---    | :---    | :---        |
+| BROKEN= | BROKEN= Unfetchable, upstream disappeared | Skips port unconditionally
+| BROKEN_${ARCH}= | BROKEN_x86_64= segfault at runtime | Skips port on amd64 and x86_64 machines on all platforms
+| BROKEN_${OPSYS}= | BROKEN_DragonFly= camera driver not implemented | Skips port on specific OS (consider using NOT_FOR_OPSYS)
+| BROKEN_LTE_${OPSYS}_${MAJOR}= | BROKEN_LTE_FreeBSD_11= something | Skips port on FreeBSD 11 and earlier
+| BROKEN_GTE_${OPSYS}_${MAJOR}= | BROKEN_GTE_FreeBSD_10= something | Skips port on FreeBSD 10 and later
+| BROKEN_${OPSYS}_${MAJOR}=     | BROKEN_FreeBSD_10= something     | Skips port on FreeBSD 10
+| BROKEN_${OPSYS}\_${MAJOR}\_${ARCH}= | BROKEN_FreeBSD_12_aarch64 = something | Skips port on FreeBSD 12 ARM64
+
+
 ## Extraction-Related Components
 
 ### EXTRACT_ONLY
