@@ -29,7 +29,6 @@ The setting of every option can modify specification variables.  This is a compl
 | [\[x]].1.GH_SUBDIR        | **ON** | Add content to GH_SUBDIR list
 | [\[x]].1.GH_TAGNAME       | **ON** | Add content to GH_TAGNAME list
 | [\[x]].1.GH_TUPLE         | **ON** | Add content to GH_TUPLE list
-| [\[x]].1.IGNORE           | **ON** | Add content to IGNORE
 | [\[x]].1.IMPLIES          | **ON** | Causes content to be set ON also
 | [\[x]].1.INFO             | **ON** | Add content to INFO list
 | [\[x]].1.INSTALL_TARGET   | **ON** | Add content to INSTALL_TARGET list
