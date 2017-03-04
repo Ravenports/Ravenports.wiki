@@ -169,6 +169,21 @@ SDESC[lite]=            Joe's Own Editor without spellcheck
 ```
 Requirements: String, Mandatory, one per variant, meets enforceable guidelines listed above
 
+### HOMEPAGE
+
+The HOMEPAGE is the URL to the official WWW homepage, or at least the most common one. If the URI is the root of the website or directory, it must be terminated with a slash.  If no web page can be considered as the port's homepage, set the value to "none".  The URL must start with "http://" or "https://".
+
+```
+HOMEPAGE=               http://www.icecast.org/ezstream.php
+```
+```
+HOMEPAGE=               https://www.gnu.org/software/make/
+```
+```
+HOMEPAGE=               none
+```
+Requirements: String, mandatory, must be "none" or valid URL.
+
 ### CONTACT
 
 The contact field is used to provide the name and email address of all persons charged with the primary maintenance of the port.  If the port is generated, the CONTACT is defined as "automaton".  If the port has no current maintainers, but is available to be assigned, the CONTACT is defined as "nobody".  Up to three points of contact can be assigned, and all are to be considered equivalent (that is, any of them can alter the port and it's assumed they communique between them).
