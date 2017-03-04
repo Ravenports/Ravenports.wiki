@@ -270,7 +270,7 @@ Requirements: mandatory list, all-caps items, define as "none" if no options, 14
 
 ### OPTIONS_STANDARD
 
-The OPTIONS_STANDARD list defines the subset of total options.  It must be defined.  The value has to be either "none" or a perfect subset of the available options.
+The OPTIONS_STANDARD list defines the subset of total options.  It must be defined.  The value has to be either "none" or a perfect subset of the available options.  Options excluded from the subset are still evaluated and they are considered "OFF".  The user will only be allowed to toggle the listed options, and in fact will not see any other options other than what is listed.
 ```
 OPTIONS_STANDARD=       SHARED SSL
 ```
