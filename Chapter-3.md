@@ -585,7 +585,7 @@ Requirement: optional list.  May contain spaces if contained within quotes.
 
 The MAKE_ARGS is a list of extra arguments to sub-make in build and install stages.  It contains the DESTDIR definition by default.
 ```
-MAKE_ARGS=              PROG=${PORTNAME} CXX="${CXX}" LIB="-pthread"
+MAKE_ARGS=              PROG=execprog CXX="{{CXX}}" LIB="-pthread"
 ```
 Requirement: optional list.  May contain spaces if contained within quotes.
 
