@@ -589,6 +589,14 @@ MAKE_ARGS=              PROG=execprog CXX="{{CXX}}" LIB="-pthread"
 ```
 Requirement: optional list.  May contain spaces if contained within quotes.
 
+### ALL_TARGET
+
+This is the build target for the vendor makefile.  It is set to "all" by default.  There may be multiple targets called.
+```
+MAKE_ARGS=              buildme manpages
+```
+Requirement: optional list.
+
 ### DESTDIRNAME
 
 The DESTDIRNAME variable defines the _name of the variable_ definition then temporary staging area for the installation (to iterate: it's not defining the path, but the variable name).  The default is "DESTDIR".
@@ -602,6 +610,14 @@ Requirement: optional string
 If DESTDIR_VIA_ENV is defined to "yes" then set ${DESTDIRNAME} in MAKE_ENV instead of MAKE_ARGS.  It is used extremely rarely.
 ```
 DESTDIR_VIA_ENV=        yes
+```
+Requirements: optional, but must be set to "yes" if defined.
+
+### SINGLE_JOB
+
+if SINGLE_JOB is defined to "yes" then make will be prevented from spawning parallel jobs.  Building all targets serially is required when the vendor makefile fails to define target dependencies correctly, thus introducing build races.  By default, the raventool will use all available cpus when building a port.
+```
+SINGLE_JOB=             yes
 ```
 Requirements: optional, but must be set to "yes" if defined.
 
