@@ -589,11 +589,11 @@ MAKE_ARGS=              PROG=execprog CXX="{{CXX}}" LIB="-pthread"
 ```
 Requirement: optional list.  May contain spaces if contained within quotes.
 
-### ALL_TARGET
+### BUILD_TARGET
 
 This is the build target for the vendor makefile.  It is set to "all" by default.  There may be multiple targets called.
 ```
-MAKE_ARGS=              buildme manpages
+BUILD_TARGET=           all manpages
 ```
 Requirement: optional list.
 
