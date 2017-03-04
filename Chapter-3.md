@@ -274,7 +274,7 @@ The OPTIONS_STANDARD list defines the subset of total options.  It must be defin
 ```
 OPTIONS_STANDARD=       SHARED SSL
 ```
-Requirements: mandatory list, all-caps items that match OPTIONS_AVAILABLE items, define as "none" if main variant is to have no options.
+Requirements: mandatory list, all-caps items that match OPTIONS_AVAILABLE items, define as "none" if standard variant is to have no options.
 
 ### VOPTS
 
