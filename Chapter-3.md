@@ -268,6 +268,14 @@ OPTIONS_AVAILABLE=      IPV6 DEBUG LDAP SHARED SSL GNUTLS
 ```
 Requirements: mandatory list, all-caps items, define as "none" if no options, 14-character length limit per option name
 
+### OPTIONS_STANDARD
+
+The OPTIONS_STANDARD list defines the subset of total options.  It must be defined.  The value has to be either "none" or a perfect subset of the available options.
+```
+OPTIONS_STANDARD=       SHARED SSL
+```
+Requirements: mandatory list, all-caps items that match OPTIONS_AVAILABLE items, define as "none" if main variant is to have no options.
+
 ### VOPTS
 
 Variants are distinguished by options.  Thus if there is more than one variant, the OPTIONS_AVAILABLE setting must not be "none".  All non-main variants must have VOPTS defined.  For every option listed in OPTIONS_AVAILABLE, there must be the same option set in VOPTS to either "ON" or "OFF".
