@@ -621,5 +621,41 @@ SINGLE_JOB=             yes
 ```
 Requirements: optional, but must be set to "yes" if defined.
 
+## Flags and other settings that affect building
+
+### CFLAGS
+
+Additional switches to pass to the C compiler
+```
+CFLAGS=                 -DUNIX -I{{LOCALBASE}}/include/skillet
+```
+Requirement: optional list.
+			
+### CXXFLAGS
+
+Additional switches to pass to the C++ compiler
+```
+CXXFLAGS=               -fsigned-char
+                        -fomit-frame-pointer
+```
+Requirement: optional list.
+
+### CPPFLAGS
+
+Additional switches to pass to C/C++ pre-processor
+
+```
+CPPFLAGS=               -I{{.CURDIR}}/../alsa-lib/files
+```
+Requirement: optional list.
+
+### LDFLAGS
+
+Additional switches to pass to the linker
+```
+LDFLAGS=                -m -lintl
+```
+Requirement: optional list.
+
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
