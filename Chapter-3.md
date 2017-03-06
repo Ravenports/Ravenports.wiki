@@ -574,7 +574,7 @@ Requirements: optional, but must be set to "yes" if defined.
 
 ### SKIP_BUILD
 
-If there is nothing to build, the SKIP_BUILD variable has to be set to "yes".  This skips the build phase complete.
+If there is nothing to build, the SKIP_BUILD variable has to be set to "yes".  This skips the entire build sequence.
 ```
 SKIP_BUILD=             yes
 ```
@@ -641,6 +641,16 @@ Requirements: optional, but must be set to "yes" if defined.
 if SINGLE_JOB is defined to "yes" then make will be prevented from spawning parallel jobs.  Building all targets serially is required when the vendor makefile fails to define target dependencies correctly, thus introducing build races.  By default, the raventool will use all available cpus when building a port.
 ```
 SINGLE_JOB=             yes
+```
+Requirements: optional, but must be set to "yes" if defined.
+
+## Staging-related components
+
+### SKIP_INSTALL
+
+If there is nothing to install by the main do-install target, the SKIP_INSTALL variable has to be set to "yes".  This skips the do-install target but all other targets in the stage sequence are still enabled.
+```
+SKIP_INSTALL=           yes
 ```
 Requirements: optional, but must be set to "yes" if defined.
 
