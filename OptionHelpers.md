@@ -22,7 +22,6 @@ The setting of every option can modify specification variables.  This is a compl
 | [\[x]]CPPFLAGS_ON           | **ON** | Add content to CPPFLAGS list
 | [\[x]]DF_INDEX_ON           | **ON** | Add content to DF_INDEX list
 | [\[x]]EXTRA_PATCHES_ON      | **ON** | Add content to EXTRA_PATCHES list
-| [\[x]]EXTRACT_DEPENDS_ON    | **ON** | Add content to EXTRACT_DEPENDS list
 | [\[x]]EXTRACT_ONLY_ON       | **ON** | Add content to EXTRA_ONLY list
 | [\[x]]GH_ACCOUNT_ON         | **ON** | Add content to GH_ACCOUNT list
 | [\[x]]GH_PROJECT_ON         | **ON** | Add content to GH_PROJECT list
