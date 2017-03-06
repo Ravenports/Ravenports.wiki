@@ -343,7 +343,7 @@ The BROKEN array uses the same exact indices as OPT_ON above.  The "all", "${OPS
 
 The OPSYS versions can be further refined to specific releases, release ranges (in the form of greater-than-R and less-than-R), and release-arch combinations.  To define specific release or range of releases, use patterns "REL_${MAJOR}: ", "GTE_${MAJOR}: " (greater than or equals), and "LTE_${MAJOR}: " (less than or equals).  To isolate a specific release/arch combination, use the "${STANDARD_ARCH}_${MAJOR}: " pattern.
 
-Recommendation: Considering using NOT_FOR_OPSYS instead of BROKEN[${BROKEN}] and
+Recommendation: Considering using NOT_FOR_OPSYS instead of BROKEN[${OPSYS}] and
 NOT_FOR_ARCH instead of BROKEN[${ARCH_STANDARD}] if the issue is not temporary.
 ```
 BROKEN[all]=            Unfetchable (Skips port unconditionally)
