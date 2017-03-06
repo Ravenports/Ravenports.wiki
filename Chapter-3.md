@@ -372,11 +372,11 @@ ONLY_FOR_OPSYS=         freebsd dragonfly
 ```
 requirement: optional, use once.  Cannot be used with NOT_FOR_OPSYS
 
-### NOT_FOR_ARCHES
+### NOT_FOR_ARCH
 
-When a port is known not to support a specific architecture, list it at NOT_FOR_ARCHES.  Given the current small number of architectures supported by Ravenports, there is not yet a counterpart "ONLY_FOR_ARCHES".  This could change when more architectures are added.
+When a port is known not to support a specific architecture, list it at NOT_FOR_ARCH.  Given the current small number of architectures supported by Ravenports, there is not yet a counterpart "ONLY_FOR_ARCH".  This could change when more architectures are added.
 ```
-NOT_FOR_ARCHES=         aarch64 i386
+NOT_FOR_ARCH=           aarch64 i386
 ```
 requirement: optional, use once.
 
