@@ -339,17 +339,9 @@ Requirements: optional
 
 The BROKEN designation is reserved for ports that currently do not compile, install, deinstall, or run correctly. Use it for ports where the problem is believed to be temporary.  It is also used on OS releases where the port builds on at least one other release of the same operating system.
 
-There are several variations:
+The BROKEN array uses the same exact indices as OPT_ON above.  The "all", "${OPSYS}", and "${STANDARD_ARCH}" are straight-forward: They represent broken in all cases, a specific operating system, or a specific arctitecture.  Each item on the list is an additional reason for the broken (so if a port is marked broken for multiple reasons, all the reasons are displayed).
 
-| Pattern | Example |
-| :---    | :---    |
-| BROKEN= | BROKEN= Unfetchable (Skips port unconditionally)
-| BROKEN_${ARCH_STANDARD}= | BROKEN_x86_64= runtime segfault (Skips port on amd64 and x86_64 machines on all platforms)
-| BROKEN_${OPSYS}= | BROKEN_DragonFly= driver missing (Skips port on specific OS (consider using NOT_FOR_OPSYS))
-| BROKEN_LTE_${OPSYS}_${MAJOR}= | BROKEN_LTE_FreeBSD_11= something (Skips port on FreeBSD 11 and earlier)
-| BROKEN_GTE_${OPSYS}_${MAJOR}= | BROKEN_GTE_FreeBSD_10= something (Skips port on FreeBSD 10 and later)
-| BROKEN_${OPSYS}_${MAJOR}=     | BROKEN_FreeBSD_10= something (Skips port on FreeBSD 10)
-| BROKEN_${OPSYS}\_${MAJOR}\_ ${ARCH_STANDARD}= | BROKEN_FreeBSD_12_aarch64 = something (Skips port on FreeBSD 12 ARM64)
+The OPSYS versions can be further refined to specific releases, release ranges (in the form of greater-than-R and less-than-R), and release-arch combinations.  To define specific release or range of releases, use patterns "REL_${MAJOR}: ", "GTE_${MAJOR}: " (greater than or equals), and "LTE_${MAJOR}: " (less than or equals).  To isolate a specific release/arch combination, use the "${STANDARD_ARCH}_${MAJOR}: " pattern.
 
 Recommendation: Considering using NOT_FOR_OPSYS instead of BROKEN[${BROKEN}] and
 NOT_FOR_ARCH instead of BROKEN[${ARCH_STANDARD}] if the issue is not temporary.
@@ -357,9 +349,10 @@ NOT_FOR_ARCH instead of BROKEN[${ARCH_STANDARD}] if the issue is not temporary.
 BROKEN[all]=            Unfetchable (Skips port unconditionally)
 BROKEN[x86_64]=         Assembly hardcoded to 32-bit
 BROKEN[dragonfly]=      Requires ZFS support
+BROKEN[freebsd]=        REL_9: Does not build on FreeBSD RELEASE 9.x
 BROKEN[freebsd]=        GTE_10: For some reason, it doesn't build on FreeBSD 10 or later.
-BROKEN[dragonfly]=      LTE_4.6: For some reason, it doesn't build on DragonFly 4.6 or earlier
-BROKEN[freebsd]=        i386_9: For libc deficiency, does not build on FreeBSD/i386 RELEASE 9.x
+BROKEN[dragonfly]=      LTE_4.6: It doesn't build on DragonFly 4.6 or earlier
+BROKEN[freebsd]=        i386_9: Does not build on FreeBSD/i386 RELEASE 9.x
 ```
 Requirement: optional, use as many unique variations as necessary
 
