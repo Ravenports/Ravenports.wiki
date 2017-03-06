@@ -690,5 +690,13 @@ LDFLAGS=                -m -lintl
 ```
 Requirement: optional list.
 
+### OPTIMIZER_LEVEL
+
+This sets the -O flag in CFLAGS.  The default is "2", meaning the basic CFLAGS are "-pipe -O2".
+```
+OPTMIZER_LEVEL=         1
+```
+Requirement: optional integer value, range 1 to 3.
+
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
