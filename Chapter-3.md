@@ -351,6 +351,16 @@ There are several variations:
 | BROKEN_${OPSYS}_${MAJOR}=     | BROKEN_FreeBSD_10= something (Skips port on FreeBSD 10)
 | BROKEN_${OPSYS}\_${MAJOR}\_ ${ARCH_STANDARD}= | BROKEN_FreeBSD_12_aarch64 = something (Skips port on FreeBSD 12 ARM64)
 
+Recommendation: Considering using NOT_FOR_OPSYS instead of BROKEN[${BROKEN}] and
+NOT_FOR_ARCH instead of BROKEN[${ARCH_STANDARD}] if the issue is not temporary.
+```
+BROKEN[all]=            Unfetchable (Skips port unconditionally)
+BROKEN[x86_64]=         Assembly hardcoded to 32-bit
+BROKEN[dragonfly]=      Requires ZFS support
+BROKEN[freebsd]=        GTE_10: For some reason, it doesn't build on FreeBSD 10 or later.
+BROKEN[dragonfly]=      LTE_4.6: For some reason, it doesn't build on DragonFly 4.6 or earlier
+BROKEN[freebsd]=        i386_9: For libc deficiency, does not build on FreeBSD/i386 RELEASE 9.x
+```
 Requirement: optional, use as many unique variations as necessary
 
 ### NOT_FOR_OPSYS
