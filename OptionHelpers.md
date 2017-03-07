@@ -20,6 +20,7 @@ The setting of every option can modify specification variables.  This is a compl
 | [x].CONFIGURE_WITH_BOTH   | OFF    | Add "--without-{content}" to CONFIGURE_ARGS list
 |                             | **ON** | Add "--with-{content}" to CONFIGURE_ARGS list
 | [x].CPPFLAGS_ON           | **ON** | Add content to CPPFLAGS list
+| [x].CXXFLAGS_ON           | **ON** | Add content to CXXFLAGS list
 | [x].DF_INDEX_ON           | **ON** | Add content to DF_INDEX list
 | [x].EXTRA_PATCHES_ON      | **ON** | Add content to EXTRA_PATCHES list
 | [x].EXTRACT_ONLY_ON       | **ON** | Add content to EXTRA_ONLY list
