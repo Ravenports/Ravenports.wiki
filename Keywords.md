@@ -66,14 +66,14 @@ There are no limits; use as many as is applicable (within reason).
 
 | Language/Region specific categories |
 | :---------------------------------- |
-| Arabic |
-| Chinese |
-| French |
-| German |
-| Italian |
-| Japanese |
-| Korean |
-| Portuguese |
-| Russian |
-| Spanish |
-| Vietnamese |
+| arabic |
+| chinese |
+| french |
+| german |
+| italian |
+| japanese |
+| korean |
+| portuguese |
+| russian |
+| spanish |
+| vietnamese |
