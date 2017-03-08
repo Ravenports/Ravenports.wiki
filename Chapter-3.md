@@ -319,7 +319,7 @@ This array establishes the default options for the main variant.  The user can m
 | aarch64   | These options are set "ON" if ARCH is "aarch64"
 
 * None of the options listed in non-"all" lists can be present in "all" list.
-* For the opsys types, options "on" can also be conditional on release.  The format is "/{release}" which means that starting with the indicated release, the option is "ON" be default.
+* For the opsys types, options "on" can also be conditional on release.  The format is "/{release}" which means that starting with the indicated release, the option is "ON" be default.  The format of release can be with or without decimal points (e.g. SSL/10 and SSL/10.2 are both valid on FreeBSD.  SSL/10 would include release 10.0, 10.1, .. 10.n)
 * A second condition can be added to limit it further by arch.  The format is "/${release}/{arch1}|${arch2}".  There's no limit to listed arches (other than ravenports support) and the release is set to zero-length string if there's no release condition.
 
 This table will expand as additional operating systems and architectures are supported.
