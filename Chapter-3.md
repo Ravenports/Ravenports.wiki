@@ -341,7 +341,7 @@ The BROKEN designation is reserved for ports that currently do not compile, inst
 
 The BROKEN array uses the same exact indices as OPT_ON above.  The "all", "${OPSYS}", and "${STANDARD_ARCH}" are straight-forward: They represent broken in all cases, a specific operating system, or a specific arctitecture.  Each item on the list is an additional reason for the broken (so if a port is marked broken for multiple reasons, all the reasons are displayed).
 
-The OPSYS versions can be further refined to specific releases, release ranges (in the form of greater-than-R and less-than-R), and release-arch combinations.  To define specific release or range of releases, use patterns "REL_${release}: ", "GTE_${release}: " (greater than or equals), and "LTE_${release}: " (less than or equals).  To isolate a specific release/arch combination, use the "${STANDARD_ARCH}_${release}: " pattern.  The "release" variable can be in the ${OSREL} format (e.g. 9.3 for FreeBSD) or the major release format (e.g. 9 for FreeBSD). 
+The OPSYS versions can be further refined to specific releases, release ranges (in the form of greater-than-R and less-than-R), and release-arch combinations.  To define specific release or range of releases, use patterns "REL_${MAJOR}: ", "GTE_${release}: " (greater than or equals), and "LTE_${release}: " (less than or equals).  To isolate a specific release/arch combination, use the "${STANDARD_ARCH}_${MAJOR}: " pattern.  The "release" variable can be in the ${OSREL} format (e.g. 9.3 for FreeBSD) or the ${MAJOR} release format (e.g. 9 for FreeBSD). 
 
 Recommendation: Considering using NOT_FOR_OPSYS instead of BROKEN[${OPSYS}] and
 NOT_FOR_ARCH instead of BROKEN[${ARCH_STANDARD}] if the issue is not temporary.
