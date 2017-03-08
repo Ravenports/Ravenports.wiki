@@ -350,7 +350,7 @@ BROKEN[all]=            Unfetchable (Skips port unconditionally)
 BROKEN[x86_64]=         Assembly hardcoded to 32-bit
 BROKEN[dragonfly]=      Requires ZFS support
 BROKEN[freebsd]=        REL_9: Does not build on FreeBSD RELEASE 9.x
-BROKEN[freebsd]=        GTE_10.2: For some reason, it doesn't build on FreeBSD 10.2 or later.
+BROKEN[freebsd]=        GTE_10.2: Dunno, it doesn't build on FreeBSD 10.2 or later.
 BROKEN[dragonfly]=      LTE_4.6: It doesn't build on DragonFly 4.6 or earlier
 BROKEN[freebsd]=        i386_9: Does not build on FreeBSD/i386 RELEASE 9.x
 ```
