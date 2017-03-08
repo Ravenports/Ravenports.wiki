@@ -8,10 +8,10 @@ The setting of every option can modify specification variables.  This is a compl
 | [x].CFLAGS_ON             | **ON** | Add content to CFLAGS list
 | [x].CMAKE_ARGS_OFF        | OFF    | Add content to CMAKE_ARGS list
 | [x].CMAKE_ARGS_ON         | **ON** | Add content to CMAKE_ARGS list
-| [x].CMAKE_BOOL_T_BOTH     | OFF    | Add "-D{content}:BOOL=false" to CMAKE_ARGS
-|                             | **ON** | Add "-D{content}:BOOL=true" to CMAKE_ARGS
 | [x].CMAKE_BOOL_F_BOTH     | OFF    | Add "-D{content}:BOOL=true" to CMAKE_ARGS
 |                             | **ON** | Add "-D{content}:BOOL=false" to CMAKE_ARGS
+| [x].CMAKE_BOOL_T_BOTH     | OFF    | Add "-D{content}:BOOL=false" to CMAKE_ARGS
+|                             | **ON** | Add "-D{content}:BOOL=true" to CMAKE_ARGS
 | [x].CONFIGURE_ARGS_OFF    | OFF    | Add content to CONFIGURE_ARGS list
 | [x].CONFIGURE_ARGS_ON     | **ON** | Add content to CONFIGURE_ARGS list
 | [x].CONFIGURE_ENABLE_BOTH | OFF    | Add "--disable-{content}" to CONFIGURE_ARGS list
