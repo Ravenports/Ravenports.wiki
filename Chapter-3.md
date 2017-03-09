@@ -657,6 +657,23 @@ SKIP_INSTALL=           yes
 ```
 Requirements: optional, but must be set to "yes" if defined.
 
+### INSTALL_TARGET
+
+This is the install target for the vendor makefile.  It is set to "install" by default.  There may be multiple targets called.  A common setting for GNU makefiles is "install-strip" which will be interpreted as "install" if WITH_DEBUG is defined.
+
+```
+INSTALL_TARGET=         install-strip
+```
+requirement: optional list
+
+### INSTALL_WRKSRC
+
+This indicates the current working directory when the ${MAKEFILE} is executed on the install target.  The default value is ${WRKSRC}.
+```
+INSTALL_WRKSRC=         {{WRKSRC}}/build
+```
+Requirement: optional, single string
+
 ## Flags and other settings that affect building
 
 ### CFLAGS
