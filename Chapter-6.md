@@ -53,5 +53,16 @@ Add the directory to manifest like any other. For example:
 @dir some/directory
 ```
 
+## Configuration files
+If the port installs configuration file do not list them in pkg-plist. That will cause pkg delete to remove files that have been carefully edited by the user, and a re-installation will wipe them out.
+
+Instead, install sample files with a filename.sample extension. The @sample macro automates configuration file handling. For each sample file, add a line to the manifest:
+```
+@sample etc/orbit.conf.sample
+```
+If there is a very good reason not to install a working configuration file by default, only list the sample filename in the manifest, without the @sample followed by a space part, and add a message pointing out that the user must copy and edit the file before the software will work.
+
+
+
 | Previous Chapter: [Distinfo](../wiki/Chapter-5) | [home](Ravenporters_Guide) | Next Chapter: [Files and Patches](../wiki/Chapter-7)  |
 | ----- |:-----:| -----:|
