@@ -14,7 +14,7 @@ lib/X11/oneko/mouse.xpm
 
 The manifests are named in the following patterns:
 * "plist." followed by the subpackage name
-* "plist." + <subpackage name> + "." + <variant>
+* "plist." + < subpackage name > + "." + < variant >
 
 Normally manifests for a subpackage are either 2 components, or 3 components.  However, if both types apply to a subpackage, the 3-component version takes priority.
 
