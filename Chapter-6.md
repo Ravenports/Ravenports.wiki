@@ -62,7 +62,16 @@ Instead, install sample files with a filename.sample extension. The @sample macr
 ```
 If there is a very good reason not to install a working configuration file by default, only list the sample filename in the manifest, without the @sample followed by a space part, and add a message pointing out that the user must copy and edit the file before the software will work.
 
-
+> **Note**  
+> The sample configuration files should always have the .sample suffix. If for some historical reason using the standard suffix is not possible, or if the sample files come from some other directory, use this construct:
+> ```
+> @sample etc/orbit.conf-dist etc/orbit.conf
+> ```
+> or
+> ```
+> @sample %%EXAMPLESDIR%%/orbit.conf etc/orbit.conf
+> ```
+> The format is @sample sample-file actual-config-file.
 
 | Previous Chapter: [Distinfo](../wiki/Chapter-5) | [home](Ravenporters_Guide) | Next Chapter: [Files and Patches](../wiki/Chapter-7)  |
 | ----- |:-----:| -----:|
