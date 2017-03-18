@@ -8,19 +8,19 @@ All files listed below are to be located in the **files** subdirectory.
 
 ### pkg-message-[subpackage]
 
-To display a message when the package is installed, place the message in files/pkg-message. This capability is often useful to display additional installation steps to be taken after a pkg install or to display licensing information.  If files/pkg-message.in is present, it must be listed in SUB_FILES.  It is an error if both are present.
+To display a message when the package is installed, place the message in files/pkg-message. This capability is often useful to display additional installation steps to be taken after a pkg install or to display licensing information.  If files/pkg-message-[subpackage].in is present, it must be listed in SUB_FILES.  It is an error if both are present.
 
 ### pkg-message-[subpackage]-[opsys]
 
-This is an operating system-specific message that is appended to any existing pkg-message.  The [opsys] must be one of the supported platforms written in lowercase, e.g. files/pkg-message-dragonfly or files/pkg-message-sunos.in.  
+This is an operating system-specific message that is appended to any existing pkg-message.  The [opsys] must be one of the supported platforms written in lowercase, e.g. files/pkg-message-single-dragonfly or files/pkg-message-server-sunos.in.  
 
 ### pkg-message-[subpackage]-[opsys]-[arch]
 
-This is an operating and architecture specific message that is appended to any existing pkg-message definitions.  The [opsys] is subject to the same rules and above and the [arch] is one of the standard architecture definitions, e.g. files/pkg-message-freebsd-i386 or files/pkg-message-netbsd-x86_64.in.
+This is an operating and architecture specific message that is appended to any existing pkg-message definitions.  The [opsys] is subject to the same rules and above and the [arch] is one of the standard architecture definitions, e.g. files/pkg-message-complete-freebsd-i386 or files/pkg-message-client-netbsd-x86_64.in.
 
 ### pkg-message-[subpackage]-[arch]
 
-This is an architecture-specific message that applies to all supported platforms.  The rules for [arch] are the same as above, e.g. files/pkg-message-i386 or files/pkg-message-aarch64.in.  The message is appended to any previously defined messages. 
+This is an architecture-specific message that applies to all supported platforms.  The rules for [arch] are the same as above, e.g. files/pkg-message-single-i386 or files/pkg-message-complete-aarch64.in.  The message is appended to any previously defined messages. 
 
 ### pkg-install-[subpackage]
 
