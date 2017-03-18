@@ -8,7 +8,7 @@
 1. [Descriptions](Chapter-4)
 1. [Distinfo](Chapter-5)
 1. [Manifests](Chapter-6)
-1. Files and Patches
+1. [Files and Patches](Chapter-7)
 1. Scripts
 1. Standard file substitutions
 1. Special considerations
