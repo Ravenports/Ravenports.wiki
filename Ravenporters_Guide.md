@@ -6,8 +6,8 @@
 1. [Making a new port](Chapter-2)
 1. [Specification](Chapter-3)
 1. [Descriptions](Chapter-4)
-1. Distinfo
-1. Manifests
+1. [Distinfo](Chapter-5)
+1. [Manifests](Chapter-6)
 1. Files and Patches
 1. Scripts
 1. Standard file substitutions
