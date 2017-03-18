@@ -66,7 +66,7 @@ Common patch files are stored in the _patches_ subdirectory.  OS-specific patche
 
 * Avoid having more than one patch modify the same file. For example, having both patch-foobar.c and patch-foobar.c2 making changes to ${WRKSRC}/foobar.c makes them fragile and difficult to debug.  An exception is allowed for when an OS-specific patch changes a file already changed by a common patch.
 
-* When creating names for patch files, replace each underscore (_) with two underscores (__) and each slash (/) with one underscore (_). For example, to patch a file named src/freeglut_joystick.c, name the corresponding patch patch-src_freeglut__joystick.c. Do not name patches like patch-aa or patch-ab. Always use the path and file name in patch names.
+* When creating names for patch files, replace each underscore (\_) with two underscores (\_\_) and each slash (/) with one underscore (\_). For example, to patch a file named src/freeglut_joystick.c, name the corresponding patch patch-src_freeglut__joystick.c. Do not name patches like patch-aa or patch-ab. Always use the path and file name in patch names.
 
 * A patch may modify multiple files if the changes are related and the patch is named appropriately. For example, patch-add-missing-stdlib.h.
 
@@ -102,6 +102,10 @@ The base directory for the conversion can be set. This is useful when there are 
 USES=                   dos2unix
 DOS2UNIX_WRKSRC=        ${WRKDIR}
 ```
+
+## Other files
+
+Any file needed to build the port can be placed in the _files_ subdirectory.  If the file is specific to an operating system, it may be placed in the OS subdirectory (the same one used for OS-specific patches).  Note that the _patches_ subdirectory must *only* contain common patches and never any non-patch files.
 
 | Previous Chapter: [Manifests](../wiki/Chapter-6) | [home](Ravenporters_Guide) | Next Chapter: [Manifests](../wiki/Chapter-8)  |
 | ----- |:-----:| -----:|
