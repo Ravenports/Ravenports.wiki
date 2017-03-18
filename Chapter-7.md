@@ -26,11 +26,28 @@ This is an architecture-specific message that applies to all supported platforms
 
 If the port needs to execute commands when the binary package is installed with **pkg add **or **pkg install**, use the pkg-install file to define them. This script will automatically be added to the package. It will be run twice by pkg, the first time as ${SH} pkg-install ${PKGNAME} PRE-INSTALL before the package is installed, and the second time as ${SH} pkg-install ${PKGNAME} POST-INSTALL after it has been installed. $2 can be tested to determine which mode the script is being run in. The PKG_PREFIX environmental variable will be set to the package installation directory.
 
+### pkg-upgrade-[subpackage]
+
+This file defines the script to be executed when a package is upgraded.
+
+It will be run twice by pkg, the first time as ${SH} pkg-upgrade ${PKGNAME} PRE-UPGRADE before the package is upgraded, and the second time as ${SH} pkg-upgrade ${PKGNAME} POST-UPGRADE after it has been upgraded. $2 can be tested to determine which mode the script is being run in. The PKG_PREFIX environmental variable will be set to the package installation directory.
+
 ### pkg-deinstall-[subpackage]
 
 This file defines the script to be executed when a package is removed.
 
 This script will be run twice by pkg delete The first time as ${SH} pkg-deinstall ${PKGNAME} DEINSTALL before the port is de-installed and the second time as ${SH} pkg-deinstall ${PKGNAME} POST-DEINSTALL after the port has been de-installed. $2 can be tested to determine which mode the script is being run in. The PKG_PREFIX environmental variable will be set to the package installation directory.
+
+### Other package variations:
+
+These should work as one would expect (details to be confirmd):
+
+* pkg-pre-install-[subpackage]
+* pkg-pre-upgrade-[subpackage]
+* pkg-pre-deinstall-[subpackage]
+* pkg-post-install-[subpackage]
+* pkg-post-upgrade-[subpackage]
+* pkg-post-deinstall-[subpackage]
 
 ## Making use of SUB_FILES and SUB_LIST
 
