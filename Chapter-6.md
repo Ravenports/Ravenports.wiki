@@ -14,9 +14,44 @@ lib/X11/oneko/mouse.xpm
 
 The manifests are named in the following patterns:
 * "plist." followed by the subpackage name
-* "plist." + < subpackage name > + "." + < variant >
+* "plist." + [subpackage name] + "." + [variant]
 
 Normally manifests for a subpackage are either 2 components, or 3 components.  However, if both types apply to a subpackage, the 3-component version takes priority.
+
+## Defining manifests through variables
+
+Some ports see their manifests change depending on what options they are configured with.  Accordingly, each defined option will cause two definitions in the PLIST_SUB variable.  For each, an option called **OPTIMIZE** will cause **OPTIMIZE-OFF** and **OPTIMIZE-ON** name-value pairs to be defined in PLIST_SUB.   If the option is set on, the associated "-ON" variable will be set to an empty string and the "-OFF" variable will be set to "@comment ", and vice-versa.  The PLIST_SUB option variables are meant to be placed at the beginning of the line:
+```
+%%X11-ON%%bin/foo-gui
+``` 
+The PLIST_SUB variables are always surrounded by "%%".  To make other substitutions, set PLIST_SUB with a list of VAR=VALUE pairs and instances of %%VAR%% will be substituted with VALUE in an manifest.
+```
+PLIST_SUB=              OCTANE_VERSION=2.4
+```
+```
+lib/liboctane.so.%%OCTANE_VERSION%%
+```
+
+## Cleaning up empty directories
+
+When being de-installed, a port has to remove empty directories it created. Most of these directories are removed automatically by pkg(8), but for directories created outside of ${PREFIX}, or empty directories, some more work needs to be done. This is usually accomplished by adding @dir lines for those directories. Subdirectories must be deleted before deleting parent directories.
+```
+[...]
+@dir /var/games/oneko/saved-games
+@dir /var/games/oneko
+```
+
+## Creating empty directories
+
+Empty directories created during port installation need special attention. They must be present when the package is created. If they are not created by the port code, create them in the specification:
+```
+post-stage:
+        ${MKDIR} ${STAGEDIR}${PREFIX}/some/directory
+```
+Add the directory to manifest like any other. For example:
+```
+@dir some/directory
+```
 
 | Previous Chapter: [Distinfo](../wiki/Chapter-5) | [home](Ravenporters_Guide) | Next Chapter: [Files and Patches](../wiki/Chapter-7)  |
 | ----- |:-----:| -----:|
