@@ -69,9 +69,118 @@ If there is a very good reason not to install a working configuration file by de
 > ```
 > or
 > ```
-> @sample %%EXAMPLESDIR%%/orbit.conf etc/orbit.conf
+> @sample /share/examples/orbit/orbit.conf etc/orbit.conf
 > ```
 > The format is @sample sample-file actual-config-file.
+
+## Automated manifest creation for DOCS and EXAMPLES subpackages
+
+Two standard subpackages are known as DOCS (documentation) and EXAMPLES.  If the manifest for these subpackages are missing, the manifest will be generated automatically.  In these cases, the manifest will always pass.  The logic is that manifest checks for non-functional and often rapidly changing packages may be a burden beyond its worth.  If the port maintainer believes it useful to check DOCS and EXAMPLES against a known package list, then they can, of course, define a manifest appropriately.
+
+## Expanding manifest with keywords
+
+All keywords can also take optional arguments in parentheses. The arguments are owner, group, and mode. This argument is used on the file or directory referenced. To change the owner, group, and mode of a configuration file, use:
+```
+@sample(games,games,640) etc/config.sample
+```
+The arguments are optional. If only the group and mode need to be changed, use:
+```
+@sample(,games,660) etc/config.sample
+```
+### @desktop-file-utils
+Will run update-desktop-database -q after installation and deinstallation.
+
+### @fc directory
+Add a @dir entry for the directory passed as an argument, and run fc-cache -fs on that directory after installation and deinstallation.
+
+### @fcfontsdir directory
+Add a @dir entry for the directory passed as an argument, and run fc-cache -fs, mkfontscale and mkfontdir on that directory after installation and deinstallation. Additionally, on deinstallation, it removes the fonts.scale and fonts.dir cache files if they are empty. This keyword is equivalent to adding both @fc directory and @fontsdir directory.
+
+### @fontsdir directory
+Add a @dir entry for the directory passed as an argument, and run mkfontscale and mkfontdir on that directory after installation and deinstallation. Additionally, on deinstallation, it removes the fonts.scale and fonts.dir cache files if they are empty.
+
+### @glib-schemas
+Runs glib-compile-schemas on installation and deinstallation.
+
+### @info file
+Add the file passed as argument to the manifest, and updates the info document index on installation and deinstallation. Additionally, it removes the index if empty on deinstallation. This should never be used manually, but always through INFO.
+
+### @rmtry file
+Will remove the file on deinstallation, and not give an error if the file is not there.
+
+### @sample file [file]
+This is used to handle installation of configuration files, through example files bundled with the package. The “actual”, non-sample, file is either the second filename, if present, or the first filename without the .sample extension.
+
+This does three things. First, add the first file passed as argument, the sample file, to the manifest. Then, on installation, if the actual file is not found, copy the sample file to the actual file. And finally, on deinstallation, remove the actual file if it has not been modified. See Section 7.3, “Configuration Files” for more information.
+
+### @shared-mime-info directory
+Runs update-mime-database on the directory on installation and deinstallation.
+
+### @shell file
+Add the file passed as argument to the manifest.
+
+On installation, add the full path to file to /etc/shells, while making sure it is not added twice. On deinstallation, remove it from /etc/shells.
+
+### @terminfo
+Do not use by itself. If the port installs *.terminfo files, add USES=terminfo to its Makefile.
+
+On installation and deinstallation, if tic is present, refresh ${PREFIX}/share/misc/terminfo.db from the *.terminfo files in ${PREFIX}/share/misc.
+
+### Base Keywords
+There are a few keywords that are hardcoded, and documented in pkg-create(8). For the sake of completeness, they are also documented here.
+
+#### @ [file]
+The empty keyword is a placeholder to use when the file's owner, group, or mode need to be changed. For example, to set the group of the file to games and add the setgid bit, add:
+```
+@(,games,2755) sbin/daemon
+```
+#### @preexec command, @postexec command, @preunexec command, @postunexec command
+Execute command as part of the package installation or deinstallation process.
+
+##### @preexec command
+Execute command as part of the pre-install scripts.
+
+##### @postexec command
+Execute command as part of the post-install scripts.
+
+##### @preunexec command
+Execute command as part of the pre-deinstall scripts.
+
+##### @postunexec command
+Execute command as part of the post-deinstall scripts.
+
+If command contains any of these sequences somewhere in it, they are expanded inline. For these examples, assume that @cwd is set to /usr/local and the last extracted file was bin/emacs.
+
+##### %F
+Expand to the last filename extracted (as specified). In the example case bin/emacs.
+
+##### %D
+Expand to the current directory prefix, as set with @cwd. In the example case /usr/local.
+
+##### %B
+Expand to the basename of the fully qualified filename, that is, the current directory prefix plus the last filespec, minus the trailing filename. In the example case, that would be /usr/local/bin.
+
+##### %f
+Expand to the filename part of the fully qualified name, or the converse of %B. In the example case, emacs.
+
+#### @mode mode
+Set default permission for all subsequently extracted files to mode. Format is the same as that used by chmod(1). Use without an arg to set back to default permissions (mode of the file while being packed).
+
+> Important:  
+> This must be a numeric mode, like 644, 4755, or 600. It cannnot be a relative mode like u+s.
+
+#### @owner user
+Set default ownership for all subsequent files to user. Use without an argument to set back to default ownership (root).
+
+#### @group group
+Set default group ownership for all subsequent files to group. Use without an arg to set back to default group ownership (wheel).
+
+#### @comment string
+This line is ignored when packing.
+
+#### @dir directory
+Declare directory name. By default, directories created under PREFIX by a package installation are automatically removed. Use this when an empty directory under PREFIX needs to be created, or when the directory needs to have non default owner, group, or mode. Directories outside of PREFIX need to be registered. For example, /var/db/${PORTNAME} needs to have a @dir entry whereas ${PREFIX}/share/${PORTNAME} does not if it contains files or uses the default owner, group, and mode.
+
 
 | Previous Chapter: [Distinfo](../wiki/Chapter-5) | [home](Ravenporters_Guide) | Next Chapter: [Files and Patches](../wiki/Chapter-7)  |
 | ----- |:-----:| -----:|
