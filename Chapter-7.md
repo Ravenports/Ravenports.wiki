@@ -124,5 +124,5 @@ DOS2UNIX_WRKSRC=        ${WRKDIR}
 
 Any file needed to build the port can be placed in the _files_ subdirectory.  If the file is specific to an operating system, it may be placed in the OS subdirectory (the same one used for OS-specific patches).  Note that the _patches_ subdirectory must *only* contain common patches and never any non-patch files.
 
-| Previous Chapter: [Manifests](../wiki/Chapter-6) | [home](Ravenporters_Guide) | Next Chapter: [Manifests](../wiki/Chapter-8)  |
+| Previous Chapter: [Manifests](../wiki/Chapter-6) | [home](Ravenporters_Guide) | Next Chapter: [Scripts](../wiki/Chapter-8)  |
 | ----- |:-----:| -----:|
