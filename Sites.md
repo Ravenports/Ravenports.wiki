@@ -2,11 +2,11 @@ The following abbreviations may be used for SITES definitions.  They are always 
 
 | Primary code | Short code | Description | Pattern |
 | :---         | :---       | :--- | :--- |
-| APACHE | | Apache Software Foundation (generic) | _site_/**subdir**/
-| APACHE_COMMONS_BINARIES | | Apache SF (Commons project binaries) |_site_/commons/**subdir**/binaries/
-| APACHE_COMMONS_SOURCE   | | Apache SF (Commons project source) | _site_/commons/**subdir**/source/
-| APACHE_HTTPD            | | Apache SF (HTTP server project) | _site_/httpd/**subir**/
-| APACHE_JAKARTA          | | Apache SF (Jakarta project) | _site_/jakarta/**subdir**/
+| APACHE | | Apache Software Foundation (generic) | _site_/**rest**/
+| APACHE_COMMONS_BINARIES | | Apache SF (Commons project binaries) |_site_/commons/**rest**/binaries/
+| APACHE_COMMONS_SOURCE   | | Apache SF (Commons project source) | _site_/commons/**rest**/source/
+| APACHE_HTTPD            | | Apache SF (HTTP server project) | _site_/httpd/**rest**/
+| APACHE_JAKARTA          | | Apache SF (Jakarta project) | _site_/jakarta/**rest**/
 | GCC | | GNU Compiler Collection mirrors | TBD
-| GNU | | gnu.org mirrors |  _site_/**subdir**/
-| SOURCEFORGE | SF | Sourceforge.net (generic) | _site_/**subdir**/
+| GNU | | gnu.org mirrors |  _site_/**rest**/
+| SOURCEFORGE | SF | Sourceforge.net (generic) | _site_/**rest**/
