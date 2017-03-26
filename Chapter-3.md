@@ -337,6 +337,10 @@ Requirements: optional
 
 ## Relevance-Related Components
 
+### Licensing
+
+For a detailed description of the optional (but desired) licensing information, please review [Appendix E](../wiki/Licensing).
+
 ### BROKEN variations
 
 The BROKEN designation is reserved for ports that currently do not compile, install, deinstall, or run correctly. Use it for ports where the problem is believed to be temporary.  It is also used on OS releases where the port builds on at least one other release of the same operating system.
