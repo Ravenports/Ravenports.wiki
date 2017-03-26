@@ -4,9 +4,9 @@ Compared to other package systems, Ravenports currently has a very limited licen
 
 License information is considered optional, but very nice to have.
 
-## LICENSES
+## LICENSE
 
-The LICENSES field has the format of "${subpackage}:${name}".  The ${subpackage} value must match one of the defined subpackage, and the ${name} must match of the following abbreviations:
+The LICENSE field has the format of "${subpackage}:${name}" and is a list.  The ${subpackage} value must match one of the defined subpackage, and the ${name} must match of the following abbreviations:
 
 
 | Abbreviation   | Defined license name | Compatibility |
@@ -39,4 +39,15 @@ The LICENSES field has the format of "${subpackage}:${name}".  The ${subpackage}
 | LGPL3+      | GNU Lesser General Public License version 3 (or later)     | FSF GPL OSI
 | MIT         | MIT license / X11 license                                  | FSF GPL OSI COPYFREE
 
+```
+LICENSE=               primary:ISCL primary:GPLv2+
+```
 
+## LICENSE_FILE
+
+The LICENSE_FILE field is mandatory if LICENSE is defined.  For each license, there must be separate entry in the field list.  The format is ${license}:${path} and ${license} must match LICENSE exactly.
+
+```
+LICENSE_FILE=          ISCL:{{WRKSRC}}/ISC_License.txt
+                       GPLv2+:{{WRKSRC}}/COPYING
+```
