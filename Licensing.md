@@ -39,8 +39,18 @@ The LICENSE field has the format of "${subpackage}:${name}" and is a list.  The 
 | LGPL3+      | GNU Lesser General Public License version 3 (or later)     | FSF GPL OSI
 | MIT         | MIT license / X11 license                                  | FSF GPL OSI COPYFREE
 
+If the license is not standard (in other words, not found on this list), define it as **CUSTOM1**, **CUSTOM2**, **CUSTOM3**, or **CUSTOM4**.  When these are used, LICENSE_NAME must be defined.
+
 ```
 LICENSE=               primary:ISCL primary:GPLv2+
+```
+
+## LICENSE_NAME
+
+If the LICENSE field contains one or more licenses starting with **CUSTOM**, the LICENSE_NAME must be defined for each of them in the format of ${LICENSE}:"${name string}"
+
+```
+LICENSE_NAME=          CUSTOM1:"Info-ZIP license"
 ```
 
 ## LICENSE_FILE
