@@ -718,5 +718,15 @@ OPTMIZER_LEVEL=         1
 ```
 Requirement: optional integer value, range 1 to 3.
 
+
+## Info files
+
+If the package needs to install GNU info files, list them in INFO (without the trailing .info), one entry per document. These files are assumed to be installed to PREFIX/INFO_PATH. Change INFO_PATH if the package uses a different location. However, this is not recommended. These entries contain just the path relative to PREFIX/INFO_PATH. Appropriate installation/de-installation code will be automatically added to the manifest before package registration.  For example, lang/gcc34 installs info files to PREFIX/INFO_PATH/gcc34, and INFO will be something like this:
+
+```
+INFO=                  gcc34/cpp gcc34/cppinternals gcc34/g77 ...
+```
+Requirement: If a subdirectory is used, all INFO entries must use the same exact subdirectory.
+
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
