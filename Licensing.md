@@ -10,7 +10,9 @@ The LICENSES field has the format of "${subpackage}:${name}".  The ${subpackage}
 
 
 | Abbreviation   | Defined license name | Compatibility |
-| :---: | :--- | :---  |
+| :--- | :--- | :---  |
+| AGPLv3      | GNU Affero General Public License version 3 | FSF GPL OSI
+| AGPLv3+     | GNU Affero General Public License version 3 (or later) | FSF GPL OSI
 | APACHE10    | Apache License 1.0 | FSF
 | APACHE11    | Apache License 1.1 | FSF OSI
 | APACHE20    | Apache License 2.0 | FSF OSI
@@ -20,3 +22,11 @@ The LICENSES field has the format of "${subpackage}:${name}".  The ${subpackage}
 | BSD2CLAUSE  | BSD 2-clause "Simplified" License        | FSF OSI COPYFREE
 | BSD3CLAUSE  | BSD 3-clause "New" or "Revised" License  | FSF OSI COPYFREE
 | BSD4CLAUSE  | BSD 4-clause "Original" or "Old" License | FSF
+| GPLv1       | GNU General Public License version 1             | FSF GPL OSI
+| GPLv1+      | GNU General Public License version 1 (or later)  | FSF GPL OSI
+| GPLv2       | GNU General Public License version 2             | FSF GPL OSI
+| GPLv2+      | GNU General Public License version 2 (or later)  | FSF GPL OSI
+| GPLv3       | GNU General Public License version 3             | FSF GPL OSI
+| GPLv3+      | GNU General Public License version 3 (or later)  | FSF GPL OSI
+
+
