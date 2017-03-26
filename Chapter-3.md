@@ -235,6 +235,8 @@ DISTFILE[6]=            security-fix.patch:cve
 ```
 Requirements: mandatory if DOWNLOAD_SITES is not defined to "none", first entry must have index of "1" and each subsequent must increment previous index by 1.
 
+see [chapter 11](https://github.com/jrmarino/Ravenports/wiki/Chapter-11#github-retrieval) for specially handling for distribution files from Github.  It affects DOWNLOAD_GROUPS, SITES, and DISTFILES.
+
 ### DIST_SUBDIR
 
 IF a port requires many files to be fetched, or needs to fetch a file that might have a name conflict with distribution files from other ports, or has one or more distribution files that are subject to rerolls (the amateur move of repacking but keeping the same name to destroy the digest), then the use of distfiles subdirectory is in order.  When the optional DIST_SUBDIR variable is set, the port's distribution files will be downloaded to ${DISTDIR}/${DIST_SUBDIR} rather than ${DISTDIR}.  It may be useful to use a version or date as part of the subdirectory name.
