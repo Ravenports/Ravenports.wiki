@@ -1,5 +1,26 @@
 # USES modules
 
+USES macros make it easy to declare requirements and settings for a port. They can add dependencies, change building behavior, add metadata to packages, and so on, all by selecting simple, preset values..
+
+Each section in this chapter describes a possible value for USES, along with its possible arguments. Arguments are appended to the value after a colon (:). Multiple arguments are separated by commas (,).
+
+Example using multiple values
+```
+USES=                  bison perl
+```
+Example adding an argument
+```
+USES=                  libtool:keepla
+```
+Example adding multiple arguments
+```
+USES=                  drupal:7,theme
+```
+Example mixing it all together
+```
+USES=                  pgsql:9.3+ cpe python:2.7,build
+```
+
 ## cpe
 
 Arguments: None
