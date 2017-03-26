@@ -8,5 +8,7 @@ The following abbreviations may be used for SITES definitions.  They are always 
 | APACHE_HTTPD            | | Apache SF (HTTP server project) | _site_/httpd/**rest**/
 | APACHE_JAKARTA          | | Apache SF (Jakarta project) | _site_/jakarta/**rest**/
 | GCC | | GNU Compiler Collection mirrors | TBD
+| GITHUB | GH | Github.org projects | _site_/**formatted-tuple**
+| GITHUB_CLOUD | GHC | Github.org cloud | _site_/**account**/**project**/
 | GNU | | gnu.org mirrors |  _site_/**rest**/
 | SOURCEFORGE | SF | Sourceforge.net (generic) | _site_/**rest**/
