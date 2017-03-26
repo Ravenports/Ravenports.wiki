@@ -28,5 +28,13 @@ The LICENSES field has the format of "${subpackage}:${name}".  The ${subpackage}
 | GPLv2+      | GNU General Public License version 2 (or later)  | FSF GPL OSI
 | GPLv3       | GNU General Public License version 3             | FSF GPL OSI
 | GPLv3+      | GNU General Public License version 3 (or later)  | FSF GPL OSI
+| GPLv3RLE    | GNU GPL version 3 Runtime Library Exception                | FSF GPL OSI
+| GPLv3RLE+   | GNU GPL version 3 Runtime Library Exception  (or later)    | FSF GPL OSI
+| LGPL20      | GNU Library General Public License version 2.0             | FSF GPL OSI
+| LGPL20+     | GNU Library General Public License version 2.0 (or later)  | FSF GPL OSI
+| LGPL21      | GNU Lesser General Public License version 2.1              | FSF GPL OSI
+| LGPL21+     | GNU Lesser General Public License version 2.1 (or later)   | FSF GPL OSI
+| LGPL3       | GNU Lesser General Public License version 3                | FSF GPL OSI
+| LGPL3+      | GNU Lesser General Public License version 3 (or later)     | FSF GPL OSI
 
 
