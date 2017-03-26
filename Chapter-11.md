@@ -27,6 +27,14 @@ Note that GH can be used as an abbreviation of GITHUB.  The first three componen
 
 An optional fourth component indicates the directory relative to ${WRKDIR} where the distribution file should be extracted.  If it's not defined, ${WRKSRC} will be set to [project]-[tag] and the file will be extracted there.  An exception is when a named tag is used that starts with a lowercase 'v'; in that case the 'v' is omitted from the default ${WRKSRC} definition.  Similarly, all plus ('+') characters are replaced with hyphens ('-').
 
+examples:
+```
+SITES[main]=            GITHUB/bapt:indexinfo:306dbc7
+```
+```
+SITES[main]=            GITHUB/jrmarino:synth:v1.68:new_wrkdir
+```
+
 ### DISTFILE 
 
 The distribution file is a function of the github account, project and tagname.  All distfile from github have the following format: 
