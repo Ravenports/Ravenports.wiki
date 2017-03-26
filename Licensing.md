@@ -6,5 +6,11 @@ License information is considered optional, but very nice to have.
 
 ## LICENSES
 
-The LICENSES field has the format of "${subpackage}:${name}".  The ${subpackage} value must match one of the defined subpackage, and the ${name} must match of the following:
+The LICENSES field has the format of "${subpackage}:${name}".  The ${subpackage} value must match one of the defined subpackage, and the ${name} must match of the following abbreviations:
 
+
+| Abbreviation   | Defined license name | Compatibility |
+| :---: | :--- | :---  |
+| BSD2CLAUSE  | BSD 2-clause "Simplified" License        | FSF OSI COPYFREE
+| BSD3CLAUSE  | BSD 3-clause "New" or "Revised" License  | FSF OSI COPYFREE
+| BSD4CLAUSE  | BSD 4-clause "Original" or "Old" License | FSF
