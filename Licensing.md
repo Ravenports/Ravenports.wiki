@@ -68,3 +68,7 @@ Not required unless more than one license is defined.
 If defined and only one license is defined, the value must be "single".
 If multiple licenses are defined, the value must be either "dual" or "multi".
 In this case, "dual" means either license and "multi" means conditions of all listed licenses apply. 
+
+```
+LICENSE_SCHEME=        dual
+```
