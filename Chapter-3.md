@@ -730,5 +730,32 @@ INFO=                  clang:gcc34/cpp clang:gcc34/cppinternals fortran:gcc34/g7
 ```
 Requirement: If a subdirectory is used, all INFO entries must use the same exact subdirectory.
 
+## Conditional variables
+
+This section describes methods to conditionally define specific variables.
+The variables that have this feature are:
+```
+CFLAGS
+CPPFLAGS
+CXXFLAGS
+LDFLAGS
+CONFIGURE_ENV
+CONFIGURE_ARGS
+MAKE_ENV
+MAKE_ARGS
+CMAKE_ARGS
+QMAKE_ARGS
+```
+
+### Variables defined as a function of the operating system
+
+The format for defining an OS-specific variable is "VAR_OPSYS[${opsys}]= ${variable name}=${single value}.  The ${opsys} value must match those seen in the [OPT_ON](#opt_on) section.  The ${variable name} is one of those listed above and the ${single value} is a single string.  Spaces are allowed in this string only if they are quoted is quoted. Example:
+```
+VAR_OPSYS[freebsd]=    CFLAGS=-DHAVE_CAPSICUM
+                       CFLAGS=-DJS_C_STRINGS_ARE_UTF8
+                       CMAKE_ARGS=-DINSTALL_LAYOUT=FREEBSD
+                       QMAKE_ARGS=CONFIG+="create_prl link_prl"
+```
+
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
