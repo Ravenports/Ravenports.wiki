@@ -11,6 +11,12 @@ The LICENSES field has the format of "${subpackage}:${name}".  The ${subpackage}
 
 | Abbreviation   | Defined license name | Compatibility |
 | :---: | :--- | :---  |
+| APACHE10    | Apache License 1.0 | FSF
+| APACHE11    | Apache License 1.1 | FSF OSI
+| APACHE20    | Apache License 2.0 | FSF OSI
+| ART10       | Artistic License version 1.0             | OSI
+| ART20       | Artistic License version 2.0             | FSF GPL OSI
+| ARTPERL10   | Artistic License (perl) version 1.0      | OSI
 | BSD2CLAUSE  | BSD 2-clause "Simplified" License        | FSF OSI COPYFREE
 | BSD3CLAUSE  | BSD 3-clause "New" or "Revised" License  | FSF OSI COPYFREE
 | BSD4CLAUSE  | BSD 4-clause "Original" or "Old" License | FSF
