@@ -757,5 +757,13 @@ VAR_OPSYS[freebsd]=    CFLAGS=-DHAVE_CAPSICUM
                        QMAKE_ARGS=CONFIG+="create_prl link_prl"
 ```
 
+
+### Variables defined as a function of the machine architecture
+
+Similarly, variables can be conditionally defined for specific CPU architectures.  The format is "VAR_ARCH[${architecture}]= ${variable_name}=${single value}.  The ${architecture} value must match those seen in the [OPT_ON](#opt_on) section and the string requirements are the same as above.
+```
+VAR_ARCH[i386]=        CFLAGS=-msse
+```
+
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
