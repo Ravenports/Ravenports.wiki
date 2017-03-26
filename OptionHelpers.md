@@ -25,11 +25,6 @@ The setting of every option can modify specification variables.  This is a compl
 | [x].DF_INDEX_ON           | **ON** | Add content to DF_INDEX list
 | [x].EXTRA_PATCHES_ON      | **ON** | Add content to EXTRA_PATCHES list
 | [x].EXTRACT_ONLY_ON       | **ON** | Add content to EXTRA_ONLY list
-| [x].GH_ACCOUNT_ON         | **ON** | Add content to GH_ACCOUNT list
-| [x].GH_PROJECT_ON         | **ON** | Add content to GH_PROJECT list
-| [x].GH_SUBDIR_ON          | **ON** | Add content to GH_SUBDIR list
-| [x].GH_TAGNAME_ON         | **ON** | Add content to GH_TAGNAME list
-| [x].GH_TUPLE_ON           | **ON** | Add content to GH_TUPLE list
 | [x].IMPLIES_ON            | **ON** | Causes content to be set ON also
 | [x].INFO_ON               | **ON** | Add content to INFO list
 | [x].INSTALL_TARGET_ON     | **ON** | Add content to INSTALL_TARGET list
