@@ -6,7 +6,7 @@ License information is considered optional, but very nice to have.
 
 ## LICENSE
 
-The LICENSE field has the format of "${subpackage}:${name}" and is a list.  The ${subpackage} value must match one of the defined subpackage, and the ${name} must match of the following abbreviations:
+The LICENSE field has the format of "${name}:${subpackage}" and is a list.  The ${subpackage} value must match one of the defined subpackage, and the ${name} must match of the following abbreviations:
 
 
 | Abbreviation   | Defined license name | Compatibility |
@@ -42,7 +42,7 @@ The LICENSE field has the format of "${subpackage}:${name}" and is a list.  The 
 If the license is not standard (in other words, not found on this list), define it as **CUSTOM1**, **CUSTOM2**, **CUSTOM3**, or **CUSTOM4**.  When these are used, LICENSE_NAME must be defined.  The ${subpackage} indicates into which package to install the license files.
 
 ```
-LICENSE=               primary:ISCL primary:GPLv2+
+LICENSE=               ISCL:primary GPLv2+:primary
 ```
 Requirement: A license can only appear once.
 
