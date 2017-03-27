@@ -56,7 +56,7 @@ LICENSE_NAME=          CUSTOM1:"Info-ZIP license"
 
 ## LICENSE_FILE
 
-The LICENSE_FILE field is mandatory if LICENSE is defined.  For each license, there must be separate entry in the field list.  The format is ${license}:${path} and ${license} must match LICENSE exactly.
+The LICENSE_FILE field is mandatory if LICENSE is defined.  For each license, there must be separate entry in the field list.  The format is ${license}:${path} and ${license} must match LICENSE exactly.  The ${path} is the absolute path to the license file.
 
 ```
 LICENSE_FILE=          ISCL:{{WRKSRC}}/ISC_License.txt
