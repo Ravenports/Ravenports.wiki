@@ -11,4 +11,5 @@ The following abbreviations may be used for SITES definitions.  They are always 
 | GITHUB | GH | Github.org projects | _site_/**formatted-tuple**
 | GITHUB_CLOUD | GHC | Github.org cloud | _site_/**account**/**project**/
 | GNU | | gnu.org mirrors |  _site_/**rest**/
+| OPENBSD | | OpenBSD.org mirrors |  _site_/**rest**/
 | SOURCEFORGE | SF | Sourceforge.net (generic) | _site_/**rest**/
