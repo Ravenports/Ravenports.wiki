@@ -5,6 +5,7 @@ The setting of every option can modify specification variables.  This is a compl
 | [x].BROKEN_ON             | **ON** | Add content to BROKEN
 | [x].BUILD_DEPENDS_ON      | **ON** | Add content to BUILD_DEPENDS list
 | [x].BUILD_TARGET_ON       | **ON** | Add content to BUILD_TARGET list
+| [x].CFLAGS_OFF            | **OFF** | Add content to CFLAGS list
 | [x].CFLAGS_ON             | **ON** | Add content to CFLAGS list
 | [x].CMAKE_ARGS_OFF        | OFF    | Add content to CMAKE_ARGS list
 | [x].CMAKE_ARGS_ON         | **ON** | Add content to CMAKE_ARGS list
