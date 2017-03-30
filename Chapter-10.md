@@ -21,6 +21,10 @@ Example mixing it all together
 USES=                  pgsql:9.3+ cpe python:2.7,build
 ```
 
+## charsetfix
+
+TBW
+
 ## cpe
 
 Arguments: None
@@ -53,11 +57,27 @@ Arguments: None
 
 Adds **gmake:single:lite** as a build dependency and sets up the environment to use gmake as the default make for the build.
 
+## iconv
+
+TBW
+
 ## libtool
 
 Arguments: None or (keepla and/or build)
 
 Patches libtool scripts. This must be added to all ports that use libtool. The _:keepla_ argument can be used to keep .la files. Some ports do not ship with their own copy of libtool and need a build time dependency on **libtool:single:standard**, use the _:build_ argument to add such dependency.
+
+## pkgconfig
+
+TBW
+
+## shebangfix
+
+TBW
+
+## terminfo
+
+TBW
 
 | Previous Chapter: [Std file substitutions](../wiki/Chapter-9) | [home](Ravenporters_Guide) | Next Chapter: [Special considerations](../wiki/Chapter-11)  |
 | ----- |:-----:| -----:|
