@@ -680,6 +680,14 @@ INSTALL_WRKSRC=         {{WRKSRC}}/build
 ```
 Requirement: optional, single string
 
+## INSTALL_REQ_TOOLCHAIN
+
+The building is supposed to be complete when the "build" stage is complete.  The next phase is installation.  Ravenadm will remove the path to the compiler when the build stage is over.  For ports that try to use the compiler during installation, the build will fail.  In these cases, set INSTALL_REQ_TOOLCHAIN:
+```
+INSTALL_REQ_TOOLCHAIN=  yes
+```
+This will shift part of staging into the build phase, up to the end of "do-install".  That normally fixes the bad citizens (GNU products are especially bad about this). There are no post-install actions involving the compiler allowed.
+
 ## Flags and other settings that affect building
 
 ### CFLAGS
