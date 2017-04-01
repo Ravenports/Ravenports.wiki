@@ -25,7 +25,7 @@ USES=                  pgsql:9.3+ cpe python:2.7,build
 
 Arguments: None
 
-Prevents the port from installing charset.alias. This must be installed only by converters/libiconv. CHARSETFIX_MAKEFILEIN can be set to a path relative to WRKSRC if charset.alias is not installed by ${WRKSRC}/Makefile.in.
+Prevents the port from installing charset.alias. This must be installed only by **libiconv:single:standard** package. CHARSETFIX_MAKEFILEIN can be set to a path relative to WRKSRC if charset.alias is not installed by ${WRKSRC}/Makefile.in.
 
 ## cpe
 
@@ -57,11 +57,13 @@ Include Common Platform Enumeration (CPE) information in package manifest as a C
 
 Arguments: ((none) or buildrun or build or run), asprint
 
-If no arguments are given, the "buildrun" argument is assumed.  The module sets a dependency on the gettext:runtime:standard package, primarily so the intl library can be used.  The build, buildrun, and run arguments set BUILD_DEPENDS, BUILDRUN_DEPENDS, and RUN_DEPENDS respectively.  The asprintf argument adds the gettext:asprintf:standard package the same way.  The asprintf library implies a dependency on the gcc c++ libraries.
+If no arguments are given, the "buildrun" argument is assumed.  The module sets a dependency on the **gettext:runtime:standard** package, primarily so the intl library can be used.  The build, buildrun, and run arguments set BUILD_DEPENDS, BUILDRUN_DEPENDS, and RUN_DEPENDS respectively.  The asprintf argument adds the gettext:asprintf:standard package the same way.  The asprintf library implies a dependency on the gcc c++ libraries.
 
 ## gettext-tools
 
-TBW
+Arguments: (none) or buildrun or build or run
+
+If no arguments are given, the "build" argument is assumed.  The module sets a dependency on the **gettext:tools:standard** package, primarily to provide access to gettext tools such as msgfmt.
 
 ## gmake  
 
