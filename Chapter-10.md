@@ -112,7 +112,35 @@ If no arguments are given, the "build" argument is assumed.  The module sets an 
 
 ## shebangfix
 
-TBW
+Arguments: (none)
+
+A lot of software uses incorrect locations for script interpreters, most notably /usr/bin/perl and /bin/bash. The shebangfix macro fixes shebang lines in scripts listed in SHEBANG_REGEX, SHEBANG_GLOB, or SHEBANG_FILES. The shebangfix macro is run from ${WRKSRC}, so it can contain paths that are relative to ${WRKSRC}. It can also deal with absolute paths if files outside of ${WRKSRC} require patching. For example:
+```
+USES=                   shebangfix
+SHEBANG_FILES=          scripts/foobar.pl scripts/*.sh
+```
+
+If SHEBANG_REGEX is defined, any definition for SHEBANG_GLOB or SHEBANG_FILES is ignored.  The variable causes the selection of target files using a regular expression pattern:
+```
+SHEBANG_REGEX=          ./scripts/.*\.(sh|pl|perl|cgi)
+```
+Likewise, if any definition of SHEBANG_FILES is ignored if SHEBANG_GLOB is defined.  The glob pattern is feed into the find program to find all matching files regardless of path.  It is typically used with many files spread across many subdirectories:
+```
+SHEBANG_GLOB=           *.py hpps pstotiff
+```
+Currently Bash, Java, Ksh, Lua, Perl, PHP, Python, Ruby, Tcl, and Tk are supported by default.  There are three configuration variables:
+
+**SHEBANG_LANG**
+
+- The list of supported interpreters.
+
+**_interp_\_CMD**
+
+- The path to the command interpreter. The default value is ${LOCALBASE}/bin/_interp_.
+
+**_interp_\_OLD_CMD**
+
+- The list of wrong invocations of interpreters. These are typically obsolete paths, or paths used on other operating systems that are incorrect with Ravenports. They will be replaced by the correct path in _interp__CMD. This list will always be part of interp_OLD_CMD: "/usr/bin/env _interp_" /bin/_interp_ /usr/bin/_interp_.
 
 ## terminfo
 
