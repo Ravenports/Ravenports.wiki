@@ -3,26 +3,26 @@ The setting of every option can modify specification variables.  This is a compl
 | Name of variable  | Opt X | Result |
 | :---              | :---: | :---   |
 | [x].BROKEN_ON             | **ON** | Add content to BROKEN
-| [x].BUILDRUN_DEPENDS_OFF  | **OFF** | Add content to BUILDRUN_DEPENDS list
+| [x].BUILDRUN_DEPENDS_OFF  | OFF    | Add content to BUILDRUN_DEPENDS list
 | [x].BUILDRUN_DEPENDS_ON   | **ON** | Add content to BUILDRUN_DEPENDS list
-| [x].BUILD_DEPENDS_OFF     | **OFF** | Add content to BUILD_DEPENDS list
+| [x].BUILD_DEPENDS_OFF     | OFF    | Add content to BUILD_DEPENDS list
 | [x].BUILD_DEPENDS_ON      | **ON** | Add content to BUILD_DEPENDS list
 | [x].BUILD_TARGET_ON       | **ON** | Add content to BUILD_TARGET list
-| [x].CFLAGS_OFF            | **OFF** | Add content to CFLAGS list
+| [x].CFLAGS_OFF            | OFF    | Add content to CFLAGS list
 | [x].CFLAGS_ON             | **ON** | Add content to CFLAGS list
 | [x].CMAKE_ARGS_OFF        | OFF    | Add content to CMAKE_ARGS list
 | [x].CMAKE_ARGS_ON         | **ON** | Add content to CMAKE_ARGS list
 | [x].CMAKE_BOOL_F_BOTH     | OFF    | Add "-D{content}:BOOL=true" to CMAKE_ARGS
-|                             | **ON** | Add "-D{content}:BOOL=false" to CMAKE_ARGS
+|                           | **ON** | Add "-D{content}:BOOL=false" to CMAKE_ARGS
 | [x].CMAKE_BOOL_T_BOTH     | OFF    | Add "-D{content}:BOOL=false" to CMAKE_ARGS
-|                             | **ON** | Add "-D{content}:BOOL=true" to CMAKE_ARGS
+|                           | **ON** | Add "-D{content}:BOOL=true" to CMAKE_ARGS
 | [x].CONFIGURE_ARGS_OFF    | OFF    | Add content to CONFIGURE_ARGS list
 | [x].CONFIGURE_ARGS_ON     | **ON** | Add content to CONFIGURE_ARGS list
 | [x].CONFIGURE_ENABLE_BOTH | OFF    | Add "--disable-{content}" to CONFIGURE_ARGS list
-|                             | **ON** | Add "--enable-{content}" to CONFIGURE_ARGS list
+|                           | **ON** | Add "--enable-{content}" to CONFIGURE_ARGS list
 | [x].CONFIGURE_ENV_ON      | **ON** | Add content to CONFIGURE_ENV list
 | [x].CONFIGURE_WITH_BOTH   | OFF    | Add "--without-{content}" to CONFIGURE_ARGS list
-|                             | **ON** | Add "--with-{content}" to CONFIGURE_ARGS list
+|                           | **ON** | Add "--with-{content}" to CONFIGURE_ARGS list
 | [x].CPPFLAGS_ON           | **ON** | Add content to CPPFLAGS list
 | [x].CXXFLAGS_ON           | **ON** | Add content to CXXFLAGS list
 | [x].DESCRIPTION           | --     | Defines or overrides description of option
@@ -41,11 +41,12 @@ The setting of every option can modify specification variables.  This is a compl
 | [x].PREVENTS_ON           | **ON** | Causes content to set content OFF
 | [x].QMAKE_OFF             | OFF    | Add content to QMAKE_ARGS
 | [x].QMAKE_ON              | **ON** | Add content to QMAKE_ARGS
-| [x].RUN_DEPENDS_OFF       | **OFF** | Add content to RUN_DEPENDS list
+| [x].RUN_DEPENDS_OFF       | OFF    | Add content to RUN_DEPENDS list
 | [x].RUN_DEPENDS_ON        | **ON** | Add content to RUN_DEPENDS list
 | [x].SUB_FILES_ON          | **ON** | Add content to SUB_FILES list
 | [x].SUB_LIST_ON           | **ON** | Add content to SUB_LIST list
 | [x].TEST_TARGET_ON        | **ON** | Add content to TEST_TARGET list
+| [x].USES_OFF              | OFF    | Add content to USES list
 | [x].USES_ON               | **ON** | Add content to USES list
 | [x].VARS_ON= FOO=bar_     | OFF    | Set or append FOO with "bar" 
 | [x].VARS_OFF= FOO=bar_    | **ON** | Set or append FOO with "bar"
