@@ -61,7 +61,7 @@ If no arguments are given, the "buildrun" argument is assumed.  The module sets 
 
 ## gettext-tools
 
-Arguments: (none) or buildrun or build or run
+Arguments: (none) or build or buildrun or run
 
 If no arguments are given, the "build" argument is assumed.  The module sets a dependency on the **gettext:tools:standard** package, primarily to provide access to gettext tools such as msgfmt.
 
@@ -106,7 +106,9 @@ LDFLAGS+=               -Wl,-rpath,${NCURSESRPATH}
 
 ## pkgconfig
 
-TBW
+Arguments: (none) or build or buildrun or run
+
+If no arguments are given, the "build" argument is assumed.  The module sets an appropriate dependency on the **pkgconfig:single:standard** to provide access to the pkg-config program.
 
 ## shebangfix
 
