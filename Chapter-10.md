@@ -116,7 +116,12 @@ TBW
 
 ## terminfo
 
-TBW
+Arguments: subpackage
+
+This module causes the "@terminfo" keyword to be added the packing manifest of the subpackage indicated in the argument.  This is required for ports that install files to ${PREFIX}/share/misc that end in the ".terminfo" extension.
+```
+USES=                   gmake terminfo:single
+```
 
 | Previous Chapter: [Std file substitutions](../wiki/Chapter-9) | [home](Ravenporters_Guide) | Next Chapter: [Special considerations](../wiki/Chapter-11)  |
 | ----- |:-----:| -----:|
