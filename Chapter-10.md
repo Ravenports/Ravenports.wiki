@@ -67,7 +67,7 @@ If no arguments are given, the "build" argument is assumed.  The module sets a d
 
 ## gmake  
 
-Arguments: None
+Arguments: (None)
 
 Adds **gmake:single:lite** as a build dependency and sets up the environment to use gmake as the default make for the build.
 
@@ -77,13 +77,32 @@ TBW
 
 ## libtool
 
-Arguments: None or (keepla and/or build)
+Arguments: (None) or (keepla and/or build)
 
 Patches libtool scripts. This must be added to all ports that use libtool. The _:keepla_ argument can be used to keep .la files. Some ports do not ship with their own copy of libtool and need a build time dependency on **libtool:single:standard**, use the _:build_ argument to add such dependency.
 
 ## ncurses
 
-TBW 
+Arguments: (None) or static
+
+This module sets BUILDRUN_DEPENDS by adding either **ncurses:primary:standard** or **ncurses:static:standard**; the latter occurs in the presence of the "static" argument.  The following variables are then defined:
+```
+NCURSESBASE=           ${LOCALBASE}
+NCURSESINC=            ${NCURSESBASE}/include/ncurses
+NCURSESLIB=            ${NCURSESBASE}/lib
+```
+If the buildsheet contains
+```
+NCURSES_PATH=          yes
+```
+then CFLAGS is augmented:
+```
+CFLAGS+=               -Wl,-rpath,${NCURSESRPATH}
+```
+otherwise LDFLAGS is augmented:
+```
+LDFLAGS+=               -Wl,-rpath,${NCURSESRPATH}
+```
 
 ## pkgconfig
 
