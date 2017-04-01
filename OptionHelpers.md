@@ -3,6 +3,9 @@ The setting of every option can modify specification variables.  This is a compl
 | Name of variable  | Opt X | Result |
 | :---              | :---: | :---   |
 | [x].BROKEN_ON             | **ON** | Add content to BROKEN
+| [x].BUILDRUN_DEPENDS_OFF  | **OFF** | Add content to BUILDRUN_DEPENDS list
+| [x].BUILDRUN_DEPENDS_ON   | **ON** | Add content to BUILDRUN_DEPENDS list
+| [x].BUILD_DEPENDS_OFF     | **OFF** | Add content to BUILD_DEPENDS list
 | [x].BUILD_DEPENDS_ON      | **ON** | Add content to BUILD_DEPENDS list
 | [x].BUILD_TARGET_ON       | **ON** | Add content to BUILD_TARGET list
 | [x].CFLAGS_OFF            | **OFF** | Add content to CFLAGS list
@@ -31,7 +34,6 @@ The setting of every option can modify specification variables.  This is a compl
 | [x].INSTALL_TARGET_ON     | **ON** | Add content to INSTALL_TARGET list
 | [x].KEYWORDS_ON           | **ON** | Add content to KEYWORDS list
 | [x].LDFLAGS_ON            | **ON** | Add content to LDFLAGS list
-| [x].LIB_DEPENDS_ON        | **ON** | Add content to LIB_DEPENDS list
 | [x].MAKE_ARGS_ON          | **ON** | Add content to MAKE_ARGS list
 | [x].MAKE_ENV_ON           | **ON** | Add content to MAKE_ENV list
 | [x].PATCHFILES_ON         | **ON** | Add content to PATCHFILES list
@@ -39,6 +41,7 @@ The setting of every option can modify specification variables.  This is a compl
 | [x].PREVENTS_ON           | **ON** | Causes content to set content OFF
 | [x].QMAKE_OFF             | OFF    | Add content to QMAKE_ARGS
 | [x].QMAKE_ON              | **ON** | Add content to QMAKE_ARGS
+| [x].RUN_DEPENDS_OFF       | **OFF** | Add content to RUN_DEPENDS list
 | [x].RUN_DEPENDS_ON        | **ON** | Add content to RUN_DEPENDS list
 | [x].SUB_FILES_ON          | **ON** | Add content to SUB_FILES list
 | [x].SUB_LIST_ON           | **ON** | Add content to SUB_LIST list
