@@ -777,5 +777,42 @@ Similarly, variables can be conditionally defined for specific CPU architectures
 VAR_ARCH[i386]=        CFLAGS=-msse
 ```
 
+## Dependencies
+
+Many ports depend on other ports and, consequently, the package products may depend on other packages.  Multiple ports can share a common dependency, rather than bundling that dependency with every port or package that needs it. There are several variables that can be used to ensure that all the required bits will be on the user's machine.
+
+### BUILD_DEPENDS
+
+This variable specifies packages the port requires to be installed in order to build.  The format is simple a list of the full origin of the port, for example:
+```
+BUILD_DEPENDS=          zlib:static:standard
+                        xz:single:static
+```
+This line causes these ports to produce packages _before_ the current port builds.  In fact, the result packages are installed during the "dependencies" phase which is the earliest phase of the build cycle.
+
+### BUILDRUN_DEPENDS
+
+This variable specifies packages that the port needs both for building and for executing.  Unlike BUILD_DEPENDS, the packages from all lists ports will be added to the port package's manifest.  Being listed on the manifest causes the **pkg(8)** binary package manager to install the requisite packages first when requested to install the port's package.  Example:
+```
+BUILDRUN_DEPENDS_ON=         lzo:shared:standard
+                             lz4:shared:standard
+```
+Note that these will be added to only a single package manifest.  Subpackages with the names of "complete", "docs", or "examples" will be ignored.  The first subpackage listed that doesn't have one of those names will be considered the main package, and its that package's manifest that is affected.
+
+### RUN_DEPENDS
+
+This variable specifies packages that the port requires to properly run, but is not required for building in any way.  It affects the manifest of the main package in the same way that occurs for the BUILDRUN_DEPENDS variable.
+```
+RUN_DEPENDS=                m4:primary:standard
+```
+
+### EXRUN
+
+This variable specifies "extra" run dependencies for non-main packages as a list.  It is an array variable that requires subpackage names as indexes.  Without this variable, only one subpackage would feature feature dependencies on its manifest.
+
+```
+EXRUN[asprintf]=            gcc6:libstdcxx:standard
+```
+
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
