@@ -688,6 +688,13 @@ INSTALL_REQ_TOOLCHAIN=  yes
 ```
 This will shift part of staging into the build phase, up to the end of "do-install".  That normally fixes the bad citizens (GNU products are especially bad about this). There are no post-install actions involving the compiler allowed.
 
+### MANDIRS
+
+This is used on ports that install man pages in non-standard locations.  It tells the framework where man pages could be in order to automatically compress them before packaging.
+```
+MANDIRS=                {{PREFIX}}/${PERLMANPREFIX_REL}/man
+```
+
 ## Flags and other settings that affect building
 
 ### CFLAGS
