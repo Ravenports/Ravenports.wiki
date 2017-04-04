@@ -104,6 +104,25 @@ otherwise LDFLAGS is augmented:
 LDFLAGS+=               -Wl,-rpath,${NCURSESRPATH}
 ```
 
+## perl
+
+Arguments: (none), configure, buildmod, buildmodtiny, run
+
+This module handles perl dependencies.  Given the argument:
+* (none), BUILDRUN_DEPENDS is set to the default perl interpreter
+* configure, BUILDRUN_DEPENDS is set to the default perl interpreter plus perl is used to configure the port
+* buildmod (cannot be used with buildmodtiny), BUILD_DEPENDS or BUILDRUN_DEPENDS is set to the default perl interpreter (depending if the "run" argument is set), plus p5-Module-Build is added to BUILD_DEPENDS and used to build the module.
+* buildmodtiny (cannot be used with buildmod), BUILD_DEPENDS or BUILDRUN_DEPENDS is set to the default perl interpreter (depending if the "run" argument is set), plus p5-Module-Build-Tiny is added to BUILD_DEPENDS and used to build the module
+* run, adds perl interpreter to RUN_DEPENDS unless it's "configure" is present (then ignored), "buildmod" or "buildmodtiny" is present (then BUILDRUN_DEPENDS is used instead of RUN_DEPENDS)
+
+There are also a number of read-only variables possibly used by perl ports, but normally not.
+
+## perl-interp
+
+Arguments: none
+
+This module is strictly used by the perl interpreter ports and carries most of the common make code.
+
 ## pkgconfig
 
 Arguments: (none) or build or buildrun or run
