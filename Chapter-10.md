@@ -113,6 +113,7 @@ This module handles perl dependencies.  Given the argument:
 * configure, BUILDRUN_DEPENDS is set to the default perl interpreter plus perl is used to configure the port
 * buildmod (cannot be used with buildmodtiny), BUILD_DEPENDS or BUILDRUN_DEPENDS is set to the default perl interpreter (depending if the "run" argument is set), plus p5-Module-Build is added to BUILD_DEPENDS and used to build the module.
 * buildmodtiny (cannot be used with buildmod), BUILD_DEPENDS or BUILDRUN_DEPENDS is set to the default perl interpreter (depending if the "run" argument is set), plus p5-Module-Build-Tiny is added to BUILD_DEPENDS and used to build the module
+* build, add perl interpreter to BUILD_DEPENDS unless it's "configure" is present (then ignored), "buildmod" or "buildmodtiny" is present (then BUILDRUN_DEPENDS is used instead of RUN_DEPENDS)
 * run, adds perl interpreter to RUN_DEPENDS unless it's "configure" is present (then ignored), "buildmod" or "buildmodtiny" is present (then BUILDRUN_DEPENDS is used instead of RUN_DEPENDS)
 
 There are also a number of read-only variables possibly used by perl ports, but normally not.
