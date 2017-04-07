@@ -14,3 +14,4 @@ The following abbreviations may be used for SITES definitions.  They are always 
 | GNU | | gnu.org mirrors |  _site_/**rest**/
 | OPENBSD | | OpenBSD.org mirrors |  _site_/**rest**/
 | SOURCEFORGE | SF | Sourceforge.net (generic) | _site_/**rest**/
+| SOURCEWARE | | Sourceware.org mirrors | _site_/**rest**/
