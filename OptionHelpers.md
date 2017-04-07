@@ -48,5 +48,5 @@ The setting of every option can modify specification variables.  This is a compl
 | [x].TEST_TARGET_ON        | **ON** | Add content to TEST_TARGET list
 | [x].USES_OFF              | OFF    | Add content to USES list
 | [x].USES_ON               | **ON** | Add content to USES list
-| [x].VARS_ON= FOO=bar_     | OFF    | Set or append FOO with "bar" 
-| [x].VARS_OFF= FOO=bar_    | **ON** | Set or append FOO with "bar"
+| [x].MAKEFILE_ON= sometext | OFF    | _sometext_ is added verbatim to end of generated makefile
+| [x].MAKEFILE_OFF= sometext| **ON** | _sometext_ is added verbatim to end of generated makefile
