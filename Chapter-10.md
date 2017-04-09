@@ -21,11 +21,35 @@ Example mixing it all together
 USES=                  pgsql:9.3+ cpe python:2.7,build
 ```
 
+## ada
+
+TBW
+
+## bdb
+
+TBW
+
+## bison
+
+TBW
+
+## c++
+
+TBW
+
+## cclibs
+
+TBW
+
 ## charsetfix
 
 Arguments: None
 
 Prevents the port from installing charset.alias. This must be installed only by **libiconv:single:standard** package. CHARSETFIX_MAKEFILEIN can be set to a path relative to WRKSRC if charset.alias is not installed by ${WRKSRC}/Makefile.in.
+
+## compiler
+
+TBW
 
 ## cpe
 
@@ -52,6 +76,10 @@ Include Common Platform Enumeration (CPE) information in package manifest as a C
 > * The "other" field is set to the REVISION number if it's greater than zero.  It can be overridden with CPE_OTHER
 > 
 > 3. The entire CPE string can be defined with CPE_STR which overrides all other settings.
+
+## fortran
+
+TBW
 
 ## gettext-runtime
 
@@ -80,6 +108,10 @@ TBW
 Arguments: (None) or (keepla and/or build)
 
 Patches libtool scripts. This must be added to all ports that use libtool. The _:keepla_ argument can be used to keep .la files. Some ports do not ship with their own copy of libtool and need a build time dependency on **libtool:single:standard**, use the _:build_ argument to add such dependency.
+
+## makeinfo
+
+TBW
 
 ## ncurses
 
@@ -123,6 +155,10 @@ There are also a number of read-only variables possibly used by perl ports, but 
 Arguments: none
 
 This module is strictly used by the perl interpreter ports and carries most of the common make code.
+
+## perl
+
+TBW
 
 ## pkgconfig
 
