@@ -688,6 +688,15 @@ INSTALL_REQ_TOOLCHAIN=  yes
 ```
 This will shift part of staging into the build phase, up to the end of "do-install".  That normally fixes the bad citizens (GNU products are especially bad about this). There are no post-install actions involving the compiler allowed.
 
+### INVALID_RPATH
+
+Set to "yes" when it is expected that the package libraries are not on a known search path.  This can happen when they are packaged in a non-standard location, e.g. the ravensys-toolchain.
+
+```
+INVALID_RPATH=          yes
+```
+Without this setting, the test mode would trigger a fatal error and stop the build.
+
 ### MANDIRS
 
 This is used on ports that install man pages in non-standard locations.  It tells the framework where man pages could be in order to automatically compress them before packaging.
