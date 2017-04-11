@@ -686,6 +686,8 @@ The building is supposed to be complete when the "build" stage is complete.  The
 ```
 INSTALL_REQ_TOOLCHAIN=  yes
 ```
+Requirements: optional, but must be set to "yes" if defined.
+
 This will shift part of staging into the build phase, up to the end of "do-install".  That normally fixes the bad citizens (GNU products are especially bad about this). There are no post-install actions involving the compiler allowed.
 
 ### INVALID_RPATH
@@ -695,6 +697,8 @@ Set to "yes" when it is expected that the package libraries are not on a known s
 ```
 INVALID_RPATH=          yes
 ```
+Requirements: optional, but must be set to "yes" if defined.
+
 Without this setting, the test mode would trigger a fatal error and stop the build.
 
 ### MANDIRS
@@ -748,6 +752,21 @@ OPTMIZER_LEVEL=         1
 ```
 Requirement: optional integer value, range 1 to 3.
 
+### SET_DEBUGGING_ON
+
+This is a boolean setting that causes DEBUG_FLAGS to be set in the generated makefile.  If DEBUG_FLAGS are not specifically defined, "-g" is used.
+```
+SET_DEBUGGING_ON=       yes
+```
+Requirements: optional, but must be set to "yes" if defined.
+
+### DEBUG_FLAGS
+
+This is single string representing the overriding of the DEBUG flags, which is "-g" by default.  Unlike the other flag settings, these are not contained in an array and thus all the content must remain within a single line.
+```
+DEBUG_FLAGS=            -g -DDEBUG
+```
+Requirements: optional single string
 
 ## Info files
 
