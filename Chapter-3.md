@@ -148,11 +148,13 @@ Requirements: list, mandatory, requires at least one item
 
 ### VARIANTS
 
-One buildsheet can contain instructions to build multiple variations of the port.  A variant is characterized by an immutable set of configured options.  Every port has at least one variant named "standard", which is used when the port has no options or has no option sets defined.  It is only necessary to define VARIANTS when there is more than one.  The variant name is limited to 15 characters.
+One buildsheet can contain instructions to build multiple variations of the port.  A variant is characterized by an immutable set of configured options.  Every port has at least one variant, and the vast majority of them contain a variant named "standard", which is used when the port has no options or has no option sets defined.  It is only necessary to define VARIANTS when there is more than one.  The variant name is limited to 15 characters.
 ```
 VARIANTS=               standard lite
 ```
-Requirements: list, optional, requires at least one item, first item must be "standard", 15-character limit.
+Requirements: list, optional, requires at least one item, 15-character limit.
+
+The first variant must be named "standard" unless good design dictates that the standard variant should be set to ignore in order to force the user to explicitly specify another variant.  This could be seen, for example, on operating-system variants (e.g. ravensys-root) or python ports where the variants dictate the python version and "standard" would be ambiguous or change over time.
 
 ### SDESC
 
