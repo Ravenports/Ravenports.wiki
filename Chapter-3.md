@@ -364,6 +364,14 @@ BROKEN[freebsd]=        i386_9: Does not build on FreeBSD/i386 RELEASE 9.x
 ```
 Requirement: optional, use as many unique variations as necessary
 
+### BROKEN_SSL
+
+This directive will add a broken message if the default SSL version matches one of the four accepted values.
+```
+BROKEN_SSL=             openssl-devel libressl libressl-devel
+```
+Requirement: optional list, items limited to "openssl", "libressl", "openssl-devel", "libressl-devel"
+
 ### NOT_FOR_OPSYS
 
 When a port is certain not to build on any release of a specific operating system, use this setting to identify these systems.  This results in the automatic setting of IGNORE on them.
