@@ -22,6 +22,7 @@ The LICENSE field has the format of "${name}:${subpackage}" and is a list.  The 
 | BSD2CLAUSE  | BSD 2-clause "Simplified" License        | FSF OSI COPYFREE
 | BSD3CLAUSE  | BSD 3-clause "New" or "Revised" License  | FSF OSI COPYFREE
 | BSD4CLAUSE  | BSD 4-clause "Original" or "Old" License | FSF
+| GMGPL       | GNAT Modified General Public License             | FSF GPL OSI
 | GPLv1       | GNU General Public License version 1             | FSF GPL OSI
 | GPLv1+      | GNU General Public License version 1 (or later)  | FSF GPL OSI
 | GPLv2       | GNU General Public License version 2             | FSF GPL OSI
@@ -39,6 +40,8 @@ The LICENSE field has the format of "${name}:${subpackage}" and is a list.  The 
 | LGPL3+      | GNU Lesser General Public License version 3 (or later)     | FSF GPL OSI
 | MIT         | MIT license / X11 license                                  | FSF GPL OSI COPYFREE
 | PUBDOM      | Public Domain                                              | GPL COPYFREE
+| OPENSSL     | OpenSSL License                                            | FSF
+| PSFL        | Python Software Foundation License                         | FSF GPL OSI
 
 If the license is not standard (in other words, not found on this list), define it as **CUSTOM1**, **CUSTOM2**, **CUSTOM3**, or **CUSTOM4**.  When these are used, LICENSE_NAME must be defined.  The ${subpackage} indicates into which package to install the license files.
 
