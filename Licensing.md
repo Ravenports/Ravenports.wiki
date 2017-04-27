@@ -40,8 +40,10 @@ The LICENSE field has the format of "${name}:${subpackage}" and is a list.  The 
 | LGPL3+      | GNU Lesser General Public License version 3 (or later)     | FSF GPL OSI
 | MIT         | MIT license / X11 license                                  | FSF GPL OSI COPYFREE
 | PUBDOM      | Public Domain                                              | GPL COPYFREE
-| OPENSSL     | OpenSSL License                                            | FSF
+| OpenSSL     | OpenSSL License                                            | FSF
+| PostgreSQL  | PostgreSQL Licence                                         | FSF GPL OSI COPYFREE
 | PSFL        | Python Software Foundation License                         | FSF GPL OSI
+| PUBDOM      | Public Domain                                              | GPL COPYFREE
 
 If the license is not standard (in other words, not found on this list), define it as **CUSTOM1**, **CUSTOM2**, **CUSTOM3**, or **CUSTOM4**.  When these are used, LICENSE_NAME must be defined.  The ${subpackage} indicates into which package to install the license files.
 
