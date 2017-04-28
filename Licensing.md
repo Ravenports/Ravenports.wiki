@@ -39,6 +39,7 @@ The LICENSE field has the format of "${name}:${subpackage}" and is a list.  The 
 | LGPL3       | GNU Lesser General Public License version 3                | FSF GPL OSI
 | LGPL3+      | GNU Lesser General Public License version 3 (or later)     | FSF GPL OSI
 | MIT         | MIT license / X11 license                                  | FSF GPL OSI COPYFREE
+| MPL         | Mozilla Public License                                     | FSF OSI
 | PUBDOM      | Public Domain                                              | GPL COPYFREE
 | OpenSSL     | OpenSSL License                                            | FSF
 | PostgreSQL  | PostgreSQL Licence                                         | FSF GPL OSI COPYFREE
