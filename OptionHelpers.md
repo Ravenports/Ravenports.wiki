@@ -44,6 +44,7 @@ The setting of every option can modify specification variables.  This is a compl
 | [x].RUN_DEPENDS_OFF       | OFF    | Add content to RUN_DEPENDS list
 | [x].RUN_DEPENDS_ON        | **ON** | Add content to RUN_DEPENDS list
 | [x].SUB_FILES_ON          | **ON** | Add content to SUB_FILES list
+| [x].SUB_LIST_OFF          | OFF    | Add content to SUB_LIST list
 | [x].SUB_LIST_ON           | **ON** | Add content to SUB_LIST list
 | [x].TEST_TARGET_ON        | **ON** | Add content to TEST_TARGET list
 | [x].USES_OFF              | OFF    | Add content to USES list
