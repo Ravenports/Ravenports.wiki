@@ -221,11 +221,22 @@ This module defines a dependency on some version of the Lua language.  The argum
 
 ## makeinfo
 
-TBW
+Arguments: [none]
+
+This module creates a build dependency on the makeinfo tool.
 
 ## mysql
 
-TBW
+Arguments: [none], (server or client)  
+No arguments given implies: client
+
+This module creates a build and runtime dependency of the default version of MySQL or its derivatives as configured the by ravenadm tool.  By default this dependency is only on the client subpackage, but if a dependency on the server is _also_ required, use the "server" argument to indicate this.
+
+This module handles MySQL from oracle, MariaDB and the Percona and Galera derivatives.
+
+**READONLY VARIABLES GENERATED**
+
+    MYSQL_VER : Version of database used (e.g. 5.7.18)
 
 ## ncurses
 
