@@ -25,7 +25,7 @@ Note that GH can be used as an abbreviation of GITHUB.  The first three componen
 * project: Name of the project on GitHub
 * tag: A named tag (which Github automatically converts to a release) or a commit hash.  If the latter, the hash is typically the first 7 hexidecimal characters of the hash.
 
-An optional fourth component indicates the directory relative to ${WRKDIR} where the distribution file should be extracted.  If it's not defined, ${WRKSRC} will be set to [project]-[tag] and the file will be extracted there.  An exception is when a named tag is used that starts with a lowercase 'v'; in that case the 'v' is omitted from the default ${WRKSRC} definition.  Similarly, all plus ('+') characters are replaced with hyphens ('-').
+An optional fourth component indicates the directory relative to ${WRKSRC} where the distribution file should be extracted.  If it's not defined, the archive will be extracted to ${WRKDIR}/[project]-[tag].  An exception is when a named tag is used that starts with a lowercase 'v'; in that case the 'v' is omitted from the default ${WRKSRC} definition.  Similarly, all plus ('+') characters are replaced with hyphens ('-').
 
 examples:
 ```
