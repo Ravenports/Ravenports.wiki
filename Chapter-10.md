@@ -305,15 +305,19 @@ TBW
 
 ## readline
 
-TBW
+Arguments: [none]
+
+This module creates a BUILD/RUN dependency on the readline library.
 
 ## scons
 
-TBW
+Arguments: [none]
+
+This module configures the port to use the python-based SCONS build utility.  It is a build-only dependency.
 
 ## shebangfix
 
-Arguments: (none)
+Arguments: [none]
 
 A lot of software uses incorrect locations for script interpreters, most notably /usr/bin/perl and /bin/bash. The shebangfix macro fixes shebang lines in scripts listed in SHEBANG_REGEX, SHEBANG_GLOB, or SHEBANG_FILES. The shebangfix macro is run from ${WRKSRC}, so it can contain paths that are relative to ${WRKSRC}. It can also deal with absolute paths if files outside of ${WRKSRC} require patching. For example:
 ```
@@ -371,7 +375,9 @@ USES=                   gmake terminfo:single
 
 ## sqlite
 
-TBW
+Arguments: [none]
+
+This module sets a BUILD/RUN dependency SQLite version 3.
 
 ## ssl
 
@@ -383,7 +389,9 @@ TBW
 
 ## terminfo
 
-TBW
+Arguments: subpackage name (exactly one required)
+
+This module causes the @terminfo keyword to be added to the indicated subpackage's packing manifest which invokes terminfo handling upon package installation and deinstallation.
 
 | Previous Chapter: [Std file substitutions](../wiki/Chapter-9) | [home](Ravenporters_Guide) | Next Chapter: [Special considerations](../wiki/Chapter-11)  |
 | ----- |:-----:| -----:|
