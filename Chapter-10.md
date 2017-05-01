@@ -201,9 +201,23 @@ Arguments: [none], keepla, build
 
 Patches libtool scripts. This must be added to all ports that use libtool. The _:keepla_ argument can be used to keep .la files. Some ports do not ship with their own copy of libtool and need a build time dependency on **libtool:single:standard**, use the _:build_ argument to add such dependency.
 
-# lua
+## lua
 
-TBW
+Arguments: [none], (5.2 or 5.3), (build or buildrun or run)  
+No arguments given implies: "buildrun" and "5.3" (default Lua version)
+
+This module defines a dependency on some version of the Lua language.  The arguments dictate the dependency type and version.  If not arguments are given, the default version of Lua as defined by ravenadm will be selected and both build and runtime dependencies will be assumed.
+
+**READONLY VARIABLES GENERATED**
+
+    LUA_VER_STR     : The Lua version without dots (e.g. "52")
+    LUA_VER_FULL    : The full Lua version, (e.g. "5.2.4")
+    LUA_CMD         : path to Lua interpreter
+    LUAC_CMD        : path to Luac compiler
+    LUA_INCDIR      : path to Lua headers
+    LUA_MODLIBDIR   : path to Lua module libraries
+    LUA_MODSHAREDIR : path to Lua module share directory
+    LUA_LIBDIR      : path to Lua libraries (standard LOCALBASE location)
 
 ## makeinfo
 
