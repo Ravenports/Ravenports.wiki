@@ -126,11 +126,22 @@ This module will correct GNU configure scripts that do not properly support DEST
 
 ## dos2unix
 
-TBW
+Arguments: none
+
+This module is used to convert files from DOS-style line feeds to UNIX-style line feeds.  If none of DOS2UNIX_REGEX, DOS2UNIX_FILES and DOS2UNIX_GLOB variables are defined, all files in ${WRKSRC} will be converted.
+
+**INFLUENTIAL PORT VARIABLES**
+
+    DOS2UNIX_WRKSRC : Top-level path for directory traversal (instead of ${WRKSRC})
+    DOS2UNIX_FILES  : List of files of glob pattern relative to ${DOS2UNIX_WRKSRC}
+    DOS2UNIX_GLOB   : List of glob patterns find(1) will use to match target files
+    DOS2UNIX_REGEX  : A single regular expression used by find(1) to match target files
 
 ## fortran
 
-TBW
+Arguments: subpackage list (at least one required)
+
+This module will add a runtime dependency on the GCC subpackage containing the Fortran runtime libraries (libgfortran, libgomp, libquadmath) on the subpackage indicated by the arguments list.  This subpackage automatically pulls in the GCC libs subpackage, so explicitly adding the "cclibs" module is redundant (and discouraged).
 
 ## gettext-runtime
 
