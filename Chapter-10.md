@@ -168,9 +168,32 @@ Arguments: [none]
 
 Adds gmake make tool (lite variant) as a build dependency and sets up the environment to use gmake as the default make for the build.
 
+## gprbuild
+
+Arguments: [none], (build or run or buildrun)
+No argument implies: build
+
+This module defines a dependency on the gprbuild software build tool.  The type of dependency can be defined by arguments, although it is a build dependency by default to match the overwhelming use case.
+
 ## iconv
 
-TBW
+Arguments: [none], (build or buildrun)
+No argument implies: buildrun
+
+This module defines a dependency on iconv library and tool.
+
+**READONLY VARIABLES GENERATED**
+
+    ICONV_CMD            : location of iconv program
+    ICONV_LIB            : cflag (-liconv)
+    ICONV_PREFIX         : set to ${LOCALBASE}
+    ICONV_CONFIGURE_ARG  : typical GNU configure argument for iconv (--with-libiconv-prefix)
+    ICONV_CONFIGURE_BASE : typical GNU configure argument for iconv (--with-libiconv)
+    ICONV_INCLUDE_PATH   : set to ${LOCALBASE}/include
+    ICONV_LIBRARY_PATH   : set to ${LOCALBASE}/lib
+    ICONV_LIBRARY        : set to ${LOCALBASE}/lib/libiconv.so
+
+These variables were designed as if there were an alternative iconv location (e.g on the base system) but on Ravenports, this module is the only source for libiconv.
 
 ## libtool
 
