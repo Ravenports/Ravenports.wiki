@@ -29,14 +29,14 @@ This module will add a runtime dependency on the GCC subpackage containing the A
 
 ## autoreconf
 
-arguments: [none], build
+Arguments: [none], build
 
 This module pulls in the complete set of GNU autotools.  By default it will automatically run the aclocal, autoconf, autoheader, automake, autopoint and libtoolize tools as necessary.  If the "build" argument is given, the tools are only pulled in but not automatically executed.
 
 ## bdb
 
-arguments: [none], (5 or 6), static  
-no given argument implies: 5
+Arguments: [none], (5 or 6), static  
+No given argument implies: 5
 
 This module adds a dependency on either Berkeley Database version 5 or version 6.  If the "static" argument is given, that will be a build dependency on the static BDB package, otherwise the the port will have a BUILD/RUN depends on the shared version of the BDB package.
 
@@ -50,8 +50,8 @@ This module adds a dependency on either Berkeley Database version 5 or version 6
 
 ## bison
 
-arguments: none, (build or buildrun or run)  
-no given argument implies: build
+Arguments: [none], (build or buildrun or run)  
+No given argument implies: build
 
 This module defines a dependency on the bison parser generator.  By befault, it's a build only dependency, but a runtime dependency can be defined in addition using the "buildrun" argument or instead by using the "run" argument.  The "build" argument is redundant to no arguments.
 
@@ -69,7 +69,7 @@ This module will add a runtime dependency on the GCC subpackage containing misce
 
 ## charsetfix
 
-Arguments: None
+Arguments: [none]
 
 Prevents the port from installing charset.alias. This must be installed only by **libiconv:single:standard** package. CHARSETFIX_MAKEFILEIN can be set to a path relative to WRKSRC if charset.alias is not installed by ${WRKSRC}/Makefile.in.
 
@@ -85,16 +85,15 @@ This module pulls in the cmake make utility as a build dependency.  This can be 
     CMAKE_BUILD_TYPE  : Defaults to "Release" or "Debug", but can be customized to fit the port
     CMAKE_SOURCE_PATH : Defaults to ${WRKSRC}.  Provides location of source directory
 
-
 ## compiler
 
-Arguments: None
+Arguments: [none]
 
 This adds a runtime dependency on the ports compiler metapackage.  That is, setting this will cause the port's package to pull in the entire compiler when installed.  It is rarely needed.
 
 ## cpe
 
-Arguments: None
+Arguments: [none]
 
 Include Common Platform Enumeration (CPE) information in package manifest as a CPE 2.3 formatted string. See the 
 [CPE specification](http://static.nvd.nist.gov/feeds/xml/cpe/dictionary/official-cpe-dictionary_v2.3.xml) for details. To add CPE information to a port, follow these steps:
@@ -120,13 +119,13 @@ Include Common Platform Enumeration (CPE) information in package manifest as a C
 
 ## destdirfix
 
-Arguments: none
+Arguments: [none]
 
 This module will correct GNU configure scripts that do not properly support DESTDIR.
 
 ## dos2unix
 
-Arguments: none
+Arguments: [none]
 
 This module is used to convert files from DOS-style line feeds to UNIX-style line feeds.  If none of DOS2UNIX_REGEX, DOS2UNIX_FILES and DOS2UNIX_GLOB variables are defined, all files in ${WRKSRC} will be converted.
 
@@ -137,6 +136,12 @@ This module is used to convert files from DOS-style line feeds to UNIX-style lin
     DOS2UNIX_GLOB   : List of glob patterns find(1) will use to match target files
     DOS2UNIX_REGEX  : A single regular expression used by find(1) to match target files
 
+## execinfo
+
+Arguments: [none], build
+
+This module defines a dependency on the backtrace library, libexecinfo.  By befault, it's a BUILD/RUN dependency but the runtime dependency can be excluded by setting the "build" argument.
+
 ## fortran
 
 Arguments: subpackage list (at least one required)
@@ -145,21 +150,23 @@ This module will add a runtime dependency on the GCC subpackage containing the F
 
 ## gettext-runtime
 
-Arguments: ((none) or buildrun or build or run), asprint
+Arguments: [none], (buildrun or build or run), asprint
+No given argument implies: buildrun
 
-If no arguments are given, the "buildrun" argument is assumed.  The module sets a dependency on the **gettext:runtime:standard** package, primarily so the intl library can be used.  The build, buildrun, and run arguments set BUILD_DEPENDS, BUILDRUN_DEPENDS, and RUN_DEPENDS respectively.  The asprintf argument adds the gettext:asprintf:standard package the same way.  The asprintf library implies a dependency on the gcc c++ libraries.
+The module sets a dependency on the **gettext:runtime:standard** package, primarily so the intl library can be used.  The build, buildrun, and run arguments set BUILD_DEPENDS, BUILDRUN_DEPENDS, and RUN_DEPENDS respectively.  The asprintf argument adds the gettext:asprintf:standard package the same way.  The asprintf library implies a dependency on the gcc c++ libraries.
 
 ## gettext-tools
 
-Arguments: (none) or build or buildrun or run
+Arguments: [none], (build or buildrun or run)
+No given argument implies: build
 
-If no arguments are given, the "build" argument is assumed.  The module sets a dependency on the **gettext:tools:standard** package, primarily to provide access to gettext tools such as msgfmt.
+The module sets a dependency on the **gettext:tools:standard** package, primarily to provide access to gettext tools such as msgfmt.
 
 ## gmake  
 
-Arguments: (None)
+Arguments: [none]
 
-Adds **gmake:single:lite** as a build dependency and sets up the environment to use gmake as the default make for the build.
+Adds gmake make tool (lite variant) as a build dependency and sets up the environment to use gmake as the default make for the build.
 
 ## iconv
 
