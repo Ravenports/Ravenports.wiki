@@ -25,11 +25,11 @@ USES=                  pgsql:9.3+ cpe python:2.7,build
 
 Arguments: subpackage list (at least one required)
 
-This module will add a runtime dependency on the GCC package containing the Ada runtime libraries (libgnarl and libgnat) on the subpackage indicated by the arguments list.
+This module will add a runtime dependency on the GCC subpackage containing the Ada runtime libraries (libgnarl and libgnat) on the subpackage indicated by the arguments list.
 
 ## bdb
 
-arguments: [none], (5 or 6), static
+arguments: [none], (5 or 6), static  
 no given argument implies: 5
 
 This module adds a dependency on either Berkeley Database version 5 or version 6.  If the "static" argument is given, that will be a build dependency on the static BDB package, otherwise the the port will have a BUILD/RUN depends on the shared version of the BDB package.
@@ -44,18 +44,22 @@ This module adds a dependency on either Berkeley Database version 5 or version 6
 
 ## bison
 
-arguments: none, (build or buildrun or run)
+arguments: none, (build or buildrun or run)  
 no given argument implies: build
 
 This module defines a dependency on the bison parser generator.  By befault, it's a build only dependency, but a runtime dependency can be defined in addition using the "buildrun" argument or instead by using the "run" argument.  The "build" argument is redundant to no arguments.
 
 ## c++
 
-TBW
+Arguments: subpackage list (at least one required)
+
+This module will add a runtime dependency on the GCC subpackage containing the C++ runtime libraries on the subpackage indicated by the arguments list.  This subpackage automatically pulls in the GCC libs subpackage, so explicitly adding the "cclibs" module is redundant (and discouraged).
 
 ## cclibs
 
-TBW
+Arguments: subpackage list (at least one required)
+
+This module will add a runtime dependency on the GCC subpackage containing miscellaneous runtime libraries (e.g. libatomic, libcc1, libcilkrts, libitm, libssp, and libgcc_s) on the subpackage indicated by the arguments list.  
 
 ## charsetfix
 
