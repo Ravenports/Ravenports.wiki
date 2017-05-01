@@ -150,14 +150,14 @@ This module will add a runtime dependency on the GCC subpackage containing the F
 
 ## gettext-runtime
 
-Arguments: [none], (buildrun or build or run), asprint
+Arguments: [none], (buildrun or build or run), asprint  
 No given argument implies: buildrun
 
 The module sets a dependency on the **gettext:runtime:standard** package, primarily so the intl library can be used.  The build, buildrun, and run arguments set BUILD_DEPENDS, BUILDRUN_DEPENDS, and RUN_DEPENDS respectively.  The asprintf argument adds the gettext:asprintf:standard package the same way.  The asprintf library implies a dependency on the gcc c++ libraries.
 
 ## gettext-tools
 
-Arguments: [none], (build or buildrun or run)
+Arguments: [none], (build or buildrun or run)  
 No given argument implies: build
 
 The module sets a dependency on the **gettext:tools:standard** package, primarily to provide access to gettext tools such as msgfmt.
@@ -170,14 +170,14 @@ Adds gmake make tool (lite variant) as a build dependency and sets up the enviro
 
 ## gprbuild
 
-Arguments: [none], (build or run or buildrun)
+Arguments: [none], (build or run or buildrun)  
 No argument implies: build
 
 This module defines a dependency on the gprbuild software build tool.  The type of dependency can be defined by arguments, although it is a build dependency by default to match the overwhelming use case.
 
 ## iconv
 
-Arguments: [none], (build or buildrun)
+Arguments: [none], (build or buildrun)  
 No argument implies: buildrun
 
 This module defines a dependency on iconv library and tool.
@@ -197,11 +197,19 @@ These variables were designed as if there were an alternative iconv location (e.
 
 ## libtool
 
-Arguments: (None) or (keepla and/or build)
+Arguments: [none], keepla, build
 
 Patches libtool scripts. This must be added to all ports that use libtool. The _:keepla_ argument can be used to keep .la files. Some ports do not ship with their own copy of libtool and need a build time dependency on **libtool:single:standard**, use the _:build_ argument to add such dependency.
 
+# lua
+
+TBW
+
 ## makeinfo
+
+TBW
+
+## mysql
 
 TBW
 
@@ -248,7 +256,7 @@ Arguments: none
 
 This module is strictly used by the perl interpreter ports and carries most of the common make code.
 
-## perl
+## pgsql
 
 TBW
 
@@ -257,6 +265,18 @@ TBW
 Arguments: (none) or build or buildrun or run
 
 If no arguments are given, the "build" argument is assumed.  The module sets an appropriate dependency on the **pkgconfig:single:standard** to provide access to the pkg-config program.
+
+## python
+
+TBW
+
+## readline
+
+TBW
+
+## scons
+
+TBW
 
 ## shebangfix
 
@@ -315,6 +335,22 @@ This module causes the "@terminfo" keyword to be added the packing manifest of t
 ```
 USES=                   gmake terminfo:single
 ```
+
+## sqlite
+
+TBW
+
+## ssl
+
+TBW
+
+## tcl
+
+TBW
+
+## terminfo
+
+TBW
 
 | Previous Chapter: [Std file substitutions](../wiki/Chapter-9) | [home](Ravenporters_Guide) | Next Chapter: [Special considerations](../wiki/Chapter-11)  |
 | ----- |:-----:| -----:|
