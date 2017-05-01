@@ -240,7 +240,7 @@ This module handles MySQL from oracle, MariaDB and the Percona and Galera deriva
 
 ## ncurses
 
-Arguments: (None) or static
+Arguments: [none], static
 
 This module sets BUILDRUN_DEPENDS by adding either **ncurses:primary:standard** or **ncurses:static:standard**; the latter occurs in the presence of the "static" argument.  The following variables are then defined:
 ```
@@ -263,7 +263,7 @@ LDFLAGS+=               -Wl,-rpath,${NCURSESRPATH}
 
 ## perl
 
-Arguments: (none), configure, buildmod, buildmodtiny, run
+Arguments: [none], configure, buildmod, buildmodtiny, run
 
 This module handles perl dependencies.  Given the argument:
 * (none), BUILDRUN_DEPENDS is set to the default perl interpreter
@@ -277,19 +277,27 @@ There are also a number of read-only variables possibly used by perl ports, but 
 
 ## perl-interp
 
-Arguments: none
+Arguments: [none]
 
 This module is strictly used by the perl interpreter ports and carries most of the common make code.
 
 ## pgsql
 
-TBW
+Arguments: [none], (all or ((client or server), plperl, plpython, pltcl, contrib)), build  
+No arguments given implies: client
+
+This module defines a dependency on the default version of PostgreSQL as configured by the ravenadm tool.  Without arguments, this dependency will be limited to the client subpackage but set for both build and runtime cases.  The various subpackages can be set individually ("plperl", "plpython", "pltcl", "contrib") as well as the "server" subpackage which requires the "client" subpackage.  If a dependency on the entire set of PostgreSQL subpackage is needed, just use the "all" argument.
+
+**READONLY VARIABLES GENERATED**
+
+    PGSQL_VER : Version of database used (e.g. 9.4.11)
 
 ## pkgconfig
 
-Arguments: (none) or build or buildrun or run
+Arguments: [none], (build or buildrun or run)  
+No arguments given implies: build
 
-If no arguments are given, the "build" argument is assumed.  The module sets an appropriate dependency on the **pkgconfig:single:standard** to provide access to the pkg-config program.
+The module sets an appropriate dependency on the **pkgconfig:single:standard** to provide access to the pkg-config program.
 
 ## python
 
