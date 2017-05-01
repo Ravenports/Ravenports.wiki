@@ -27,6 +27,12 @@ Arguments: subpackage list (at least one required)
 
 This module will add a runtime dependency on the GCC subpackage containing the Ada runtime libraries (libgnarl and libgnat) on the subpackage indicated by the arguments list.
 
+## autoreconf
+
+arguments: [none], build
+
+This module pulls in the complete set of GNU autotools.  By default it will automatically run the aclocal, autoconf, autoheader, automake, autopoint and libtoolize tools as necessary.  If the "build" argument is given, the tools are only pulled in but not automatically executed.
+
 ## bdb
 
 arguments: [none], (5 or 6), static  
@@ -66,6 +72,19 @@ This module will add a runtime dependency on the GCC subpackage containing misce
 Arguments: None
 
 Prevents the port from installing charset.alias. This must be installed only by **libiconv:single:standard** package. CHARSETFIX_MAKEFILEIN can be set to a path relative to WRKSRC if charset.alias is not installed by ${WRKSRC}/Makefile.in.
+
+## cmake
+
+Arguments: [none], outsource, run
+
+This module pulls in the cmake make utility as a build dependency.  This can be configure to be a BUILD/RUN dependency if the "run" argument is present.  If the "outsource" argument is present, the build products are created in a directory external to the port's sources.
+
+**INFLUENTIAL PORT VARIABLES**
+
+    CMAKE_ARGS        : Additional arguments passed to make
+    CMAKE_BUILD_TYPE  : Defaults to "Release" or "Debug", but can be customized to fit the port
+    CMAKE_SOURCE_PATH : Defaults to ${WRKSRC}.  Provides location of source directory
+
 
 ## compiler
 
