@@ -88,7 +88,9 @@ This module pulls in the cmake make utility as a build dependency.  This can be 
 
 ## compiler
 
-TBW
+Arguments: None
+
+This adds a runtime dependency on the ports compiler metapackage.  That is, setting this will cause the port's package to pull in the entire compiler when installed.  It is rarely needed.
 
 ## cpe
 
@@ -115,6 +117,16 @@ Include Common Platform Enumeration (CPE) information in package manifest as a C
 > * The "other" field is set to the REVISION number if it's greater than zero.  It can be overridden with CPE_OTHER
 > 
 > 3. The entire CPE string can be defined with CPE_STR which overrides all other settings.
+
+## destdirfix
+
+Arguments: none
+
+This module will correct GNU configure scripts that do not properly support DESTDIR.
+
+## dos2unix
+
+TBW
 
 ## fortran
 
