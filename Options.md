@@ -10,7 +10,7 @@
 | MYSQL   | MySQL database support
 | NLS     | Native Language Support
 | PGSQL   | PostgreSQL database support
-| SQLITE3 | SQLite 3 database support
+| SQLITE  | SQLite database support
 | STATIC  | Build static executables and/or libraries
 | THREADS | Threading support
 | ZLIB    | zlib compression support
