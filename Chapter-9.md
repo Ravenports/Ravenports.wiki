@@ -69,4 +69,21 @@ OPT_ON[i386]=           DEBUG
 OPT_ON[aarch]=          INTEGRATED_AS
 ```
 
+### Option helpers
+
+There are more than 40 modifiers available to each option.  Some modify when the option is set OFF, others when the option is set ON, and the rest modify on both settings.  The complete listing is found at [Appendix D. Option Helpers](wiki/OptionHelpers).  The format for the helpers is 
+```
+[<option identifier>].<helper>_(ON|OFF|BOTH)= <tab to 41>content
+```
+Notice that all options are tabbed to start at the 41th column.  If the helper contains more than one item, add the subsequent items on separate lines.  Those must be preceded by 5 tabs to line up with the first item.
+
+#### Description
+
+Every option must have a description.  An example:
+```
+[PERFSCHEME].DESCRIPTION=               Build temporary tables in RAM for faster performance
+```
+Limit the description to 50 characters.  There are large number of predefined descriptions for standardized option identifers.  If the option identifier has a standard description defined, it's not required to provide the description.  Ravenadm will alert to missing descriptions.  It's acceptable to define the description even when [standard descriptions](wiki/Options) are available; they will just override the standard description.
+
+
 | Previous Chapter: [Scripts](../wiki/Chapter-8) | [home](Ravenporters_Guide) | Next Chapter: [USES modules](../wiki/Chapter-10)
