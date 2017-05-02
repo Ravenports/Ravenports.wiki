@@ -280,6 +280,8 @@ requirements: mandatory list, one per variant, use predefined names appropriatel
 
 ### OPTIONS_AVAILABLE
 
+> For a detailed explanation of options, see [Port Options](../wiki/Chapter-9) section.
+
 This defines the total set of options known to the port.  All non-main variants have immutable option definitions.  The main variant will use a subset of the total options, and will assign default ON/OFF values to that subset which the user can alter.  The options names are fully capitalized.  Do not worry about option grouping; this is a superset.  If the port has no options, define to "none" (note lowercase).  Whenever possible, use standard option definition ([Appendix C. Standard Options](Options)).
 
 ```
