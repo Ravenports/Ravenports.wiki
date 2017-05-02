@@ -149,4 +149,12 @@ OPTGROUP[DRIVERS]=	RADEON INTEL NVIDIA
 
 ### RESTRICTED groups
 
+A RESTRICTED group is similar to an UNLIMITED group except for one aspect: For a RESTRICTED group, at least one option must be selected.  It's not possible to have all options deselected, but every other permutation is allowed.
+
+```
+OPTGROUP_RESTRICTED=	DATABASES
+OPTDESCR[DATABASES]=	Available database drivers
+OPTGROUP[DATABASES]=	MYSQL PGSQL SQLITE ODBC
+```
+
 | Previous Chapter: [Scripts](../wiki/Chapter-8) | [home](Ravenporters_Guide) | Next Chapter: [USES modules](../wiki/Chapter-10)
