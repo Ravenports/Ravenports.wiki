@@ -123,4 +123,16 @@ By definition, a group is a set of two or more options.  For RADIO groups, exact
 > **NOTE:**  
 > Those familiar with the FreeBSD ports system may notice this is a different definition than used there.  In FreeBSD ports, it is possible to have nothing selected.  This was immediately raised as a mistake by early users as it goes against the conventional graphic definition of a radio button, but by then it was deemed too late to change.  Moveover, there is no equivalent of FreeBSD Port's OPTIONS_RADIO; it's not possible to have a "0" or "1" group in Ravenports.  So a FreeBSD RADIO_GROUP with three options (A, B, and C) would be represented as a 4 option RADIO group in Ravenports where "D" is described as an "unset" option in the group.
 
+```
+OPTGROUP_RADIO=		DATABASES SCHEME
+OPTDESCR[DATABASES]=	Supported Databases
+OPTGROUP[DATABASES]=	MYSQL PGSQL SQLITE FIREBIRD
+OPTDESCR[SCHEME]=	Performance setting
+OPTGROUP[SCHEME]=	LOW MEDIUM HIGH
+```
+The OPTGROUP_RADIO variable is a list of RADIO groups.
+For each member of that group, there must be a OPTDESCR and OPTGROUP definition.
+The OPTDESCR is just a title/description of the options grouping for use in a user interface while OPTGROUP is a subset of options already defined in OPTIONS_STANDARD.  By definition, options are only available for standard variants.
+
+
 | Previous Chapter: [Scripts](../wiki/Chapter-8) | [home](Ravenporters_Guide) | Next Chapter: [USES modules](../wiki/Chapter-10)
