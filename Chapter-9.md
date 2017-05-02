@@ -10,4 +10,63 @@ The ability of Ravenport to provide _variants_ of ports (essentially eliminating
 
 If the standard variant has no defined options, there's no ability to configure it to build differently.
 
+## Syntax
+
+This section describes the main options and the option helpers usage.  It largely mirrors the information in [Specifications](../Chapter-3).
+
+### OPTIONS_AVAILABLE
+
+The OPTIONS_AVAILABLE variable is a complete list of options that affects the standard variant and every other variant the port supports.  The options must be defined in upper case and limited to 14 characters in length.  Whenever possible, use standard option definition ([Appendix C. Standard Options](Options)).
+
+```
+OPTIONS_AVAILABLE=      IPV6 DEBUG LDAP SHARED SSL GNUTLS
+```
+
+### OPTIONS_STANDARD
+
+The OPTIONS_STANDARD list defines the subset of total options. It must be defined. The value has to be either "none" or a perfect subset of the available options. Options excluded from the subset are still evaluated and they are considered "OFF". The user will only be allowed to modify the listed options, and in fact will not see any other options other than what is listed.
+
+```
+OPTIONS_STANDARD=       SHARED SSL
+```
+
+### VOPTS
+
+Variants are distinguished by options. Thus if there is more than one variant, the OPTIONS_AVAILABLE setting must not be "none". All non-main variants must have VOPTS defined. For every option listed in OPTIONS_AVAILABLE, there must be the same option set in VOPTS to either "ON" or "OFF".
+
+```
+VOPTS[experimental]=    IPV6=ON DEBUG=OFF LDAP=OFF SHARED=ON SSL=OFF GNUTLS=ON
+VOPTS[static]=          IPV6=ON DEBUG=OFF LDAP=OFF SHARED=OFF SSL=ON GNUTLS=OFF
+```
+
+### OPT_ON
+
+This array establishes the default options for the main variant. The user can modify the settings. The indices must conform to the following:
+
+```
+all        These options are unconditionally set "ON" by default
+freebsd    These options are set "ON" if OPSYS is "FreeBSD".
+dragonfly  These options are set "ON" if OPSYS is "DragonFly".
+netbsd     These options are set "ON" if OPSYS is "NetBSD"
+openbsd    These options are set "ON" if OPSYS is "OpenBSD"
+linux      These options are set "ON" if OPSYS is "Linux"
+sunos      These options are set "ON" if OPSYS is "SunOS"
+macos      These options are set "ON" if OPSYS is "Darwin"
+x86_64     These options are set "ON" if ARCH is "amd64" or "x86_64"
+i386       These options are set "ON" if ARCH is "i[3456]86"
+aarch64    These options are set "ON" if ARCH is "aarch64"
+```
+
+None of the options listed in non-"all" lists can be present in "all" list.
+For the opsys types, options "on" can also be conditional on release. The format is "/{release}" which means that starting with the indicated release, the option is "ON" be default. The format of release can be with or without decimal points (e.g. SSL/10 and SSL/10.2 are both valid on FreeBSD. SSL/10 would include release 10.0, 10.1, .. 10.n)
+A second condition can be added to limit it further by arch. The format is "/${release}/{arch1}|${arch2}". There's no limit to listed arches (other than ravenports support) and the release is set to zero-length string if there's no release condition.
+This table will expand as additional operating systems and architectures are supported.
+```
+OPT_ON[all]=            SHARED
+OPT_ON[freebsd]=        SSL/10 SHARED DTRACE//i386|x86_64
+OPT_ON[dragonfly]=      SSL/4.6 LDAP
+OPT_ON[i386]=           DEBUG
+OPT_ON[aarch]=          INTEGRATED_AS
+```
+
 | Previous Chapter: [Scripts](../wiki/Chapter-8) | [home](Ravenporters_Guide) | Next Chapter: [USES modules](../wiki/Chapter-10)
