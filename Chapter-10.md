@@ -393,5 +393,5 @@ Arguments: subpackage name (exactly one required)
 
 This module causes the @terminfo keyword to be added to the indicated subpackage's packing manifest which invokes terminfo handling upon package installation and deinstallation.
 
-| Previous Chapter: [Std file substitutions](../wiki/Chapter-9) | [home](Ravenporters_Guide) | Next Chapter: [Special considerations](../wiki/Chapter-11)  |
+| Previous Chapter: [Port Options](../wiki/Chapter-9) | [home](Ravenporters_Guide) | Next Chapter: [Special considerations](../wiki/Chapter-11)  |
 | ----- |:-----:| -----:|
