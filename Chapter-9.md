@@ -71,7 +71,7 @@ OPT_ON[aarch]=          INTEGRATED_AS
 
 ### Option helpers
 
-There are more than 40 modifiers available to each option.  Some modify when the option is set OFF, others when the option is set ON, and the rest modify on both settings.  The complete listing is found at [Appendix D. Option Helpers](wiki/OptionHelpers).  The format for the helpers is 
+There are more than 40 modifiers available to each option.  Some modify when the option is set OFF, others when the option is set ON, and the rest modify on both settings.  The complete listing is found at [Appendix D. Option Helpers](../wiki/OptionHelpers).  The format for the helpers is 
 ```
 [<option identifier>].<helper>_(ON|OFF|BOTH)= <tab to 41>content
 ```
@@ -83,7 +83,30 @@ Every option must have a description.  An example:
 ```
 [PERFSCHEME].DESCRIPTION=               Build temporary tables in RAM for faster performance
 ```
-Limit the description to 50 characters.  There are large number of predefined descriptions for standardized option identifers.  If the option identifier has a standard description defined, it's not required to provide the description.  Ravenadm will alert to missing descriptions.  It's acceptable to define the description even when [standard descriptions](wiki/Options) are available; they will just override the standard description.
+Limit the description to 50 characters.  There are large number of predefined descriptions for standardized option identifers.  If the option identifier has a standard description defined, it's not required to provide the description.  Ravenadm will alert to missing descriptions.  It's acceptable to define the description even when [standard descriptions](../wiki/Options) are available; they will just override the standard description.
 
+#### Example of "ON" helper
+
+The helpers ending with "ON" only modify associated variable when the OPTION is set ON.
+```
+[DEBUG].CFLAGS_ON=                      -DDEBUG=1
+```
+So in the example above, CFLAGS is augmented with "-DDEBUG=1" when the DEBUG option is selected.
+
+#### Example of "OFF" helper
+
+The helpers ending with "OFF" only modify associated variable when the OPTION is set OFF
+```
+[SSL3].CONFIGURE_ARGS_OFF=              no-ssl3
+```
+So in the example above, CONFIGURE_ARGS is augmented with "no-ssl3" when the SSL3 option is deselected
+
+### Example of "BOTH" helper
+
+The helpers ending in "BOTH" modify the associated variable in some way regardless of the option setting.
+```
+[NLS].CONFIGURE_ENABLE_BOTH=            nls
+```
+So in the example above, CONFIGURE_ARGS is augmented with "--enable-nls" when the NLS option is selected, otherwise CONFIGURE_ARGS is augmented with "--disable-nls".
 
 | Previous Chapter: [Scripts](../wiki/Chapter-8) | [home](Ravenporters_Guide) | Next Chapter: [USES modules](../wiki/Chapter-10)
