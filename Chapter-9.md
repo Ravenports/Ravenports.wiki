@@ -112,4 +112,15 @@ The helpers ending in "BOTH" modify the associated variable in some way regardle
 ```
 So in the example above, CONFIGURE_ARGS is augmented with "--enable-nls" when the NLS option is selected, otherwise CONFIGURE_ARGS is augmented with "--disable-nls".
 
+## Grouping
+
+Unless specified otherwise, every option is considered to be a group-of-one.  That means there's no implied relationship between options, nor any kind of rules about which options can be set while others are set.  There are three ways to group options, though, to define these relationships.
+
+### RADIO groups
+
+By definition, a group is a set of two or more options.  For RADIO groups, exactly one option must be selected.  For example, if there is a RADIO group of 3 options (A, B and C) with the "A" option selected, selecting Option "C" causes option "A" to deselect automatically as a result.  It is not possible to have no options selected in a radio group.
+
+> **NOTE:**  
+> Those familiar with the FreeBSD ports system may notice this is a different definition than used there.  In FreeBSD ports, it is possible to have nothing selected.  This was immediately raised as a mistake by early users as it goes against the conventional graphic definition of a radio button, but by then it was deemed too late to change.  Moveover, there is no equivalent of FreeBSD Port's OPTIONS_RADIO; it's not possible to have a "0" or "1" group in Ravenports.  So a FreeBSD RADIO_GROUP with three options (A, B, and C) would be represented as a 4 option RADIO group in Ravenports where "D" is described as an "unset" option in the group.
+
 | Previous Chapter: [Scripts](../wiki/Chapter-8) | [home](Ravenporters_Guide) | Next Chapter: [USES modules](../wiki/Chapter-10)
