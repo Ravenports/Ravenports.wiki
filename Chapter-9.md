@@ -130,9 +130,14 @@ OPTGROUP[DATABASES]=	MYSQL PGSQL SQLITE FIREBIRD
 OPTDESCR[SCHEME]=	Performance setting
 OPTGROUP[SCHEME]=	LOW MEDIUM HIGH
 ```
-The OPTGROUP_RADIO variable is a list of RADIO groups.
+The OPTGROUP_RADIO variable is a list of RADIO group names which are limited to 12 characters in length.
 For each member of that group, there must be a OPTDESCR and OPTGROUP definition.
 The OPTDESCR is just a title/description of the options grouping for use in a user interface while OPTGROUP is a subset of options already defined in OPTIONS_STANDARD.  By definition, options are only available for standard variants.
 
+> **NOTE:**  
+> It is an error to define an option as a member of more than 1 group (of any type).  It is also an error to define the default value of an option in such a way to violate the group's rules.  The ravenadm tool will enforce these restrictions.
+
+### GROUP0 (rename)
+### GROUP1 (rename)
 
 | Previous Chapter: [Scripts](../wiki/Chapter-8) | [home](Ravenporters_Guide) | Next Chapter: [USES modules](../wiki/Chapter-10)
