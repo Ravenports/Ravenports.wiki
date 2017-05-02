@@ -13,8 +13,13 @@
 1. Standard file substitutions
 1. [USES modules](Chapter-10)
 1. [Special considerations](Chapter-11)
+1. Options
 1. Testing
 1. Updating
 1. Appendix
 
    A. [Keywords list](Keywords)
+   B. [SITES Abbreviations](Sites)  
+   C. [Standard options and their descriptions](Options)  
+   D. [Complete list of Option Helpers](OptionHelpers)  
+   E. [Licensing](Licensing)
