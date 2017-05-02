@@ -85,6 +85,9 @@ Every option must have a description.  An example:
 ```
 Limit the description to 50 characters.  There are large number of predefined descriptions for standardized option identifers.  If the option identifier has a standard description defined, it's not required to provide the description.  Ravenadm will alert to missing descriptions.  It's acceptable to define the description even when [standard descriptions](../wiki/Options) are available; they will just override the standard description.
 
+> **TIP:**  
+> When describing options, view it from the perspective of the user: “What functionality does it change?” and “Why would I want to enable this?” Do not just repeat the name. For example, describing the NLS option as “include NLS support” does not help the user, who can already see the option name but may not know what it means. Describing it as “Native Language Support via gettext utilities” is much more helpful.
+
 #### Example of "ON" helper
 
 The helpers ending with "ON" only modify associated variable when the OPTION is set ON.
