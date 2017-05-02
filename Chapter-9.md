@@ -137,7 +137,16 @@ The OPTDESCR is just a title/description of the options grouping for use in a us
 > **NOTE:**  
 > It is an error to define an option as a member of more than 1 group (of any type).  It is also an error to define the default value of an option in such a way to violate the group's rules.  The ravenadm tool will enforce these restrictions.
 
-### GROUP0 (rename)
-### GROUP1 (rename)
+### UNLIMITED groups
+
+An unlimited group is essentially just a logical grouping for the purposes of organization of a user interface.  There are no restrictions on the members of the group.  They can be all selected, all deselected, and any combination in between.  Functionally, the options function as if they were not part of a group, but aesthetically they are grouped under a common heading.
+
+```
+OPTGROUP_UNLIMITED=	DRIVERS
+OPTDESCR[DRIVERS]=	Available graphics drivers
+OPTGROUP[DRIVERS]=	RADEON INTEL NVIDIA
+```
+
+### RESTRICTED groups
 
 | Previous Chapter: [Scripts](../wiki/Chapter-8) | [home](Ravenporters_Guide) | Next Chapter: [USES modules](../wiki/Chapter-10)
