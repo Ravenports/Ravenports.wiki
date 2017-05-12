@@ -47,3 +47,31 @@ Currently the status command requires a second argument, the "namebase" or "name
 This command will display the number of ports that must be built or rebuilt including the listed port if the same arguments are given to the build command.  An unlimited number of ports can be passed to the status command, and the resultant report will show the intended build actions.  This is a "dry-run" function.
 
 In the future, the status command may be upgraded to take no arguments.  In that case, all the currently installed package origins will be assumed, and the report will show what needs to be built to completely upgrade the host system.
+
+In the future, the command will take a single argument that is an existing text file with a list of port origins (one per line).  The command will react as if each origin was passed through the command line.
+
+# Status-everything command
+```
+ravenadm status-everything
+```
+This command takes no arguments.  It is the equivalent of passing every known port in the collection to the status command.  It would be used as a dry-run to build a complete repository.
+
+# build command
+```
+ravenadm build <namebase>[:<variant>]
+```
+The command takes one or more port origins.  Ravenadm will build or rebuild everything necessary to build the list of ports given.  As with the status command, the :_variant_ suffix is optional if a standard variant is desired.  If the package for the given origin already exists and is valid, the origin will be ignore.
+
+In the future, the command will take a single argument that is an existing text file with a list of port origins (one per line).  The command will react as if each origin was passed through the command line.
+
+# force command
+```
+ravenadm force <namebase>[:<variant>]
+```
+This command acts identically to the build command with one exception: All packages associated with the given origin list will be deleted, forcing an unconditional rebuild of all listed port origins.  This does not apply to dependencies; deletion requires explicit listing on the command line or provided file (to be implemented).
+
+# build-everything
+```
+raven build-everything
+```
+This command will build or rebuild every port in the collection.  All existing valid package will be preserved, so building is limited to what is strictly necessary.
