@@ -119,4 +119,4 @@ The output is affected by configure menu values.
 ```
 ravenadm install <namebase>:<subpackage>:<variant>
 ```
-This command is not implemented it.  It will be a wrapper to "pkg add", which installs packages directly files (in other words, not through a repository).
+This command is not implemented it.  It will be a wrapper to "pkg add", which installs packages directly from files (in other words, not through a repository).
