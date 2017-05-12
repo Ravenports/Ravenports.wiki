@@ -2,7 +2,8 @@ The setting of every option can modify specification variables.  This is a compl
 
 | Name of variable  | Opt X | Result |
 | :---              | :---: | :---   |
-| [x].BROKEN_ON             | **ON** | Add content to BROKEN
+| [x].BROKEN_ON             | **ON** | Add content to BROKEN[all]
+| [x].BROKEN_OPSYS_ON       | **ON** | Add content to BROKEN[OPSYS]
 | [x].BUILDRUN_DEPENDS_OFF  | OFF    | Add content to BUILDRUN_DEPENDS list
 | [x].BUILDRUN_DEPENDS_ON   | **ON** | Add content to BUILDRUN_DEPENDS list
 | [x].BUILD_DEPENDS_OFF     | OFF    | Add content to BUILD_DEPENDS list
