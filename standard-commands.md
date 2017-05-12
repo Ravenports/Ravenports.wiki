@@ -70,13 +70,13 @@ ravenadm force <namebase>[:<variant>]
 ```
 This command acts identically to the build command with one exception: All packages associated with the given origin list will be deleted, forcing an unconditional rebuild of all listed port origins.  This does not apply to dependencies; deletion requires explicit listing on the command line or provided file (to be implemented).
 
-## Build-everything
+## Build-everything command
 ```
 ravenadm build-everything
 ```
 This command will build or rebuild every port in the collection.  All existing valid package will be preserved, so building is limited to what is strictly necessary.
 
-## Generate-repository
+## Generate-repository command
 ```
 ravenadm generate-repository
 ```
@@ -84,8 +84,33 @@ This command is use by those that wish to publish the collection of packages to 
 
 Execute the command after verifying all the desired packages have successfully built.
 
-## Purge-distfiles
+## Purge-distfiles command
 ```
 ravenadm purge-distfiles
 ```
 This command is used to delete unneeded distribution tarballs to reclaim a significant amount of disk space.  As the ports tree is updated, already downloaded distribution files become obsolete.  Without periodic purging, the distfiles directory will grow by gigabytes.
+
+## Set-options command
+```
+ravenadm set-options <namebase>[:<variant>]
+```
+Some ports have user-definable options on the standard variant.  To explictly configure those ports to use different default values on its options, this command can be executed.  It will launch a curses-based configuration menu to set the options which is then cached.
+
+Depending on the settings in the configure menu, the dialog may appear for every unconfigured port.  In that configuration, the only way to change already-configured ports is to use this command.  This command only accepts one port origin at a time.
+
+## Test command
+```
+ravenadm test <namebase>[:<variant>]
+```
+This is essentially a developer command.  It acts the same as the "force" command, but additional tests are performed during the build process.  The newly-built package is also installed and uninstalled in an effort to detected files missing from the packing list (aka manifest) and additional "orphan" files that are installed without being listed on the packing manifest.
+
+## Locate command
+```
+ravenadm locate <namebase>
+```
+This is another command mainly used by developers.  The Ravenports collection is split up more or less evenly into 256 "bucket" directories.  This command will inform the user which bucket the buildsheet (or source) is located.  For example:
+```
+# ravenadm locate m4
+Found at /usr/raven/bucket_0E/m4
+```
+The output is affected by configure menu values.
