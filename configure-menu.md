@@ -65,10 +65,10 @@ Default: **/usr/obj/ravenports**
 ## [K] Num. concurrent builders
 When the profile is first created, the host system is analyzed.  The default value is selected depending on the available RAM and the number of CPUs on the host system.  Values can range from 1 to 32.  A "builder" is a self-contained environment in which to build software.  A beefy system can host several builders simultaneously.  If the dependency chain allows it, ports are built concurrently.  High concurrency can load a system noticeably.  Some systems continue to work well under high load (e.g. DragonFly) while others may experience bottlenecks in mounts or swapping.  The use of solid state drives makes a huge difference.
 
-##  Max. jobs per builder
+##  [L] Max. jobs per builder
 Most ports support parallel make jobs.  This option sets the upper limit on the number of make jobs used per builder.  Like the previous option, the default is dynamically selected on each host system as a function of RAM and number of CPUs.  If RAM or swap space is an issue, it's better to increase jobs-per-builder and reduce the number of builders.  While the defaults are usually pretty good, users can experiment with higher or lower builder and max jobs settings, which also are affected by the types of ports being built.
 
-##  Avoid use of tmpfs
+##  [M] Avoid use of tmpfs
 Ravenadm leverages tmpfs (a type of RAM disk) extensively.  This significantly raises the RAM requirements for ravenadm.  Modern computers generally have enough RAM to satisfy these elevated requirements.  However, if the machine does not support tmpfs, or if the kernel was compiled not to support tmpfs (not recommended), or if the memory is at a premium, the build can occur on mechanical or solid-state disks instead.  If tmpfs is disable (again, not recommended) then it is recommended to have the build-base on a solid-state drive.  In all cases, it is recommended to have a generous amount of swap configured (e.g. 4 times the amount of RAM at least).  Default: **false**
 
 ## [N] Fetch prebuilt packages
