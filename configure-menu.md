@@ -101,3 +101,53 @@ ravenadm configuration profile: primary
 
    [RET] Return to main configuration menu
 ```
+By default, all versions are "floating" which means that ports are built using an internally defined default.  For example, the default version of PostgreSQL is 9.6.  All ports that require PostgreSQL will depend on version 9.6 unless overridden here.
+
+When the associated key is selected, another submenu appears with the available versions that can be selected:
+```
+ravenadm configuration profile: primary
+===============================================================================
+Options for default version of PostgreSQL:
+
+   [A] floating (Ravenports choses default, may change over time)
+   [B] 9.2
+   [C] 9.3
+   [D] 9.4
+   [E] 9.5
+   [F] 9.6
+
+Current setting: floating
+ Change setting:
+```
+Select the associated key to define a specific version or choose a "floating" version which will likely change over time (potentially causing disruption, especially in a production environment).
+
+## [>] Switch/create profiles
+The ">" key will allow ravenadm to switch between already defined profiles, or to create a new profile as needed:
+```
+ravenadm configuration profile: primary
+===============================================================================
+   [1] Switch to "primary" profile
+   [2] Switch to "secondary" profile
+   [3] Create new profile
+   [4] Do nothing (return to previous screen)
+
+Select profile number:
+```
+If a new profile is created, it is filled with default values and the user has the opportunity to customize those values.
+
+## [<] Delete alternative profile
+This option appears when there is more than 1 profile defined in ravenadm.  You can never delete the currently selected profile, but it is possible to delete all inactive profiles.
+```
+ravenadm configuration profile: primary
+===============================================================================
+   [2] Delete "secondary" profile
+   [3] Do nothing (return to previous screen)
+
+Select profile number (cannot be undone):
+```
+
+## [ESC] Exit without saving changes
+Whenever some values have been altered, they must be saved to be permanent.  Selecting the ESCAPE key before saving the changes will discard them
+
+## [RET] Save changes (starred)
+Normally pressing the ENTER key (aka RETURN key) will exit the menu.  However, if changes have been made, an asterisk will appear next to the new value.  Whenever at least one change has been made, pressing the RETURN key will save those changes.
