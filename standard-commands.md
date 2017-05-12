@@ -25,7 +25,7 @@ A newer version of Ravenports is available: 20170512.1
 The 20170510.1 version is currently installed.
 ```
 
-# Help command
+## Help command
 ```
 ravenadm help
 ```
@@ -35,7 +35,7 @@ This command has not be implemented yet.  It is intended to provide descriptions
 ```
 In the absence of a second argument, the available commands will be listed.  Currently this command does nothing.
 
-# Status command
+## Status command
 ```
 ravenadm status <namebase>[:<variant>]
 ```
@@ -50,13 +50,13 @@ In the future, the status command may be upgraded to take no arguments.  In that
 
 In the future, the command will take a single argument that is an existing text file with a list of port origins (one per line).  The command will react as if each origin was passed through the command line.
 
-# Status-everything command
+## Status-everything command
 ```
 ravenadm status-everything
 ```
 This command takes no arguments.  It is the equivalent of passing every known port in the collection to the status command.  It would be used as a dry-run to build a complete repository.
 
-# build command
+## Build command
 ```
 ravenadm build <namebase>[:<variant>]
 ```
@@ -64,14 +64,28 @@ The command takes one or more port origins.  Ravenadm will build or rebuild ever
 
 In the future, the command will take a single argument that is an existing text file with a list of port origins (one per line).  The command will react as if each origin was passed through the command line.
 
-# force command
+## Force command
 ```
 ravenadm force <namebase>[:<variant>]
 ```
 This command acts identically to the build command with one exception: All packages associated with the given origin list will be deleted, forcing an unconditional rebuild of all listed port origins.  This does not apply to dependencies; deletion requires explicit listing on the command line or provided file (to be implemented).
 
-# build-everything
+## Build-everything
 ```
-raven build-everything
+ravenadm build-everything
 ```
 This command will build or rebuild every port in the collection.  All existing valid package will be preserved, so building is limited to what is strictly necessary.
+
+## Generate-repository
+```
+ravenadm generate-repository
+```
+This command is use by those that wish to publish the collection of packages to a central server.  This allows an unlimited number of client machines to use the binary packages through standard mechanisms of the [BSD package management tool, pkg](https://github.com/freebsd/pkg).  This command is not strictly needed by those that wish to install built packages locally although its use is generally recommended even in that case.
+
+Execute the command after verifying all the desired packages have successfully built.
+
+## Purge-distfiles
+```
+ravenadm purge-distfiles
+```
+This command is used to delete unneeded distribution tarballs to reclaim a significant amount of disk space.  As the ports tree is updated, already downloaded distribution files become obsolete.  Without periodic purging, the distfiles directory will grow by gigabytes.
