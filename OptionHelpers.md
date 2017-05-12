@@ -3,7 +3,6 @@ The setting of every option can modify specification variables.  This is a compl
 | Name of variable  | Opt X | Result |
 | :---              | :---: | :---   |
 | [x].BROKEN_ON             | **ON** | Add content to BROKEN[all]
-| [x].BROKEN_OPSYS_ON       | **ON** | Add content to BROKEN[OPSYS]
 | [x].BUILDRUN_DEPENDS_OFF  | OFF    | Add content to BUILDRUN_DEPENDS list
 | [x].BUILDRUN_DEPENDS_ON   | **ON** | Add content to BUILDRUN_DEPENDS list
 | [x].BUILD_DEPENDS_OFF     | OFF    | Add content to BUILD_DEPENDS list
@@ -37,6 +36,7 @@ The setting of every option can modify specification variables.  This is a compl
 | [x].LDFLAGS_ON            | **ON** | Add content to LDFLAGS list
 | [x].MAKE_ARGS_ON          | **ON** | Add content to MAKE_ARGS list
 | [x].MAKE_ENV_ON           | **ON** | Add content to MAKE_ENV list
+| [x].ONLY_FOR_OPSYS_ON     | **ON** | Add content to ONLY_FOR_OPSYS list
 | [x].PATCHFILES_ON         | **ON** | Add content to PATCHFILES list
 | [x].PLIST_SUB_ON          | **ON** | Add content to PLIST_SUB list
 | [x].PREVENTS_ON           | **ON** | Causes content to set content OFF
