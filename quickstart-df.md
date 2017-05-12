@@ -23,8 +23,13 @@ pkg upgrade -r Testraven
 pkg install -r Testraven -y ravenports-single-dragonfly
 ```
 
-# Quickstep 4. Configure Ravenadm
+## Quickstep 4. Configure Ravenadm
 ```
 /raven/bin/ravenadm configure
 ```
 The default configuration should be okay.  Just hit RETURN key.
+
+## Quickstep 5. Get latest version of ravenports
+```
+/raven/bin/ravenadm update-ports
+```
