@@ -75,4 +75,29 @@ Ravenadm leverages tmpfs (a type of RAM disk) extensively.  This significantly r
 This is not a recommended option.  What it does is cause ravenadm to query the host pkg(8) to look for external non-ravenadm repositories that have valid versions of the packages requested.  When found, those packages are downloaded and placed into the packages directory as if ravenadm built them.  It can save significant built time.  Default: **false**
 
 ## [O] Display using ncurses
-This options controls the use of curses during the run.  The curses display is dynamic and quite pretty.  Generally it is only unwanted when ravenadm is run by a cron daemon or if the user terminal does not support curses.  Default: **true**
+This option controls the use of curses during the run.  The curses display is dynamic and quite pretty.  Generally it is only unwanted when ravenadm is run by a cron daemon or if the user terminal does not support curses.  Default: **true**
+
+## [P] Always record options
+Normally when the user explicitly sets ports options to match the defaults, a cookie is set that means "the user already said he wants the defaults".  If the options of the port changes later, the user is not explicitly informed.  The system will continue to use the new defaults.   However, if this menu option is set to "true", the values of the option settings are explicitly written out, which means that if the port changes its option later, the option dialog will appear and ask the user to choose the option settings again.  Most people are happy to let the default values "float" and don't care to be bothered by new options settings.  Those users that want to see every change should set this value to "true".  Default: **false**
+
+## [Q] Assume default options
+This is equivalent to BATCH mode.  What this means is that ravenadm is that when ravenadm looks for saved options, in BATCH mode it will just assume the default option values if saved options are not found.  The opposite value will cause ravenadm to stop while it's spooling up for a build and ask the user to define the missing options.  The default value is **true** meaning ravenadm operates in BATCH mode (ravenadm only interrupts for options when the currently saved options are invalid).  Those users that insist on reviewing options at least once will want to set this to "false".
+
+## [V]   Set version defaults (e.g. perl, ruby, mysql ...)
+The "V" key will cause the version menu to appear:
+```
+ravenadm configuration profile: primary
+===============================================================================
+   [A] Firebird SQL server        floating
+   [B] Lua (language)             5.3
+   [C] MySQL-workalike server     oracle-5.5
+   [D] Perl (language)            5.24
+   [E] PHP (language)             floating
+   [F] PostgreSQL server          floating
+   [G] Python 3 (language)        floating
+   [H] Ruby (language)            floating
+   [I] SSL/TLS library            floating
+   [J] TCL/TK toolkit             floating
+
+   [RET] Return to main configuration menu
+```
