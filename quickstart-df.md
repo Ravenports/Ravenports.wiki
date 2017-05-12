@@ -33,3 +33,18 @@ The default configuration should be okay.  Just hit RETURN key.
 ```
 /raven/bin/ravenadm update-ports
 ```
+
+## Quickstep 6. Try building some port
+```
+/raven/bin/ravenadm build libxml2
+```
+```
+/raven/bin/ravenadm build less:color
+```
+
+That should result in functional Ravenports build system.
+
+# Additional references:
+
+1. [Current list of available ports](https://raw.githubusercontent.com/jrmarino/Ravenports/master/Mk/Misc/conspiracy_variants)
+2. [standard command descriptions](standard-commands)
