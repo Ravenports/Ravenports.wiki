@@ -8,6 +8,8 @@ There are three basic components to Ravenports: The ravenadm administration tool
 
 Once installed, the ravenadm tool can quickly install the latest conspiracy collection of buildsheets, so this program is the main point of interest for new users.
 
+## Table of Contents
+
   1. [Quickstart guide for DragonFly testers](quickstart-df)  (testing, section will be removed later)
   2. [Standard command descriptions](standard-commands)
 
