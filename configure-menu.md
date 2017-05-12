@@ -53,7 +53,7 @@ Default: **/var/ravenports/primary**
 
 ## [H] Packages directory
 This directory specified where the built packages are placed.  If the default value is overridden, the indicated directory must exist, otherwise it will be automatically created.
-Default: **/var/ravenports/primary/packages
+Default: **/var/ravenports/primary/packages**
 
 ## [I] Compiler cache directory
 This is the directory used by ccache.  The use of ccache is recommended in most use cases, but the capability is disabled by default.  Default: **none**.  To enable ccache, create a directory (e.g. /var/db/ccache-raven) and then update this option to use the new directory.
