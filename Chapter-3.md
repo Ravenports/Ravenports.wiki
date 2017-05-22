@@ -860,6 +860,28 @@ This variable specifies "extra" run dependencies for non-main packages as a list
 ```
 EXRUN[asprintf]=            gcc6:libstdcxx:standard
 ```
+### Dependencies defined as a function of the operating system
+
+In rare cases, a port will have additional dependencies for certain operating systems.  An example would be a Linux system requiring the BSD library to build BSD-based software where the BSDs wouldn't need that library. 
+
+#### B_DEPS[opsys]
+
+The B_DEPS array appends BUILD_DEPENDS for the given operating system.
+```
+B_DEPS[linux]=          libbsd
+```
+#### BR_DEPS[opsys]
+
+The BR_DEPS array appends BUILDRUN_DEPENDS for the given operating system.
+```
+BR_DEPS[linux]=         libbsd
+```
+#### R_DEPS[opsys]
+
+The R_DEPS array appends RUN_DEPENDS for the given operating system.
+```
+R_DEPS[freebsd]=        bash
+```
 
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
