@@ -61,4 +61,4 @@ That should result in functional Ravenports build system.
    1. swap indicator always says "n/a" even with installed swap.
       The issue is surely simple and it's known
    2. The ABI is "GNU:0:amd64".  Pkg(8) has to be fixed.  It should be GNU:2.6.32:amd64.
-      Again, the solution is relatively simple; it just has to be down.
+      Again, the solution is relatively simple; it just has to be done.
