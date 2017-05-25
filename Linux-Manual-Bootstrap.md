@@ -7,6 +7,7 @@ This method can be used if pkg-static segfaults.  It has not been confirmed that
 wget http://muscles.dragonflybsd.org/misc/Ravenports/GNU%3A0%3Aamd64/All/ravensys-toolchain-single-standard-1.0.txz
 wget http://muscles.dragonflybsd.org/misc/Ravenports/GNU%3A0%3Aamd64/All/ravensys-root-single-linux-1.0_4.txz
 wget http://muscles.dragonflybsd.org/misc/Ravenports/GNU%3A0%3Aamd64/All/ravenadm-single-standard-0.55.txz
+wget http://muscles.dragonflybsd.org/misc/Ravenports/GNU%3A0%3Aamd64/All/ncurses-primary-standard-6.0_2.txz   
 wget http://muscles.dragonflybsd.org/misc/Ravenports/GNU%3A0%3Aamd64/All/nss-caroot-standard-3.30.2.txz
 ```
 Note that the versions *will* change over time.  Take the newest in the directory.  The non-version part of the filename will be identical.
