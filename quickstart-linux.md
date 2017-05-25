@@ -18,31 +18,33 @@ sudo tar -C / -xzf raven-linux-bootstrap.tar.gz
 
 ## Quickstep 3. Fetch repository information
 ```
-/raven/sbin/pkg-static upgrade
+sudo /raven/sbin/pkg-static upgrade
 ```
 
 ## Quickstep 4. Install Ravenports metaport
 ```
-/raven/sbin/pkg-static install -y ravenports-single-linux
+sudo /raven/sbin/pkg-static install -y ravenports-single-linux
+sudo /raven/sbin/pkg-static install -y fetch-single-standard
 ```
+The second command is necessary because fetch should be part of "ravenports-single-linux" but it's missing due to an oversight.
 
 ## Quickstep 5. Configure Ravenadm
 ```
-/raven/bin/ravenadm configure
+sudo /raven/bin/ravenadm configure
 ```
 The default configuration should be okay.  Just hit RETURN key.
 
 ## Quickstep 6. Get latest version of ravenports
 ```
-/raven/bin/ravenadm update-ports
+sudo /raven/bin/ravenadm update-ports
 ```
 
 ## Quickstep 7. Try building some port
 ```
-/raven/bin/ravenadm build libxml2
+sudo /raven/bin/ravenadm build libxml2
 ```
 ```
-/raven/bin/ravenadm build less:color
+sudo /raven/bin/ravenadm build less:color
 ```
 
 That should result in functional Ravenports build system.
