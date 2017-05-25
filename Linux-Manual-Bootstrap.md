@@ -17,3 +17,4 @@ Extract the files into /raven directory however it works (e.g. unxz, then tar -C
 ## continue with Quickstart-Linux guide
 Specifically, [Step 5 of Linux Quickstart guide](quickstart-linux#quickstep-5-configure-ravenadm)
 
+You may want to build (and install) pkg-bsd which should then function normally.
