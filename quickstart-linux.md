@@ -20,6 +20,7 @@ sudo tar -C / -xzf raven-linux-bootstrap.tar.gz
 ```
 sudo /raven/sbin/pkg-static upgrade
 ```
+Note: We've seen pkg segfault on a couple of systems.  If that happens, try [installing ravensys manually](Linux-Manual-Bootstrap)
 
 ## Quickstep 4. Install Ravenports metaport
 ```
