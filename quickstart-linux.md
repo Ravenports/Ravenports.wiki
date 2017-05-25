@@ -24,9 +24,7 @@ sudo /raven/sbin/pkg-static upgrade
 ## Quickstep 4. Install Ravenports metaport
 ```
 sudo /raven/sbin/pkg-static install -y ravenports-single-linux
-sudo /raven/sbin/pkg-static install -y fetch-single-standard
 ```
-The second command is necessary because fetch should be part of "ravenports-single-linux" but it's missing due to an oversight.
 
 ## Quickstep 5. Configure Ravenadm
 ```
