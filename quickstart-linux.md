@@ -16,3 +16,12 @@ To extract the contents to /raven:
 sudo tar -C / -xzf raven-linux-bootstrap.tar.gz
 ```
 
+## Quickstep 3. Fetch repository information
+```
+/raven/sbin/pkg-static upgrade
+```
+
+## Quickstep 4. Install Ravenports metaport
+```
+/raven/sbin/pkg-static install -y ravenports-single-linux
+```
