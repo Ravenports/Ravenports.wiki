@@ -24,7 +24,9 @@ sudo /raven/sbin/pkg-static upgrade
 ## Quickstep 4. Install Ravenports metaport
 ```
 sudo /raven/sbin/pkg-static install -y ravenports-single-linux
+sudo /raven/sbin/pkg-static install -y nss-caroot-standard
 ```
+The nss package is requires to ensure the fetch program can verify the SSL certificate of HTTPS sites like github.  It should have been part of ravenports-single-linux and will be in the future.
 
 ## Quickstep 5. Configure Ravenadm
 ```
