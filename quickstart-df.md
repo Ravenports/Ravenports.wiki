@@ -1,6 +1,6 @@
 # Quickstart guide for DragonFly testing
 
-Ravenports is not ready for prime-time just yet.  It has matured to the point that DragonFly-CURRENT users can install and user it for evaluation and test purposes.  Ravenports requires bootstrapping on each supported platform.  Currently it has only been bootstrapped for DragonFly, so testing is not available on other platforms yet.
+Ravenports is not ready for prime-time just yet.  It has matured to the point that DragonFly-CURRENT users can install and user it for evaluation and test purposes.  Ravenports requires bootstrapping on each supported platform.  Currently it has  been bootstrapped for DragonFly and Linux.
 
 ## Quickstep 1.  Configure host pkg(8) to install Ravenports
 
