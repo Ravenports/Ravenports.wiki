@@ -25,3 +25,36 @@ sudo tar -C / -xzf raven-linux-bootstrap.tar.gz
 ```
 /raven/sbin/pkg-static install -y ravenports-single-linux
 ```
+
+## Quickstep 5. Configure Ravenadm
+```
+/raven/bin/ravenadm configure
+```
+The default configuration should be okay.  Just hit RETURN key.
+
+## Quickstep 6. Get latest version of ravenports
+```
+/raven/bin/ravenadm update-ports
+```
+
+## Quickstep 7. Try building some port
+```
+/raven/bin/ravenadm build libxml2
+```
+```
+/raven/bin/ravenadm build less:color
+```
+
+That should result in functional Ravenports build system.
+
+# Additional references:
+
+1. [Current list of available ports](https://raw.githubusercontent.com/jrmarino/Ravenports/master/Mk/Misc/conspiracy_variants)
+2. [standard command descriptions](standard-commands)
+
+# Known issues
+
+   1. swap indicator always says "n/a" even with installed swap.
+      The issue is surely simple and it's known
+   2. The ABI is "GNU:0:amd64".  Pkg(8) has to be fixed.  It should be GNU:2.6.32:amd64.
+      Again, the solution is relatively simple; it just has to be down.
