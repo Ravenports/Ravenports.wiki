@@ -11,4 +11,8 @@ wget http://muscles.dragonflybsd.org/misc/Ravenports/raven-linux-bootstrap.tar.g
 
 ## Quickstep 2: Extract contents
 
+To extract the contents to /raven:
+```
+sudo tar -C / -xzf raven-linux-bootstrap.tar.gz
+```
 
