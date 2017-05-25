@@ -53,6 +53,8 @@ That should result in functional Ravenports build system.
 
 1. [Current list of available ports](https://raw.githubusercontent.com/jrmarino/Ravenports/master/Mk/Misc/conspiracy_variants)
 2. [standard command descriptions](standard-commands)
+3. https://wiki.freebsd.org/PkgPrimer
+4. https://www.freebsd.org/doc/handbook/pkgng-intro.html
 
 # Known issues
 
