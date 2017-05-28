@@ -24,9 +24,7 @@ sudo /raven/sbin/pkg-static upgrade
 ## Quickstep 4. Install Ravenports metaport
 ```
 sudo /raven/sbin/pkg-static install -y ravenports-single-linux
-sudo /raven/sbin/pkg-static install -y nss-caroot-standard
 ```
-The nss package is requires to ensure the fetch program can verify the SSL certificate of HTTPS sites like github.  It should have been part of ravenports-single-linux and will be in the future.
 
 ## Quickstep 5. Configure Ravenadm
 ```
@@ -60,5 +58,3 @@ That should result in functional Ravenports build system.
 
    1. swap indicator always says "n/a" even with installed swap.
       The issue is surely simple and it's known
-   2. The ABI is "GNU:0:amd64".  Pkg(8) has to be fixed.  It should be GNU:2.6.32:amd64.
-      Again, the solution is relatively simple; it just has to be done.
