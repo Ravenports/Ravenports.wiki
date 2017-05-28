@@ -104,6 +104,12 @@ ravenadm test <namebase>[:<variant>]
 ```
 This is essentially a developer command.  It acts the same as the "force" command, but additional tests are performed during the build process.  The newly-built package is also installed and uninstalled in an effort to detected files missing from the packing list (aka manifest) and additional "orphan" files that are installed without being listed on the packing manifest.
 
+## Test-everything command
+```
+ravenadm test-everything
+```
+This command will rebuild every port in the collection using the additional procedures described in the above section.  Take care as this command *will* remove all packages before starting the bulk build.  Typical users will not need this command.
+
 ## Locate command
 ```
 ravenadm locate <namebase>
