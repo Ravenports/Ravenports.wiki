@@ -883,5 +883,14 @@ The R_DEPS array appends RUN_DEPENDS for the given operating system.
 R_DEPS[freebsd]=        bash
 ```
 
+## Test phase variables
+
+### TEST_TARGET
+tbw
+### TEST_ARGS
+tbw
+### TEST_ENV
+tbw
+
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
