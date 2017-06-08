@@ -51,20 +51,20 @@ These should work as one would expect (details to be confirmd):
 
 ## Making use of SUB_FILES and SUB_LIST
 
-SUB_FILES and SUB_LIST are useful for dynamic values in port files, such as the installation PREFIX in pkg-message.
+SUB_FILES and SUB_LIST are useful for dynamic values in port files, such as the installation PREFIX in pkg-message-single.
 
 SUB_FILES specifies a list of files to be automatically modified. Each file in the SUB_FILES list must have a corresponding _file.in_ present in FILESDIR. A modified version will be created as ${WRKDIR}/_file_. Files defined as a value of USE_RC_SUBR are automatically added to SUB_FILES.
 
 SUB_LIST is a list of VAR=VALUE pairs. For each pair, %%VAR%% will be replaced with VALUE in each file listed in SUB_FILES. Two common pairs are automatically defined: PREFIX and LOCALBASE. Any line beginning with @comment followed by a space, will be deleted from resulting files after a variable substitution.
 
-This example replaces %%ARCH%% with the system architecture in a pkg-message:
+This example replaces %%ARCH%% with the system architecture in a pkg-message-single:
 ```
-SUB_FILES=	pkg-message
+SUB_FILES=	pkg-message-single
 SUB_LIST=	ARCH=${ARCH}
 ```
-Note that for this example, pkg-message.in must exist in FILESDIR.
+Note that for this example, pkg-message-single.in must exist in FILESDIR.
 
-Example of a good pkg-message.in:
+Example of a good pkg-message-single.in:
 ```
 Now it is time to configure this package.
 Copy %%PREFIX%%/share/examples/putsy/%%ARCH%%.conf into your home directory
