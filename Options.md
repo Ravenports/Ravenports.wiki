@@ -20,6 +20,7 @@
 | LDAP    | LDAP protocol support
 | LDAPS   | LDAP protocol over SSL support
 | MYSQL   | MySQL database support
+| NAS     | Network Audio System support
 | NLS     | Native Language Support
 | OPENGL  | 2D/3D rendering support via OpenGL
 | PERL524 | Build using Perl 5.24
