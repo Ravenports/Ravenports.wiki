@@ -39,5 +39,6 @@
 | TCL     | Tcl scripting language support
 | TCLTK   | Tcl/Tk GUI toolkit support
 | THREADS | Threading support
+| X11     | X11 (graphics) support
 | ZLIB    | zlib compression support
 
