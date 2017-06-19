@@ -3,6 +3,7 @@
 | Option  | Presented Description |
 | :---    | :---                  |
 | AALIB   | AAlib graphics library support
+| ALSA    | ALSA audio architecture support
 | ASM     | Use optimized assembly code
 | COLORD  | Color management via colord
 | CUPS    | CUPS printing system support
