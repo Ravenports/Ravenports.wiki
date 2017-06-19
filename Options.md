@@ -34,6 +34,7 @@
 | PY34    | Build using Python 3.4
 | PY35    | Build using Python 3.5
 | SNDIO   | Sndio audio support
+| SOUND   | Sound (audio) support
 | SQLITE  | SQLite database support
 | STATIC  | Build static executables and/or libraries
 | SYSLOG  | Syslog logging support
