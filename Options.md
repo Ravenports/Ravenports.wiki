@@ -2,6 +2,7 @@
 
 | Option  | Presented Description |
 | :---    | :---                  |
+| AALIB   | AAlib graphics library support
 | ASM     | Use optimized assembly code
 | COLORD  | Color management via colord
 | CUPS    | CUPS printing system support
@@ -20,6 +21,7 @@
 | LDAPS   | LDAP protocol over SSL support
 | MYSQL   | MySQL database support
 | NLS     | Native Language Support
+| OPENGL  | 2D/3D rendering support via OpenGL
 | PERL524 | Build using Perl 5.24
 | PERL526 | Build using Perl 5.26
 | PGSQL   | PostgreSQL database support
