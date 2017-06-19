@@ -1,7 +1,7 @@
 # Standard Options and their default descriptions
 
 | Option  | Presented Description |
-| :---:   | :---                  |
+| :---    | :---                  |
 | ASM     | Use optimized assembly code
 | COLORD  | Color management via colord
 | CUPS    | CUPS printing system support
