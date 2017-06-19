@@ -22,8 +22,8 @@
 | MYSQL   | MySQL database support
 | NAS     | Network Audio System support
 | NLS     | Native Language Support
-| OSS     | Open Sound System support
 | OPENGL  | 2D/3D rendering support via OpenGL
+| OSS     | Open Sound System support
 | PERL524 | Build using Perl 5.24
 | PERL526 | Build using Perl 5.26
 | PGSQL   | PostgreSQL database support
@@ -32,6 +32,7 @@
 | PY27    | Build using Python 2.7
 | PY34    | Build using Python 3.4
 | PY35    | Build using Python 3.5
+| SNDIO   | Sndio audio support
 | SQLITE  | SQLite database support
 | STATIC  | Build static executables and/or libraries
 | SYSLOG  | Syslog logging support
