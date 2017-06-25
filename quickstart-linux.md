@@ -54,7 +54,3 @@ That should result in functional Ravenports build system.
 3. https://wiki.freebsd.org/PkgPrimer
 4. https://www.freebsd.org/doc/handbook/pkgng-intro.html
 
-# Known issues
-
-   1. swap indicator always says "n/a" even with installed swap.
-      The issue is surely simple and it's known
