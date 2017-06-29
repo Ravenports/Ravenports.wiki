@@ -30,6 +30,7 @@ The setting of every option can modify specification variables.  This is a compl
 | [x].EXTRA_PATCHES_ON      | **ON** | Add content to EXTRA_PATCHES list
 | [x].EXTRACT_ONLY_ON       | **ON** | Add content to EXTRA_ONLY list
 | [x].GNOME_COMPONENTS_ON   | **ON** | Add content to GNOME_COMPONENTS list
+| [x].GNOME_COMPONENTS_OFF  | OFF    | Add content to GNOME_COMPONENTS list
 | [x].IMPLIES_ON            | **ON** | Causes content to be set ON also
 | [x].INFO_ON               | **ON** | Add content to INFO list
 | [x].INSTALL_TARGET_ON     | **ON** | Add content to INSTALL_TARGET list
@@ -52,5 +53,6 @@ The setting of every option can modify specification variables.  This is a compl
 | [x].USES_OFF              | OFF    | Add content to USES list
 | [x].USES_ON               | **ON** | Add content to USES list
 | [x].XORG_COMPONENTS_ON    | **ON** | Add content to XORG_COMPONENTS list
+| [x].XORG_COMPONENTS_OFF   | OFF    | Add content to XORG_COMPONENTS list
 | [x].MAKEFILE_ON= sometext | OFF    | _sometext_ is added verbatim to end of generated makefile
 | [x].MAKEFILE_OFF= sometext| **ON** | _sometext_ is added verbatim to end of generated makefile
