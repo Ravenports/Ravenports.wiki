@@ -121,11 +121,21 @@ Found at /usr/raven/bucket_0E/m4
 ```
 The output is affected by configure menu values.
 
+## subpackages
+```
+/raven/bin/ravenadm subpackages gmake:nls
+gmake:nls subpackages: single
+
+ravenadm subpackages postgresql96
+postgresql96:standard subpackages: complete server client contrib plperl plpython pltcl docs
+```
+This is a helper command that will quickly list the subpackages when given a port's namebase[:variant] identifier.
+
 ## Install command 
 ```
 ravenadm install <namebase>:<subpackage>:<variant>
 ```
-This command is not implemented it.  It will be a wrapper to "pkg add", which installs packages directly from files (in other words, not through a repository).
+This command is not implemented yet.  It will be a wrapper to "pkg add", which installs packages directly from files (in other words, not through a repository).
 
 ## Search command
 To be implemented.  Will allow searching on port name, descriptions, maintainer, etc.
