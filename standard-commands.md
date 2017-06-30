@@ -123,13 +123,14 @@ The output is affected by configure menu values.
 
 ## subpackages
 ```
-/raven/bin/ravenadm subpackages gmake:nls
+/raven/bin/ravenadm subpackages gmake gmake:nls
+gmake:standard subpackages: single
 gmake:nls subpackages: single
 
 ravenadm subpackages postgresql96
 postgresql96:standard subpackages: complete server client contrib plperl plpython pltcl docs
 ```
-This is a helper command that will quickly list the subpackages when given a port's namebase[:variant] identifier.
+This is a helper command that will quickly list the subpackages when given a port's namebase[:variant] identifier.  A list of ports identifiers can be given, similar to the build, test, and force commands.
 
 ## Install command 
 ```
