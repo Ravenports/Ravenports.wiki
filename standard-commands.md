@@ -29,11 +29,11 @@ The 20170510.1 version is currently installed.
 ```
 ravenadm help
 ```
-This command has not be implemented yet.  It is intended to provide descriptions similar to tests with commands such as:
+In the absence of a second argument, this command lists the recognized commands with a short description.
 ```
 # ravenadm help check-ports
 ```
-In the absence of a second argument, the available commands will be listed.  Currently this command does nothing.
+When the second argument matches a recognized command, the man page that covers that command will be displayed.
 
 ## Status command
 ```
