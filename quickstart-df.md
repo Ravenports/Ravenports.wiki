@@ -1,6 +1,6 @@
 # Quickstart guide for DragonFly testing
 
-Ravenports is not ready for prime-time just yet.  It has matured to the point that DragonFly-CURRENT users can install and user it for evaluation and test purposes.  Ravenports requires bootstrapping on each supported platform.  Currently it has  been bootstrapped for DragonFly and Linux.
+Ravenports is nearly for prime-time.  It has matured to the point that DragonFly-CURRENT users can install and use it for evaluation and test purposes.  Ravenports requires bootstrapping on each supported platform.  Currently it has  been bootstrapped for DragonFly, FreeBSD64 and Linux x86_64.
 
 ## Quickstep 1.  Configure host pkg(8) to install Ravenports
 
@@ -46,5 +46,5 @@ That should result in functional Ravenports build system.
 
 # Additional references:
 
-1. [Current list of available ports](https://raw.githubusercontent.com/jrmarino/Ravenports/master/Mk/Misc/conspiracy_variants)
+1. [Current list of available ports](http://ravenports.ironwolf.systems/catalog/)
 2. [standard command descriptions](standard-commands)
