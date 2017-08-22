@@ -1,0 +1,50 @@
+# Quickstart guide for FreeBSD testing
+
+Ravenports is nearly ready for prime-time.  FreeBSD-11 users can now install and use it for evaluation and test purposes.  Ravenports requires bootstrapping on each supported platform.  Currently it has been bootstrapped for FreeBSD64, DragonFly x86_64 and Linux x86_64.
+
+## Quickstep 1.  Configure host pkg(8) to install Ravenports
+
+Create /usr/local/etc/pkg/repos/01_testraven.conf with these contents:
+```
+Testraven: {
+    url      : http://muscles.dragonflybsd.org/misc/Ravenports/${ABI},
+    priority : 0,
+    enabled  : yes
+}
+```
+
+## Quickstep 2. Fetch repository information
+```
+pkg upgrade -r Testraven
+```
+
+## Quickstep 3. Install Ravenports metaport
+```
+pkg install -r Testraven -y ravenports-single-freebsd64
+```
+
+## Quickstep 4. Configure Ravenadm
+```
+/raven/bin/ravenadm configure
+```
+The default configuration should be okay.  Just hit RETURN key.
+
+## Quickstep 5. Get latest version of ravenports
+```
+/raven/bin/ravenadm update-ports
+```
+
+## Quickstep 6. Try building some port
+```
+/raven/bin/ravenadm build libxml2
+```
+```
+/raven/bin/ravenadm build less:color
+```
+
+That should result in functional Ravenports build system.
+
+# Additional references:
+
+1. [Current list of available ports](http://ravenports.ironwolf.systems/catalog/)
+2. [standard command descriptions](standard-commands)
