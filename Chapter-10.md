@@ -123,6 +123,10 @@ Arguments: [none]
 
 This module will correct GNU configure scripts that do not properly support DESTDIR.
 
+## display
+
+tbw
+
 ## dos2unix
 
 Arguments: [none]
@@ -141,6 +145,18 @@ This module is used to convert files from DOS-style line feeds to UNIX-style lin
 Arguments: [none], build
 
 This module defines a dependency on the backtrace library, libexecinfo.  By befault, it's a BUILD/RUN dependency but the runtime dependency can be excluded by setting the "build" argument.
+
+## fbsd10fix
+
+tbw
+
+## firebird
+
+tbw
+
+## fonts
+
+tbw
 
 ## fortran
 
@@ -167,6 +183,10 @@ The module sets a dependency on the **gettext:tools:standard** package, primaril
 Arguments: [none]
 
 Adds gmake make tool (lite variant) as a build dependency and sets up the environment to use gmake as the default make for the build.
+
+## gnome-icons
+
+tbw
 
 ## gprbuild
 
@@ -225,6 +245,14 @@ Arguments: [none]
 
 This module creates a build dependency on the makeinfo tool.
 
+## mesa
+
+tbw
+
+## meson
+
+tbw
+
 ## mysql
 
 Arguments: [none], (server or client)  
@@ -261,6 +289,10 @@ otherwise LDFLAGS is augmented:
 LDFLAGS+=               -Wl,-rpath,${NCURSESRPATH}
 ```
 
+## ninja
+
+tbw
+
 ## perl
 
 Arguments: [none], configure, buildmod, buildmodtiny, run
@@ -292,12 +324,20 @@ This module defines a dependency on the default version of PostgreSQL as configu
 
     PGSQL_VER : Version of database used (e.g. 9.4.11)
 
+## php
+
+tbw
+
 ## pkgconfig
 
 Arguments: [none], (build or buildrun or run)  
 No arguments given implies: build
 
 The module sets an appropriate dependency on the **pkgconfig:single:standard** to provide access to the pkg-config program.
+
+## png
+
+tbw
 
 ## python
 
@@ -308,6 +348,14 @@ TBW
 Arguments: [none]
 
 This module creates a BUILD/RUN dependency on the readline library.
+
+## ruby
+
+tbw
+
+## schemas
+
+tbw
 
 ## scons
 
@@ -364,15 +412,6 @@ Some software uses strange locations for an interpreter. For example, an applica
 > NOTE:  
 > The fixing of shebangs is done during the patch phase. If scripts are created with incorrect shebangs during the build phase, the build process (for examples, the configure script, or the Makefiles) must be patched to generate the right shebangs. Correct paths for supported interpreters are available in _interp_\_CMD.
 
-## terminfo
-
-Arguments: subpackage
-
-This module causes the "@terminfo" keyword to be added the packing manifest of the subpackage indicated in the argument.  This is required for ports that install files to ${PREFIX}/share/misc that end in the ".terminfo" extension.
-```
-USES=                   gmake terminfo:single
-```
-
 ## sqlite
 
 Arguments: [none]
@@ -389,9 +428,16 @@ TBW
 
 ## terminfo
 
-Arguments: subpackage name (exactly one required)
+Arguments: subpackage (exactly one required)
 
-This module causes the @terminfo keyword to be added to the indicated subpackage's packing manifest which invokes terminfo handling upon package installation and deinstallation.
+This module causes the "@terminfo" keyword to be added the packing manifest of the subpackage indicated in the argument.  This is required for ports that install files to ${PREFIX}/share/misc that end in the ".terminfo" extension.
+```
+USES=                   gmake terminfo:single
+```
+
+# zlib
+
+tbw
 
 | Previous Chapter: [Port Options](../wiki/Chapter-9) | [home](Ravenporters_Guide) | Next Chapter: [Special considerations](../wiki/Chapter-11)  |
 | ----- |:-----:| -----:|
