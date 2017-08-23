@@ -377,7 +377,10 @@ LDFLAGS+=               -Wl,-rpath,${NCURSESRPATH}
 
 ## ninja
 
-tbw
+Arguments: [none]
+
+This module creates a build dependency on the ninja build system.
+The cmake module must be specified whenever the ninja module is specified.
 
 ## perl
 
