@@ -324,7 +324,9 @@ This module creates a build dependency on the makeinfo tool.
 
 ## mesa
 
-tbw
+Arguments: [none]
+
+This module creates a BUILDRUN dependency on the _libs_ subpackage of the mesa port.
 
 ## meson
 
