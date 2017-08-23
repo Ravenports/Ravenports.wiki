@@ -125,7 +125,7 @@ This module will correct GNU configure scripts that do not properly support DEST
 
 ## display
 
-Arguments: [none], fetch, extract, patch, configure, build, install, stage, test
+Arguments: [none], fetch, extract, patch, configure, build, install, stage, test  
 No given argument implies: install 
 
 This module will start the X server early in the directed build phase and shut it down before the end of the phase.  This can occur in multiple phases, which are specified through the arguments.  The module is necessary when a running X server is required to build a port.
@@ -157,7 +157,14 @@ Some ports featuring GNU autotools that haven't seen a release in several years 
 
 ## firebird
 
-tbw
+Arguments: [none], client, server  
+No given argument implies: client
+
+This module automatically loads the default version of the Firebird SQL server and/or client and sets them as BUILDRUN dependencies.
+
+**READONLY VARIABLES DEFINED**
+
+    FIREBIRD_VER : Returns the release version of the selected FireBSD server/client
 
 ## fonts
 
