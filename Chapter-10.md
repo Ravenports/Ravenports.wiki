@@ -125,7 +125,10 @@ This module will correct GNU configure scripts that do not properly support DEST
 
 ## display
 
-tbw
+Arguments: [none], fetch, extract, patch, configure, build, install, stage, test
+No given argument implies: install 
+
+This module will start the X server early in the directed build phase and shut it down before the end of the phase.  This can occur in multiple phases, which are specified through the arguments.  The module is necessary when a running X server is required to build a port.
 
 ## dos2unix
 
