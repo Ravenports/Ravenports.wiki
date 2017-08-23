@@ -171,7 +171,7 @@ This module automatically loads the default version of the Firebird SQL server a
 Arguments: [none], fc, fontsdir, fcfontsdir  
 No given argument implies: fcfontsdir
 
-** Argument impact**
+**Argument impact**
 
     fc         : Add @fc ${FONTSDIR} to the "single" subpackage manifest
     fontsdir   : Add @fontsdir ${FONTSDIR} to the "single" subpackage manifest
@@ -415,7 +415,59 @@ This module defines a dependency on the default version of PostgreSQL as configu
 
 ## php
 
-tbw
+Arguments: [none], phpize, ext, zend, build, cli, (cgi|mod), web, embed, (56|71|72)
+No given argument implies: RUN dependency on default version of PHP
+
+**Argument impact**
+
+    phpize   : Use to build a PHP extension.
+    ext      : Use to build, install and register a PHP extension.
+    zend     : Use to build, install and register a Zend extension.
+    build    : Set PHP also as a build dependency.
+    cli      : Require the CLI version of PHP.
+    cgi      : Require the CGI version of PHP.
+    mod      : Require the Apache Module for PHP.
+    web      : Require the Apache Module or the CGI version of PHP.
+    embed    : Require the embedded library version of PHP.
+    56       : Specify latest PHP 5.6.x (otherwise use default PHP)
+    71       : Specify latest PHP 7.1.x (otherwise use default PHP)
+    72       : Specify latest PHP 7.2.x (otherwise use default PHP)
+
+If the port requires a predefined set of PHP extensions, they can be
+listed in this way:
+
+    PHP_EXTENSIONS=             ext1 ext2 ext3
+
+The extensions are considered RUN dependencies unless the ":build" argument
+is present, in which case they are considered BUILDRUN dependencies.
+
+PHP and Zend extensions built with ":ext" or ":zend" arguments are automatically enabled
+when the port is installed.  Each port creates a PHP_EXT_INI_FILE file and
+registers the extension in it.
+
+The PHP_EXT_INI_FILE file has a priority number embedded into its name so that
+extensions are loaded in the right order.  The priority is defined by
+PHP_MOD_PRIORITY and is a number between 00 and 99.
+
+For extensions that do not depend on any extension, the priority is
+automatically set to 20.  Conversely, dependent extensions have their
+priority set to 30.  Some extensions may need to be loaded before
+everything else (e.g. opcache), or after priority 30 extensions.  In those
+cases, add PHP_MOD_PRIORITY=XX in the port's Makefile.
+
+For example:
+```
+USES=                   php:ext
+PHP_EXTENSIONS=	        xml wddx
+PHP_MOD_PRIORITY=       40
+
+The port may define PHP_HEADER_DIRS to copy additional headers to package
+
+**INFLUENTIAL PORT VARIABLES**
+
+    PHP_EXTENSIONS   : list of extensions to add as dependencies
+    PHP_MOD_PRIORITY : dictate order module is loaded by overriding its priority
+    PHP_HEADER_DIRS  : specify additional headers to install for the module
 
 ## pkgconfig
 
