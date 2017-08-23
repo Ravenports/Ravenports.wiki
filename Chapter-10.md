@@ -243,7 +243,14 @@ Adds gmake make tool (lite variant) as a build dependency and sets up the enviro
 
 ## gnome-icons
 
-tbw
+Arguments: subpackage (exactly one required)
+
+If a GTK+ port installs Freedesktop-style icons to
+Freedesktop-style icons to  ${LOCALBASE}/share/icons, then you should use
+this module which ensures that icons are cached and will display properly.
+The module is not for QT-based applications.
+
+The module will add a RUN dependency on the gtk-update-icon-cache tool.
 
 ## gprbuild
 
