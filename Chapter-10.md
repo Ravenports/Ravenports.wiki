@@ -279,6 +279,16 @@ This module defines a dependency on iconv library and tool.
 
 These variables were designed as if there were an alternative iconv location (e.g on the base system) but on Ravenports, this module is the only source for libiconv.
 
+## intltoolfix
+
+Arguments: [none]
+
+This module will automatically adjust _intltool-merge.in_ and _configure_ files to allow libtool to properly work within the Ravenports framework.
+
+## jpeg
+
+tbw
+
 ## libtool
 
 Arguments: [none], keepla, build
