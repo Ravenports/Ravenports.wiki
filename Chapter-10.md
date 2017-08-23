@@ -287,7 +287,10 @@ This module will automatically adjust _intltool-merge.in_ and _configure_ files 
 
 ## jpeg
 
-tbw
+Arguments: [none], build, run, buildrun
+No argument implies: buildrun
+
+This module adds a dependency on the jpeg-turbo port.  The given argument determines the dependency type.
 
 ## libtool
 
