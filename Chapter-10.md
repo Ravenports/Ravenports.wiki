@@ -330,7 +330,14 @@ This module creates a BUILDRUN dependency on the _libs_ subpackage of the mesa p
 
 ## meson
 
-tbw
+Arguments: [none]
+
+This module creates a build dependency on the meson build system, which in turn creates a build dependency on the ninja build system.
+
+**INFLUENTIAL PORT VARIABLES**
+
+    MESON_ARGS      : Arguments list passed to meson (format: -Denable_foo=true)
+    MESON_BUILD_DIR : Path to the build directory (default: ${WRKSRC}/_build)
 
 ## mysql
 
