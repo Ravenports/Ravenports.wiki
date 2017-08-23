@@ -290,7 +290,7 @@ This module will automatically adjust _intltool-merge.in_ and _configure_ files 
 Arguments: [none], build, run, buildrun
 No argument implies: buildrun
 
-This module adds a dependency on the jpeg-turbo port.  The given argument determines the dependency type.
+This module adds a dependency on the jpeg-turbo package.  The given argument determines the dependency type.
 
 ## libtool
 
@@ -460,6 +460,7 @@ For example:
 USES=                   php:ext
 PHP_EXTENSIONS=	        xml wddx
 PHP_MOD_PRIORITY=       40
+```
 
 The port may define PHP_HEADER_DIRS to copy additional headers to package
 
@@ -478,7 +479,10 @@ The module sets an appropriate dependency on the **pkgconfig:single:standard** t
 
 ## png
 
-tbw
+Arguments: [none], build, run, buildrun
+No argument implies: buildrun
+
+This module adds a dependency on the png package.  The given argument determines the dependency type.
 
 ## python
 
