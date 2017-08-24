@@ -133,11 +133,15 @@ postgresql96:standard subpackages: complete server client contrib plperl plpytho
 ```
 This is a helper command that will quickly list the subpackages when given a port's namebase[:variant] identifier.  A list of ports identifiers can be given, similar to the build, test, and force commands.
 
-## Install command 
+## ravenadm generate-website
+
+This command will generate the searchable catalog web pages.  This is how http://ravenports.ironwolf.systems/catalog is updates.  The website is placed at the "www" subdirectory of the configured "profile" directory.
+
+## Future: Install command 
 ```
 ravenadm install <namebase>:<subpackage>:<variant>
 ```
 This command is not implemented yet.  It will be a wrapper to "pkg add", which installs packages directly from files (in other words, not through a repository).
 
-## Search command
+## Future: Search command
 To be implemented.  Will allow searching on port name, descriptions, maintainer, etc.
