@@ -580,9 +580,11 @@ This module causes the "@terminfo" keyword to be added the packing manifest of t
 USES=                   gmake terminfo:single
 ```
 
-# zlib
+## zlib
 
-tbw
+Arguments: [none]
+
+This module adds a BUILDRUN dependency on the zlib package.
 
 | Previous Chapter: [Port Options](../wiki/Chapter-9) | [home](Ravenporters_Guide) | Next Chapter: [Special considerations](../wiki/Chapter-11)  |
 | ----- |:-----:| -----:|
