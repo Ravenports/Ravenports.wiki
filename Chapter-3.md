@@ -583,14 +583,6 @@ CONFIGURE_OUTSOURCE     yes
 ```
 Requirements: optional, but must be set to "yes" if defined.
 
-### APPLY_F10_FIX
-
-If APPLY_F10_FIX is defined and the port is being built on FreeBSD, the autotools will be automated adjusted to fix identification issues with FreeBSD 10 and later.  It should only be set for older vendor distributions that would otherwise be unbuildable on FreeBSD 10+.
-```
-APPLY_F10_FIX           yes
-```
-Requirements: optional, but must be set to "yes" if defined.
-
 ## Building-Related Components
 
 ### SKIP_BUILD
