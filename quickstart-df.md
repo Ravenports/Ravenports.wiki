@@ -2,39 +2,44 @@
 
 Ravenports is nearly for prime-time.  It has matured to the point that DragonFly-CURRENT users can install and use it for evaluation and test purposes.  Ravenports requires bootstrapping on each supported platform.  Currently it has  been bootstrapped for DragonFly, FreeBSD64 and Linux x86_64.
 
-## Quickstep 1.  Configure host pkg(8) to install Ravenports
+## Quickstep 1.  Obtain bootstrap pkg(8) for DragonFly
 
-Create /usr/local/etc/pkg/repos/01_testraven.conf with these contents:
+A static version of pkg(8) has been built for DragonFly 4.9 and later. It has been prepackaged along with an initial configuration file to allow for quick installation. To obtain the tarball:
+
+fetch http://muscles.dragonflybsd.org/misc/Ravenports/raven-dragonfly-bootstrap.tar.gz
+Note: There are two reasons the existing pkg(8) isn't used even though it is physically compatible:
+
+The ravenports repository is wildly distinct from the Standard DragonFly repositories, so having one pkg(8) handling both can easily lead to stock DragonFly packages getting removed.
+In the near future, the Ravenports pkg(8) will handle Zstd-compressed packages which the stock pkg(8) does not understand.
+
+## Quickstep 2. Extract contents
+
+To extract the contents to /raven:
+
+tar -C / -xzf raven-dragonfly-bootstrap.tar.gz
+
+## Quickstep 3. Fetch repository information
 ```
-Testraven: {
-    url      : http://muscles.dragonflybsd.org/misc/Ravenports/${ABI},
-    priority : 0,
-    enabled  : yes
-}
+/raven/sbin/pkg-static upgrade
 ```
 
-## Quickstep 2. Fetch repository information
+## Quickstep 4. Install Ravenports metaport
 ```
-pkg upgrade -r Testraven
-```
-
-## Quickstep 3. Install Ravenports metaport
-```
-pkg install -r Testraven -y ravenports-single-dragonfly
+/raven/sbin/pkg-static install -y ravenports-single-dragonfly
 ```
 
-## Quickstep 4. Configure Ravenadm
+## Quickstep 5. Configure Ravenadm
 ```
 /raven/bin/ravenadm configure
 ```
 The default configuration should be okay.  Just hit RETURN key.
 
-## Quickstep 5. Get latest version of ravenports
+## Quickstep 6. Get latest version of ravenports
 ```
 /raven/bin/ravenadm update-ports
 ```
 
-## Quickstep 6. Try building some port
+## Quickstep 7. Try building some port
 ```
 /raven/bin/ravenadm build libxml2
 ```
