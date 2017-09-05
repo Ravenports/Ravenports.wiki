@@ -39,6 +39,7 @@ The setting of every option can modify specification variables.  This is a compl
 | [x].KEYWORDS_ON           | **ON** | Add content to KEYWORDS list
 | [x].LDFLAGS_ON            | **ON** | Add content to LDFLAGS list
 | [x].MAKE_ARGS_ON          | **ON** | Add content to MAKE_ARGS list
+| [x].MAKE_ARGS_OFF         | OFF    | Add content to MAKE_ARGS list
 | [x].MAKE_ENV_ON           | **ON** | Add content to MAKE_ENV list
 | [x].ONLY_FOR_OPSYS_ON     | **ON** | Add content to ONLY_FOR_OPSYS list
 | [x].PATCHFILES_ON         | **ON** | Add content to PATCHFILES list
