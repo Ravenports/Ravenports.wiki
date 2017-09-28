@@ -65,6 +65,25 @@ drwxr-xr-x  2 root    wheel  512 Sep 28 08:33 manifests
 -rw-r--r--  1 root    wheel  449 Sep 28 08:33 specification
 ```
 
+# Step 4: Try to define subpackages now
+
+Any given port can have between one and an unlimited number of subpackages.  Ports with more than one subpackage can have a metapackage created automatically by naming the first subpackage as "complete".  So examples for the current conventions for subpackage selection are:
+
+    single
+    complete primary docs
+    complete primary examples docs
+    complete primary manpages
+    complete server client
+    complete static shared
+    single common
+
+If the first subpackage is called "complete", a run dependency on all following subpackages will automatically be created. It is not necessary to provide descriptions or manifests for "complete" subpackages.  These are also taken care of automatically.
+
+If the subpackage "docs" is defined, the manifest and descriptions are taken care of if they are not present.  All files in the ${LOCALBASE}/share/doc/${namebase} subdirectory of the stage directory will be automatically added to docs manifest, but only if no manifests/plist.doc* files exist.
+
+If the subpackage "examples" is defined, the manifest and descriptions are taken care of if they are not present.  All files in the ${LOCALBASE}/share/examples/${namebase} subdirectory of the stage directory will be automatically added to docs manifest, but only if no manifests/plist.examples* files exist.
+
+It's not always possible to know if a port will have documentation and examples at this point, but you can look at existing works.  For example, https://svnweb.freebsd.org/ports/head/devel/libgit2/pkg-plist shows no documentation or examples installed on FreeBSD, so "single" is a good starting definition for our "libgit2" port.
 
 | Previous Chapter: [Updating](../wiki/Chapter-13) | [home](Ravenporters_Guide) | Next Chapter: [Appendix](Appendix)  |
 | ----- |:-----:| -----:|
