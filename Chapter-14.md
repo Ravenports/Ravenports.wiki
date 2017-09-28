@@ -307,7 +307,37 @@ Duration: 00:00:28
 The build logs can be found at: /mech/var/ravenports/primary/logs/logs
 ```
 
-Step 12: Open a pull request
+I recheck the log anyway:
+
+```
+--------------------------------------------------------------------------------
+--  Phase: deinstall
+--------------------------------------------------------------------------------
+=> Checking shared library dependencies
+### WARNING ###  /raven/lib/libgit2.so is not stripped.  See Ravenporter's guide.
+### WARNING ###  /raven/lib/libgit2.so.0.26.0 is not stripped.  See Ravenporter's guid
+e.
+### WARNING ###  /raven/lib/libgit2.so.26 is not stripped.  See Ravenporter's guide.
+===> libgit2-single-standard-0.26.0 subpackage:
+     NEEDED               libcurl.so.4
+     NEEDED               libz.so.1
+     NEEDED               libssl.so.43
+     NEEDED               libcrypto.so.41
+     NEEDED               libssh2.so.1
+     NEEDED               librt.so.0
+     NEEDED               libpthread.so.0
+     NEEDED               libc.so.8
+```
+
+The target of the /raven/lib/libgit2.so symlink needs to be stripped, so I add this to the specification:
+
+```
+post-install:
+        ${STRIP_CMD} ${STAGEDIR}${PREFIX}/lib/libgit2.so
+```
+Now everything really passes after recompiling and testing the port.
+
+## Step 12: Open a pull request
 
 Once you are confident in the quality of the port and you want to contrib, push your change to your fork of ravensource and open a pull request against the official repository.
 
