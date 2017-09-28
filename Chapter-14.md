@@ -119,5 +119,60 @@ After you copy the file, open it and remove entries for documentation and exampl
 
 Take particular note on %% variables.  All option variables, e.g. "%%NLS%%, will either have to be modified (e.g. "%%NLS-ON%%") or removed altogether.  It depends on what you do with the specification file.  You will probably have to tweak your manifest list several times during the course of port testing.
 
+## Step 7: Fill out specification
+
+The default template starts the specification file like this:
+```
+# DEF[PORTVERSION]=     1.00
+# ----------------------------------------------------------------------------
+
+NAMEBASE=               ...
+VERSION=                ${PORTVERSION}
+KEYWORDS=               ...
+VARIANTS=               standard
+SDESC[standard]=        ...
+HOMEPAGE=               none
+CONTACT=                Jay_Leno[jay@aarp.org]
+
+DOWNLOAD_GROUPS=        main
+SITES[main]=            http://www.example.com/
+DISTFILE[1]=            x-${PORTVERSION}.tar.gz:main
+
+SPKGS[standard]=        single
+
+OPTIONS_AVAILABLE=      none
+OPTIONS_STANDARD=       none
+
+FPC_EQUIVALENT=         ...
+```
+Using information on the repology "information" page for libgit2 and perhaps also using /usr/ports/devel/libgit2/Makefile, I quickly update the file like this:
+
+```
+DEF[PORTVERSION]=       0.26.0
+# ----------------------------------------------------------------------------
+
+NAMEBASE=               libgit2
+VERSION=                ${PORTVERSION}
+KEYWORDS=               devel
+VARIANTS=               standard
+SDESC[standard]=        Library providing Git core methods
+HOMEPAGE=               https://libgit2.github.com/
+CONTACT=                John_Marino[draco@marino.st]
+
+DOWNLOAD_GROUPS=        main
+SITES[main]=            GITHUB/libgit2:libgit2:v${PORTVERSION}
+DISTFILE[1]=            generated:main
+
+SPKGS[standard]=        single
+
+OPTIONS_AVAILABLE=      none
+OPTIONS_STANDARD=       none
+
+FPC_EQUIVALENT=         devel/libgit2
+```
+
+The "FPC_EQUIVALENT" field can be omitted if there is no equivalent in FreeBSD ports.  Particularly note that I used repology's "Homepages" section to pick the most appropriate URL that isn't a redirect.  I also heavily use the "Summaries" section to see if I can match commonly used descriptions, or at least be inspired by them.
+
+
 | Previous Chapter: [Updating](../wiki/Chapter-13) | [home](Ravenporters_Guide) | Next Chapter: [Appendix](Appendix)  |
 | ----- |:-----:| -----:|
