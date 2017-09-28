@@ -85,5 +85,26 @@ If the subpackage "examples" is defined, the manifest and descriptions are taken
 
 It's not always possible to know if a port will have documentation and examples at this point, but you can look at existing works.  For example, https://svnweb.freebsd.org/ports/head/devel/libgit2/pkg-plist shows no documentation or examples installed on FreeBSD, so "single" is a good starting definition for our "libgit2" port.
 
+## Step 5: Create subpackage descriptions
+
+(If you haven't been able to finalize your subpackage definition yet, you can skip to Step 7 and come back to this step afterwards.)
+
+The full name for a description file uses the format, "desc.[subpackage].[variant]", e.g. "desc.single.standard".  However, if the last component is omitted, the same description file will be used for all variants.  If both files are present, the former takes precedence for the given variant.
+
+For example, say a port has two variants, "standard" and "loaded".  Two files are present in the descriptions directory:
+```
+desc.single.loaded
+desc.single
+```
+The "standard" variant will use "desc.single" file and the "loaded" variant will use the "desc.single.loaded" file.
+
+A quick way to create this file is just copy and edit a freebsd version, e.g.
+```
+cp /usr/ports/devel/libgit2/pkg-descr descriptions/desc.single
+```
+If you do this, remove the "WWW:" and "AUTHORS:" line.
+Also, make sure the description is wrapped to column 75 (/usr/bin/fold -s -w75 [file] can help).
+Sometimes the FreeBSD descriptions are quite old, so check the software's home page to see if there's a better description available.  Try to keep the description less than 25 lines, but this is not a hard requirement.
+
 | Previous Chapter: [Updating](../wiki/Chapter-13) | [home](Ravenporters_Guide) | Next Chapter: [Appendix](Appendix)  |
 | ----- |:-----:| -----:|
