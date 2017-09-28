@@ -217,9 +217,28 @@ PLIST_SUB=              SOVERSION=${SOVERSION}
 
 Note that I decided to convert FreeBSD's default-on options into standard configurations (thus removing the options).  In general, options should be implemented as variants.  That is, if it were important to have a curl-free libgit2, I should define a variant port that builds libgit without curl.
 
-## Step 8: Incorporate new port into configured conspiracy directory
+## Step 8: Generate distinfo file
 
-First, compile the port (if any errors appear, fix them and try again):
+If the specification file has no errors in it, we can now generate the distinfo file:
+
+```
+> /raven/bin/ravenadm dev distinfo
+
+Copying /usr/obj/ravenports/SL09/port/distinfo to current directory
+```
+
+Let's check it out.
+
+```
+> cat distinfo
+6a62393e0ceb37d02fe0d5707713f504e7acac9006ef33da1e88960bd78b6eac      4697156 libgit2-libgit2-0.26.0.tar.gz
+```
+
+If there are errors in the specification file, fix them and try again.
+
+## Step 9: Incorporate new port into configured conspiracy directory
+
+Now compile the port:
 
 ```
 > /raven/bin/ravenadm dev buildsheet . save
@@ -236,6 +255,61 @@ Index successfully generated.
     Total packages : 2459
   Linear scan time : 00:00:01
 ```
+
+## Step 10: Test-build port
+
+Let's test the port:
+
+```
+> /raven/bin/ravenadm test libgit2
+```
+
+## Step 11: Iterate
+
+If it fails to build, check the log:
+
+```
+vi  /mech/var/ravenports/primary/logs/logs/libgit2___standard.log
+```
+
+In this case, it did fail to build due to manifest file errors (I forgot to update the %% variables and change libdata/pkgconfig to lib/pkgconfig and one header is different from FreeBSD's version):
+
+```
+--------------------------------------------------------------------------------
+--  Phase: check-plist
+--------------------------------------------------------------------------------
+====> Checking for package manifest issues
+Directory raven/libdata/pkgconfig listed on single manifest is not present in the stag
+e directory.
+Orphaned file detected: lib/pkgconfig/libgit2.pc
+Orphaned file detected: lib/libgit2.so.26
+Orphaned file detected: lib/libgit2.so.0.26.0
+Orphaned file detected: include/git2/worktree.h
+File raven/lib/libgit2.so.%%PORTVERSION%% listed on single manifest is not present in
+the stage directory.
+File raven/libdata/pkgconfig/libgit2.pc listed on single manifest is not present in th
+e stage directory.
+File raven/lib/libgit2.so.%%SHLIB_VER%% listed on single manifest is not present in th
+e stage directory.
+```
+
+After adjusting the manifest, the next test passed just fine.
+
+```
+The task is complete.  Final tally:
+Initial queue size: 1
+    packages built: 1
+           ignored: 0
+           skipped: 0
+            failed: 0
+
+Duration: 00:00:28
+The build logs can be found at: /mech/var/ravenports/primary/logs/logs
+```
+
+Step 12: Open a pull request
+
+Once you are confident in the quality of the port and you want to contrib, push your change to your fork of ravensource and open a pull request against the official repository.
 
 | Previous Chapter: [Updating](../wiki/Chapter-13) | [home](Ravenporters_Guide) | Next Chapter: [Appendix](Appendix)  |
 | ----- |:-----:| -----:|
