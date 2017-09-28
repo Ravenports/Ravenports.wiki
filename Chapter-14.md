@@ -217,7 +217,7 @@ PLIST_SUB=              SOVERSION=${SOVERSION}
 
 Note that I decided to convert FreeBSD's default-on options into standard configurations (thus removing the options).  In general, options should be implemented as variants.  That is, if it were important to have a curl-free libgit2, I should define a variant port that builds libgit without curl.
 
-Step 8: Incorporate new port into conspiracy directory
+## Step 8: Incorporate new port into configured conspiracy directory
 
 First, compile the port (if any errors appear, fix them and try again):
 
