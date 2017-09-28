@@ -106,5 +106,18 @@ If you do this, remove the "WWW:" and "AUTHORS:" line.
 Also, make sure the description is wrapped to column 75 (/usr/bin/fold -s -w75 [file] can help).
 Sometimes the FreeBSD descriptions are quite old, so check the software's home page to see if there's a better description available.  Try to keep the description less than 25 lines, but this is not a hard requirement.
 
+## Step 6: Create subpackage packing manifests
+
+If you don't have any idea what will be installed, you can skip this step and come back.  When you test-build the port, all the packing errors will be listed on the log.  You can actually use the log errors to create the packing list.
+
+However, if you are converting a FreeBSD port, you can get a head start by copying FreeBSD's existing manifest:
+
+```
+> cp /usr/ports/devel/libgit2/pkg-plist manifests/plist.single
+```
+After you copy the file, open it and remove entries for documentation and examples.  If these are present, you either have to remove them during post-install (not all documentation is worth installing as a package!) or you have to have a docs/examples subpackage, and plist.single will need to be renamed to plist.primary.
+
+Take particular note on %% variables.  All option variables, e.g. "%%NLS%%, will either have to be modified (e.g. "%%NLS-ON%%") or removed altogether.  It depends on what you do with the specification file.  You will probably have to tweak your manifest list several times during the course of port testing.
+
 | Previous Chapter: [Updating](../wiki/Chapter-13) | [home](Ravenporters_Guide) | Next Chapter: [Appendix](Appendix)  |
 | ----- |:-----:| -----:|
