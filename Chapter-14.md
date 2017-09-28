@@ -173,6 +173,49 @@ FPC_EQUIVALENT=         devel/libgit2
 
 The "FPC_EQUIVALENT" field can be omitted if there is no equivalent in FreeBSD ports.  Particularly note that I used repology's "Homepages" section to pick the most appropriate URL that isn't a redirect.  I also heavily use the "Summaries" section to see if I can match commonly used descriptions, or at least be inspired by them.
 
+Using FreeBSD's makefile as a guide, I quickly finish the rest of the specification file:
+```
+DEF[PORTVERSION]=       0.26.0
+DEF[SOVERSION]=         ${PORTVERSION}
+DEF[SOMAJOR]=           ${SOVERSION:R:E}
+# ----------------------------------------------------------------------------
+
+NAMEBASE=               libgit2
+VERSION=                ${PORTVERSION}
+KEYWORDS=               devel
+VARIANTS=               standard
+SDESC[standard]=        Library providing Git core methods
+HOMEPAGE=               https://libgit2.github.com/
+CONTACT=                John_Marino[draco@marino.st]
+
+DOWNLOAD_GROUPS=        main
+SITES[main]=            GITHUB/libgit2:libgit2:v${PORTVERSION}
+DISTFILE[1]=            generated:main
+
+SPKGS[standard]=        single
+
+OPTIONS_AVAILABLE=      none
+OPTIONS_STANDARD=       none
+
+LICENSE=                CUSTOM1:single
+LICENSE_NAME=           CUSTOM1:"libgit2 License - GPLv2 with linking exception"
+LICENSE_FILE=           CUSTOM1:{{WRKSRC}}/COPYING
+LICENSE_SCHEME=         solo
+
+FPC_EQUIVALENT=         devel/libgit2
+
+BUILDRUN_DEPENDS=       libssh2:single:standard
+                        curl:primary:standard
+
+USES=                   cmake pkgconfig python:build ssl zlib
+CMAKE_ARGS=             -DUSE_SSH=ON
+                        -DTHREADSAFE=ON
+                        -DCURL=ON
+PLIST_SUB=              SOVERSION=${SOVERSION}
+                        SOMAJOR=${SOMAJOR}
+```
+
+Note that I decided to convert FreeBSD's default-on options into standard configurations (thus removing the options).  In general, options should be implemented as variants.  That is, if it were important to have a curl-free libgit2, I should define a variant port that builds libgit without curl.
 
 | Previous Chapter: [Updating](../wiki/Chapter-13) | [home](Ravenporters_Guide) | Next Chapter: [Appendix](Appendix)  |
 | ----- |:-----:| -----:|
