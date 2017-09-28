@@ -27,9 +27,22 @@ mingw-w64-libgit2|1|0.26.0|
 
 Okay, so "libgit2" looks like the winner.  After clicking on the libgit2 hyperlink, I confirm that every repository uses "libgit2" except **AUR** which uses "libgit2-git".  I click on the "information" tab at the top of the page and confirm from the "Homepage" and "Downloads" section that libgit2 refers to the same software I'm trying to port.  I leave this "information" page up to refer to it later.
 
-## Step 2: F
+## Step 2: Create entry in ravensource directory
 
+I started with the assumption that you have already acquired the ravensource git repository.  If you haven't, go to https://github.com/jrmarino/ravensource and "fork" a copy to your github account.  Then clone that forked repository to a directory of your choosing (I'm using ~/ravensource for the sake of this example).
 
+The port location is derived from the namebase.  To find the expected location for our new port, I use the ravenadm's location command:
+
+```
+> /raven/bin/ravenadm locate libgit2
+Does not exist at /usr/raven/bucket_11/libgit2
+```
+
+This tells me the libgit2 port source files must be located at ~/ravensource/bucket_11/libgit2 so I create this directory.
+
+```
+> mkdir -p ~/ravensource/bucket_11/libgit2
+```
 
 | Previous Chapter: [Updating](../wiki/Chapter-13) | [home](Ravenporters_Guide) | Next Chapter: [Appendix](Appendix)  |
 | ----- |:-----:| -----:|
