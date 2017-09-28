@@ -41,8 +41,30 @@ Does not exist at /usr/raven/bucket_11/libgit2
 This tells me the libgit2 port source files must be located at ~/ravensource/bucket_11/libgit2 so I create this directory.
 
 ```
-> mkdir -p ~/ravensource/bucket_11/libgit2
+> mkdir ~/ravensource/bucket_11/libgit2
 ```
+
+## Step 3: Create template
+
+This is just a little time-saving step
+
+```
+> cd ~/ravensource/bucket_11/libgit2
+> /raven/bin/ravenadm dev template save
+```
+
+I've created two empty directories and a specification file in the new directory:
+
+```
+> ls -al
+total 20
+drwxr-xr-x  4 marino  wheel  512 Sep 28 08:33 .
+drwxr-xr-x  6 marino  wheel  512 Sep 28 08:32 ..
+drwxr-xr-x  2 root    wheel  512 Sep 28 08:33 descriptions
+drwxr-xr-x  2 root    wheel  512 Sep 28 08:33 manifests
+-rw-r--r--  1 root    wheel  449 Sep 28 08:33 specification
+```
+
 
 | Previous Chapter: [Updating](../wiki/Chapter-13) | [home](Ravenporters_Guide) | Next Chapter: [Appendix](Appendix)  |
 | ----- |:-----:| -----:|
