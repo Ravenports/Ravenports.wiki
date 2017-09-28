@@ -217,5 +217,25 @@ PLIST_SUB=              SOVERSION=${SOVERSION}
 
 Note that I decided to convert FreeBSD's default-on options into standard configurations (thus removing the options).  In general, options should be implemented as variants.  That is, if it were important to have a curl-free libgit2, I should define a variant port that builds libgit without curl.
 
+Step 8: Incorporate new port into conspiracy directory
+
+First, compile the port (if any errors appear, fix them and try again):
+
+```
+> /raven/bin/ravenadm dev buildsheet . save
+libgit2 buildsheet created at:
+/usr/raven/bucket_11/libgit2
+```
+
+We have to regenerate a new conspiracy index for ravenadm.  This command only needs to be done once:
+```
+> /raven/bin/ravenadm dev generate-index
+Index successfully generated.
+       Total ports : 1356
+    Total variants : 2107
+    Total packages : 2459
+  Linear scan time : 00:00:01
+```
+
 | Previous Chapter: [Updating](../wiki/Chapter-13) | [home](Ravenporters_Guide) | Next Chapter: [Appendix](Appendix)  |
 | ----- |:-----:| -----:|
