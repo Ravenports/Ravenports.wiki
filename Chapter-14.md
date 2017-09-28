@@ -1,7 +1,10 @@
 # Port Creation Walk-through
 
-xxx
+This page serves as an example on how to create a new ravenport.
 
+## Step 1: Select a good port name
+
+xxx
 
 
 
