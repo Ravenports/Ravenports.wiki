@@ -9,7 +9,7 @@ A static version of pkg(8) has been built for DragonFly 4.9 and later. It has be
 fetch http://ravenports.ironwolf.systems/repository/raven-dragonfly-bootstrap.tar.gz
 Note: There are two reasons the existing pkg(8) isn't used:
 
-The ravenports repository is wildly distinct from the Standard DragonFly repositories, so having one pkg(8) handling both can easily lead to stock DragonFly packages getting removed.  The major reason is that Ravenports packages are compressed with the Zstandard algorithm which the stock pkg(8) does not recognize.
+The ravenports repository is wildly distinct from the standard DPorts repositories, so having one pkg(8) handling both can easily lead to stock DPorts packages getting removed.  The major reason is that Ravenports packages are compressed with the Zstandard algorithm which the stock pkg(8) does not recognize.
 
     Note: The original test repository (xz-compressed) at http://muscles.dragonflybsd.org/misc/Ravenports/
           is no longer updated and will be removed in the future.
