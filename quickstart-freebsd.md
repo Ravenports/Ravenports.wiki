@@ -8,7 +8,7 @@ A static version of pkg(8) has been built for FreeBSD 11 and later. It has been 
 ```
 fetch http://ravenports.ironwolf.systems/repository/raven-freebsd64-bootstrap.tar.gz
 ```
-Note: There are two reasons the existing pkg(8) isn't used:
+There are two reasons the existing pkg(8) isn't used:
 
   1. The ravenports repository is wildly distinct from the Standard FreeBSD repositories, so having one pkg(8) handling both can easily lead to stock FreeBSD packages getting removed.
   2. The major reason is that Ravenports packages are compressed with the Zstandard algorithm which the stock pkg(8) does not recognize.
