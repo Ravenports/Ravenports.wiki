@@ -1,17 +1,20 @@
 # Quickstart guide for FreeBSD testing
 
-Ravenports is nearly ready for prime-time.  FreeBSD-11 users can now install and use it for evaluation and test purposes.  Ravenports requires bootstrapping on each supported platform.  Currently it has been bootstrapped for FreeBSD64, DragonFly x86_64 and Linux x86_64.
+Ravenports requires bootstrapping on each supported platform.  Currently it has been bootstrapped for FreeBSD64, DragonFly x86_64 and Linux x86_64.
 
 ## Quickstep 1.  Obtain bootstrap pkg(8) for FreeBSD
 
 A static version of pkg(8) has been built for FreeBSD 11 and later. It has been prepackaged along with an initial configuration file to allow for quick installation. To obtain the tarball:
 ```
-fetch http://muscles.dragonflybsd.org/misc/Ravenports/raven-freebsd64-bootstrap.tar.gz
+fetch http://ravenports.ironwolf.systems/repository/raven-freebsd64-bootstrap.tar.gz
 ```
-Note: There are two reasons the existing pkg(8) isn't used even though it is physically compatible:
+Note: There are two reasons the existing pkg(8) isn't used:
 
   1. The ravenports repository is wildly distinct from the Standard FreeBSD repositories, so having one pkg(8) handling both can easily lead to stock FreeBSD packages getting removed.
-  2. In the near future, the Ravenports pkg(8) will handle Zstd-compressed packages which the stock pkg(8) does not understand.
+  2. The major reason is that Ravenports packages are compressed with the Zstandard algorithm which the stock pkg(8) does not recognize.
+
+    Note: The original test repository (xz-compressed) at http://muscles.dragonflybsd.org/misc/Ravenports/
+      is no longer updated and will be removed in the future.
 
 ## Quickstep 2: Extract contents
 
