@@ -7,6 +7,7 @@ Ravenports requires bootstrapping on each supported platform.  Currently it has 
 A static version of pkg(8) has been built for DragonFly 4.9 and later. It has been prepackaged along with an initial configuration file to allow for quick installation. To obtain the tarball:
 
 fetch http://ravenports.ironwolf.systems/repository/raven-dragonfly-bootstrap.tar.gz
+
 Note: There are two reasons the existing pkg(8) isn't used:
 
 The ravenports repository is wildly distinct from the standard DPorts repositories, so having one pkg(8) handling both can easily lead to stock DPorts packages getting removed.  The major reason is that Ravenports packages are compressed with the Zstandard algorithm which the stock pkg(8) does not recognize.
