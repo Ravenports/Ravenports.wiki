@@ -1,6 +1,14 @@
 Welcome to the Ravenports wiki!
 
+### Documentation
+
 1. [Ravenuser's guide](Ravenusers_Guide)
 1. [Ravenporter's guide](Ravenporters_Guide)
+
+### Ravenports around the internet
+
+1. [Distrowatch headline: Cross-platform ports with Ravenports](https://distrowatch.com/dwres.php?resource=showheadline&story=4175)
+1. [Distrowatch article: Building software with Ravenports](https://distrowatch.com/weekly.php?issue=20171023#tips)
+1. [NTECS Consulting: My first contribution to Ravenports](https://www.ntecs.de/blog/2017-10-28-my-first-contribution-to-ravenports/)
 
 Ravenports &copy; 2017 John R. Marino
