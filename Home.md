@@ -10,5 +10,6 @@ Welcome to the Ravenports wiki!
 1. [Distrowatch headline: Cross-platform ports with Ravenports](https://distrowatch.com/dwres.php?resource=showheadline&story=4175)
 1. [Distrowatch article: Building software with Ravenports](https://distrowatch.com/weekly.php?issue=20171023#tips)
 1. [NTECS Consulting: My first contribution to Ravenports](https://www.ntecs.de/blog/2017-10-28-my-first-contribution-to-ravenports/)
+1. [lobste.rs topic: About the Ravenports Universal Package System](https://lobste.rs/s/f8d7kw/about_ravenports_universal_package)
 
 Ravenports &copy; 2017 John R. Marino
