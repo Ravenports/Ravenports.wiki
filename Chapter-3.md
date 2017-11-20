@@ -684,7 +684,7 @@ INSTALL_WRKSRC=         {{WRKSRC}}/build
 ```
 Requirement: optional, single string
 
-## INSTALL_REQ_TOOLCHAIN
+### INSTALL_REQ_TOOLCHAIN
 
 The building is supposed to be complete when the "build" stage is complete.  The next phase is installation.  Ravenadm will remove the path to the compiler when the build stage is over.  For ports that try to use the compiler during installation, the build will fail.  In these cases, set INSTALL_REQ_TOOLCHAIN:
 ```
@@ -711,6 +711,22 @@ This is used on ports that install man pages in non-standard locations.  It tell
 ```
 MANDIRS=                {{PREFIX}}/${PERLMANPREFIX_REL}/man
 ```
+### SOVERSION
+
+When this keyword is defined, two package list substitutions are automatically defined: SOVERSION and SOMAJOR.  For example, 
+
+```
+SOVERSION=              2.1.2
+```
+... causes these definitions in the makefile framework internally:
+
+```
+SOVERSION=   2.1.2
+PLIST_SUB+=  SOVERSION=${SOVERSION}    # SOVERSION=2.1.2
+PLIST_SUB+=  SOMAJOR=${SOVERSION:R:R}  # SOMAJOR=2
+```
+
+This is a very common conventional that was previously duplicated across many buildsheets, so the SOVERSION keyword exists mainly for convenience and secondarily for standardization.
 
 ## Flags and other settings that affect building
 
