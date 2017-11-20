@@ -726,7 +726,7 @@ PLIST_SUB+=  SOVERSION=${SOVERSION}    # SOVERSION=2.1.2
 PLIST_SUB+=  SOMAJOR=${SOVERSION:R:R}  # SOMAJOR=2
 ```
 
-This is a very common conventional that was previously duplicated across many buildsheets, so the SOVERSION keyword exists mainly for convenience and secondarily for standardization.
+This is a very common conventional that was previously duplicated across many buildsheets, so the SOVERSION keyword exists mainly for convenience and secondarily for standardization.  Note that values that don't contain exactly 2 periods are considered invalid (but manual definition is still possible in this case, of course.)
 
 ## Flags and other settings that affect building
 
