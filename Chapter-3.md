@@ -891,6 +891,17 @@ The R_DEPS array appends RUN_DEPENDS for the given operating system.
 R_DEPS[freebsd]=        bash
 ```
 
+### Required modules defined as a function of the operating system
+
+In rare cases, a port will have require unique modules for certain operating systems.  An example would be a Solaris system requiring the cclibs modules because dl_iterate_phdr isn't supported by gcc before Solaris 11.
+
+#### C_USES[opsys]
+
+The C_USES array appends USES for the given operating system.
+```
+C_USES[sunos]=          cclibs
+```
+
 ## Test phase variables
 
 ### TEST_TARGET
