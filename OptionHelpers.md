@@ -45,8 +45,8 @@ The setting of every option can modify specification variables.  This is a compl
 | [x].PATCHFILES_ON         | **ON** | Add content to PATCHFILES list
 | [x].PLIST_SUB_ON          | **ON** | Add content to PLIST_SUB list
 | [x].PREVENTS_ON           | **ON** | Causes content to set content OFF
-| [x].QMAKE_OFF             | OFF    | Add content to QMAKE_ARGS
-| [x].QMAKE_ON              | **ON** | Add content to QMAKE_ARGS
+| [x].QMAKE_ARGS_OFF        | OFF    | Add content to QMAKE_ARGS
+| [x].QMAKE_ARGS_ON         | **ON** | Add content to QMAKE_ARGS
 | [x].RUN_DEPENDS_OFF       | OFF    | Add content to RUN_DEPENDS list
 | [x].RUN_DEPENDS_ON        | **ON** | Add content to RUN_DEPENDS list
 | [x].SUB_FILES_OFF         | OFF    | Add content to SUB_FILES list
