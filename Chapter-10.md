@@ -279,6 +279,10 @@ This module defines a dependency on iconv library and tool.
 
 These variables were designed as if there were an alternative iconv location (e.g on the base system) but on Ravenports, this module is the only source for libiconv.
 
+## imake
+
+to be written
+
 ## intltoolfix
 
 Arguments: [none]
