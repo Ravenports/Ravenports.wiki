@@ -33,3 +33,10 @@ add to /etc/rc.conf:
 
 The above example puts ravenports RC scripts at a higher priority than ports/dports
 
+#### Check over contents of /etc/rc.conf
+
+The contents of /etc/rc.conf my contain references to "/usr/local".  You'll likely want to replace that string with "/raven"
+
+#### Update any configuration files
+
+There may be configuration files located at the /usr/local/etc directory or its subdirectories.  If so, edit analogous ravenports files (/raven/etc) or copy them over to /raven/etc.  Don't blindly copy; review each configuration file to ensure file paths are appropriate.
