@@ -21,3 +21,15 @@ Each package has a unique triplet name, e.g.
     ccache-primary-standard
 
 Using standard pkg(8) search commands, or by checking out the [Ravenports catalog](http://www.ravenports.com/catalog/), determine the full package name and install each desired one.
+
+## 3. Update RC scripts
+
+#### Update /etc/rc.conf to find the Ravenports RC scripts
+
+Override default value of **local_startup**
+
+add to /etc/rc.conf:
+> local_startup="/raven/etc/rc.d /usr/local/etc/rc.d"
+
+The above example puts ravenports RC scripts at a higher priority than ports/dports
+
