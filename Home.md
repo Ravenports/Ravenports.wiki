@@ -5,6 +5,10 @@ Welcome to the Ravenports wiki!
 1. [Ravenuser's guide](Ravenusers_Guide)
 1. [Ravenporter's guide](Ravenporters_Guide)
 
+### Examples
+1. [Switching to Ravenports on *BSD](Switch_Example)
+1. [Setting up lumina desktop](Lumina_Example)
+
 ### Ravenports around the internet
 
 1. [Distrowatch headline: Cross-platform ports with Ravenports](https://distrowatch.com/dwres.php?resource=showheadline&story=4175)
@@ -12,4 +16,4 @@ Welcome to the Ravenports wiki!
 1. [NTECS Consulting: My first contribution to Ravenports](https://www.ntecs.de/blog/2017-10-28-my-first-contribution-to-ravenports/)
 1. [lobste.rs topic: About the Ravenports Universal Package System](https://lobste.rs/s/f8d7kw/about_ravenports_universal_package)
 
-Ravenports &copy; 2017 John R. Marino
+Ravenports &copy; 2017-2018 John R. Marino
