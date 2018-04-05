@@ -40,3 +40,7 @@ The contents of /etc/rc.conf my contain references to "/usr/local".  You'll like
 #### Update any configuration files
 
 There may be configuration files located at the /usr/local/etc directory or its subdirectories.  If so, edit analogous ravenports files (/raven/etc) or copy them over to /raven/etc.  Don't blindly copy; review each configuration file to ensure file paths are appropriate.
+
+## GOTCHAS
+
+In rare cases, FreeBSD ports and ravenports share directories, e.g. /var/db/mysql_secure.  In this example, if mysql56-server is installed by ports, and then it's installed on ravenports, and then it's removed on ports, some directories installed by both may be removed.  Doing a forced reinstall on all packages after ports packages are removed should fix that.
