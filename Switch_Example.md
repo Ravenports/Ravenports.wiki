@@ -51,6 +51,7 @@ Check the following files (as appropriate) and add /raven/bin and /raven/sbin
 ~/.shrc
 ~/.bashrc
 ```
+Depending on the system, you might be able to remove /usr/local/bin and /usr/local/sbin while there.
 
 ## GOTCHAS
 
