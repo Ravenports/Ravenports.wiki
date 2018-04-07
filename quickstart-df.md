@@ -21,6 +21,11 @@ To extract the contents to /raven:
 
 tar -C / -xzf raven-dragonfly-bootstrap.tar.gz
 
+edit /raven/etc/pkg.conf to add the following line:
+```
+ABI = "dragonfly:5.0:x86:64";
+```
+
 ## Quickstep 3. Fetch repository information
 ```
 /raven/sbin/pkg-static upgrade
