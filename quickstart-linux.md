@@ -2,14 +2,11 @@
 
 Ravenports requires bootstrapping on each supported platform.  Currently it has been bootstrapped for DragonFly, FreeBSD64 and Linux x86_64.
 
-    Note: The original test repository (xz-compressed) at http://muscles.dragonflybsd.org/misc/Ravenports/
-          is no longer updated and will be removed in the future.
-
 ## Quickstep 1.  Obtain bootstrap pkg(8) for Linux
 
 A static version of pkg(8) has been built for glibc 2.6.32-based Linuxen.  It has been prepackaged along with an initial configuration file to allow for quick installation.  To obtain the tarball:
 ```
-wget http://ravenports.ironwolf.systems/repository/raven-linux-bootstrap.tar.gz
+wget http://www.ravenports.com/repository/raven-linux-bootstrap.tar.gz
 ```
 
 ## Quickstep 2: Extract contents
