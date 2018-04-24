@@ -80,6 +80,15 @@ LICENSE_FILE=          ISCL:"^$$"
 ```
 The above example will copy the text from the top of the file indicated at LICENSE_SOURCE to the first blank line, and it will create a separate file at the path indicated by LICENSE_FILE.
 
+## LICENSE_SOURCE
+
+The LICENSE_SOURCE field is mandatory if LICENSE_AWK is defined.  The two fields work together to extract licenses or license terms from the **top** of source files.  They would be used when there is no standalone file in the distribution tarball for the given licence or terms.  The format is ${license}:${path} and ${license} must match LICENSE exactly.  The ${path} is the absolute path to the source file that contains the license text at its beginning.
+
+```
+LICENSE_SOURCE=        ISCL:{{WRKSRC}}/src/apq-postgresql-client.ads
+```
+The above example will copy the text from the top of the file indicated at LICENSE_SOURCE to the first match of the regex defined by LICENSE_AWK, and it will create a separate file at the path indicated by LICENSE_FILE.
+
 ## LICENSE_SCHEME
 
 Not required unless more than one license is defined. 
