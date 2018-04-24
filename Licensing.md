@@ -4,6 +4,22 @@ Compared to other package systems, Ravenports currently has a very limited licen
 
 License information is considered optional, but very nice to have.
 
+## LICENSE_TERMS
+
+It is preferred that all ports define LICENSE_TERMS.  Due to the original license implementation, many ports only have LICENSE defined.  These ports should gradually be update to either use LICENSE_TERMS instead, or to keep the LICENSE definitions and add LICENSE_TERMS.
+
+The LICENSE_TERMS defines exactly 1 file path per subpackage.  Typically only one subpackage will contain terms, but you could see a separate terms file for server and client subpackages, for example.
+
+The LICENSE_TERMS field has the format of "${path}:${subpackage}" and is a list.  The ${subpackage} value must match one of the defined subpackage, and the ${path} typically reflects a file within the ${WRKSRC} directory.
+
+```
+LICENSE_TERMS=         {{WRKSRC}}/COPYING:primary
+```
+
+The LICENSE_TERMS file typically reflects the subpackages' copyright and the rights and restrictions of the end-user.  If the LICENSE_TERMS file indicates the end user is bound to the terms of one or more separately defined licenses, then these licenses would be listed by the LICENSE field.
+
+If a port has LICENSE defined but not LICENSE_TERMS, it will fail under the ravenadm test build.  A warning will be displayed in the log under a normal build.
+
 ## LICENSE
 
 The LICENSE field has the format of "${name}:${subpackage}" and is a list.  The ${subpackage} value must match one of the defined subpackage, and the ${name} must match of the following abbreviations:
