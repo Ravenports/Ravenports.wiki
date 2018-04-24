@@ -102,6 +102,7 @@ Alternatively, the form TERMS:"${awk code}" can be used to extract license terms
 ```
 LICENSE_AWK=           TERMS:"^pragma"
 ```
+Note that if there are multiple LICENSE_TERMS definitions for multiple subpackages, each subpackage will end up with identical term files at the indicated paths since the "TERMS" prefix is ambiguous in this case.
 
 ## LICENSE_SOURCE
 
@@ -117,6 +118,7 @@ Alternatively, the form TERMS:"${path}" can be used to extract license terms to 
 ```
 LICENSE_SOURCE=        TERMS:{{WRKSRC}}/sqlite3.h
 ```
+Note that if there are multiple LICENSE_TERMS definitions for multiple subpackages, each subpackage will end up with identical term files at the indicated paths since the "TERMS" prefix is ambiguous in this case.
 
 ## LICENSE_SCHEME
 
