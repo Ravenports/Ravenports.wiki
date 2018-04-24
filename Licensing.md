@@ -87,7 +87,7 @@ LICENSE_FILE=          ISCL:{{WRKSRC}}/ISC_License.txt
                        GPLv2+:stock
 ```
 
-A new allowed value for ${path} is "stock".  If this keyword is present and there is a stock license present at https://github.com/jrmarino/Ravenports/tree/master/Mk/Stock_licenses matching the ${license}, then a stock license will be included in the subpackage.  The stock option should only be used if the distribution tarball refers to a license that that it doesn't provide.
+A new allowed value for ${path} is "stock".  If this keyword is present and there is a stock license present at https://github.com/jrmarino/Ravenports/tree/master/Mk/Stock_licenses matching the ${license} (minus any trailing "+" character), then a stock license will be included in the subpackage.  The stock option should only be used if the distribution tarball refers to a license that that it doesn't provide.
 
 ## LICENSE_AWK
 
