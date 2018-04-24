@@ -97,7 +97,7 @@ The above example will copy the text from the top of the file indicated at LICEN
 Alternatively, the form TERMS:"${path}" can be used to extract license terms to the LICENSE_TERMS path.
 
 ```
-LICENSE_SOURCE=        TERMS:{{WRKSRC}}/src/apq-postgresql-client.ads
+LICENSE_SOURCE=        TERMS:{{WRKSRC}}/sqlite3.h
 ```
 
 ## LICENSE_SCHEME
