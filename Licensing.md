@@ -76,9 +76,14 @@ LICENSE_FILE=          ISCL:{{WRKSRC}}/ISC_License.txt
 The LICENSE_AWK field is mandatory if LICENSE_SOURCE is defined.  The two fields work together to extract licenses or license terms from the **top** of source files.  They would be used when there is no standalone file in the distribution tarball for the given licence or terms.  The format is ${license}:"${awk code}" and ${license} must match a defined LICENSE exactly.  The awk code is a regex match that exits when found.
 
 ```
-LICENSE_FILE=          ISCL:"^$$"
+LICENSE_AWK=           ISCL:"^$$"
 ```
 The above example will copy the text from the top of the file indicated at LICENSE_SOURCE to the first blank line, and it will create a separate file at the path indicated by LICENSE_FILE.
+
+Alternatively, the form TERMS:"${awk code}" can be used to extract license terms to the LICENSE_TERMS path.
+```
+LICENSE_AWK=           TERMS:"^pragma"
+```
 
 ## LICENSE_SOURCE
 
@@ -88,6 +93,12 @@ The LICENSE_SOURCE field is mandatory if LICENSE_AWK is defined.  The two fields
 LICENSE_SOURCE=        ISCL:{{WRKSRC}}/src/apq-postgresql-client.ads
 ```
 The above example will copy the text from the top of the file indicated at LICENSE_SOURCE to the first match of the regex defined by LICENSE_AWK, and it will create a separate file at the path indicated by LICENSE_FILE.
+
+Alternatively, the form TERMS:"${path}" can be used to extract license terms to the LICENSE_TERMS path.
+
+```
+LICENSE_SOURCE=        TERMS:{{WRKSRC}}/src/apq-postgresql-client.ads
+```
 
 ## LICENSE_SCHEME
 
