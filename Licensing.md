@@ -38,7 +38,8 @@ The LICENSE field has the format of "${name}:${subpackage}" and is a list.  The 
 | BSD2CLAUSE  | BSD 2-clause "Simplified" License        | FSF OSI COPYFREE
 | BSD3CLAUSE  | BSD 3-clause "New" or "Revised" License  | FSF OSI COPYFREE
 | BSD4CLAUSE  | BSD 4-clause "Original" or "Old" License | FSF
-| GMGPL       | GNAT Modified General Public License             | FSF GPL OSI
+| GMGPL       | GNAT Modified General Public License (based on GPLv2)  | FSF GPL OSI
+| GMGPL3      | GNAT Modified General Public License (based on GPLv3)  | FSF GPL OSI
 | GPLv1       | GNU General Public License version 1             | FSF GPL OSI
 | GPLv1+      | GNU General Public License version 1 (or later)  | FSF GPL OSI
 | GPLv2       | GNU General Public License version 2             | FSF GPL OSI
