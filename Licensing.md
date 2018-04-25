@@ -10,10 +10,10 @@ It is preferred that all ports define LICENSE_TERMS.  Due to the original licens
 
 The LICENSE_TERMS defines exactly 1 file path per subpackage.  Typically only one subpackage will contain terms, but you could see a separate terms file for server and client subpackages, for example.
 
-The LICENSE_TERMS field has the format of "${path}:${subpackage}" and is a list.  The ${subpackage} value must match one of the defined subpackage, and the ${path} typically reflects a file within the ${WRKSRC} directory.
+The LICENSE_TERMS field has the format of "${supackage}:${path}" and is a list.  The ${subpackage} value must match one of the defined subpackage, and the ${path} typically reflects a file within the ${WRKSRC} directory.
 
 ```
-LICENSE_TERMS=         {{WRKSRC}}/COPYING:primary
+LICENSE_TERMS=         primary:{{WRKSRC}}/COPYING
 ```
 
 The LICENSE_TERMS file typically reflects the subpackages' copyright and the rights and restrictions of the end-user.  If the LICENSE_TERMS file indicates the end user is bound to the terms of one or more separately defined licenses, then these licenses would be listed by the LICENSE field.
