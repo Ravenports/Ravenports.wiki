@@ -6,11 +6,11 @@ License information is considered optional, but very nice to have.
 
 ## LICENSE_TERMS
 
-It is preferred that all ports define LICENSE_TERMS.  Due to the original license implementation, many ports only have LICENSE defined.  These ports should gradually be update to either use LICENSE_TERMS instead, or to keep the LICENSE definitions and add LICENSE_TERMS.
+It is preferred that all applicable ports define LICENSE_TERMS.  Due to the original license implementation, many ports only have LICENSE defined.  These ports should gradually be updated to either use LICENSE_TERMS instead, or to keep the LICENSE definitions and add LICENSE_TERMS.
 
 The LICENSE_TERMS defines exactly 1 file path per subpackage.  Typically only one subpackage will contain terms, but you could see a separate terms file for server and client subpackages, for example.
 
-The LICENSE_TERMS field has the format of "${supackage}:${path}" and is a list.  The ${subpackage} value must match one of the defined subpackage, and the ${path} typically reflects a file within the ${WRKSRC} directory.
+The LICENSE_TERMS field has the format of "${subpackage}:${path}" and is a list.  The ${subpackage} value must match one of the defined subpackage, and the ${path} typically reflects a file within the ${WRKSRC} directory.
 
 ```
 LICENSE_TERMS=         primary:{{WRKSRC}}/COPYING
