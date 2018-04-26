@@ -20,6 +20,15 @@ The LICENSE_TERMS file typically reflects the subpackages' copyright and the rig
 
 If a port has LICENSE defined but not LICENSE_TERMS, it will fail under the ravenadm test build.  A warning will be displayed in the log under a normal build.
 
+The following licenses require an accompanying terms:
+```
+APACHE10    GPLv1(+)    AGPLv3(+)    LGPL20(+)
+APACHE11    GPLv2(+)    GMGPL        LGPL21(+)
+APACHE20    GPLv3(+)    GMGPL3       LGPL3(+)
+            GPLv3RLE
+```
+For legacy reasons, a missing terms file will be allowed for regular builds, but a fatal error will occur during test mode.
+
 ## LICENSE
 
 The LICENSE field has the format of "${name}:${subpackage}" and is a list.  The ${subpackage} value must match one of the defined subpackage, and the ${name} must match of the following abbreviations:
