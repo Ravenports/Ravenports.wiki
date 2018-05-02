@@ -36,6 +36,7 @@ The LICENSE field has the format of "${name}:${subpackage}" and is a list.  The 
 
 | Abbreviation   | Defined license name | Compatibility |
 | :--- | :--- | :---  |
+| AFL         | Academic Free License 3.0                   | FSF OSI
 | AGPLv3      | GNU Affero General Public License version 3 | FSF GPL OSI
 | AGPLv3+     | GNU Affero General Public License version 3 (or later) | FSF GPL OSI
 | APACHE10    | Apache License 1.0 | FSF
@@ -70,6 +71,7 @@ The LICENSE field has the format of "${name}:${subpackage}" and is a list.  The 
 | GPLv3+      | GNU General Public License version 3 (or later)  | FSF GPL OSI
 | GPLv3RLE    | GNU GPL version 3 Runtime Library Exception                | FSF GPL OSI
 | GPLv3RLE+   | GNU GPL version 3 Runtime Library Exception  (or later)    | FSF GPL OSI
+| HPND        | Historical Permission Notice and Disclaimer                | FSF GPL OSI
 | ISCL        | Internet Systems Consortium License                        | FSF GPL OSI COPYFREE
 | LGPL20      | GNU Library General Public License version 2.0             | FSF GPL OSI
 | LGPL20+     | GNU Library General Public License version 2.0 (or later)  | FSF GPL OSI
