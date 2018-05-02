@@ -47,6 +47,19 @@ The LICENSE field has the format of "${name}:${subpackage}" and is a list.  The 
 | BSD2CLAUSE  | BSD 2-clause "Simplified" License        | FSF OSI COPYFREE
 | BSD3CLAUSE  | BSD 3-clause "New" or "Revised" License  | FSF OSI COPYFREE
 | BSD4CLAUSE  | BSD 4-clause "Original" or "Old" License | FSF
+| CC0_10      | Creative Commons Zero v1.0 Universal     | FSF GPL COPYFREE
+| CC_30       | Creative Commons Attribution 3.0         |
+| CC_40       | Creative Commons Attribution 4.0         |
+| CC_NC_30    | Creative Commons Attribution Non-Commercial 3.0        |
+| CC_NC_40    | Creative Commons Attribution Non-Commercial 4.0        |
+| CC_NCND_30  | Creative Commons Attribution Non-Commercial No Derivatives 3.0 |
+| CC_NCND_40  | Creative Commons Attribution Non-Commercial No Derivatives 3.0 |
+| CC_NCSA_30  | Creative Commons Attribution Non-Commercial Share-Alike 3.0 |
+| CC_NCSA_40  | Creative Commons Attribution Non-Commercial Share-Alike 4.0 |
+| CC_ND_30    | Creative Commons Attribution No Derivatives 3.0 |
+| CC_ND_40    | Creative Commons Attribution No Derivatives 4.0 |
+| CC_SA_30    | Creative Commons Attribution Share-Alike 3.0 |
+| CC_SA_40    | Creative Commons Attribution Share-Alike 4.0 |
 | GMGPL       | GNAT Modified General Public License (based on GPLv2)  | FSF GPL OSI
 | GMGPL3      | GNAT Modified General Public License (based on GPLv3)  | FSF GPL OSI
 | GPLv1       | GNU General Public License version 1             | FSF GPL OSI
