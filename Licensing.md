@@ -61,6 +61,8 @@ The LICENSE field has the format of "${name}:${subpackage}" and is a list.  The 
 | CC_ND_40    | Creative Commons Attribution No Derivatives 4.0 |
 | CC_SA_30    | Creative Commons Attribution Share-Alike 3.0 |
 | CC_SA_40    | Creative Commons Attribution Share-Alike 4.0 |
+| CDDL        | Common Development and Distribution License 1.0  | FSF OSI
+| GFDL        | GNU Free Documentation License                   | FSF 
 | GMGPL       | GNAT Modified General Public License (based on GPLv2)  | FSF GPL OSI
 | GMGPL3      | GNAT Modified General Public License (based on GPLv3)  | FSF GPL OSI
 | GPLv1       | GNU General Public License version 1             | FSF GPL OSI
