@@ -119,6 +119,12 @@ After you copy the file, open it and remove entries for documentation and exampl
 
 Take particular note on %% variables.  All option variables, e.g. "%%NLS%%, will either have to be modified (e.g. "%%NLS-ON%%") or removed altogether.  It depends on what you do with the specification file.  You will probably have to tweak your manifest list several times during the course of port testing.
 
+When the manifests are done, ensure the items are in the proper order with the dev sort command:
+```
+ravenadm dev sort
+```
+The above example assumes the current working directory is of the port being worked on.  If that's not the case, the path can be added as an additional argument.  The command will scan in all the lists in the manifest subdirectory and re-write them in a specific order that cannot be mimicked with the unix sort command.
+
 ## Step 7: Fill out specification
 
 The default template starts the specification file like this:
