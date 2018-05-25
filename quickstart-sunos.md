@@ -12,7 +12,7 @@ wget http://www.ravenports.com/repository/raven-sunos-bootstrap.tar.gz
 
 To extract the contents to /raven:
 ```
-tar -C / -xzf raven-sunos-bootstrap.tar.gz
+tar -xzf raven-sunos-bootstrap.tar.gz -C /
 ```
 
 ## Quickstep 3: Update search paths
