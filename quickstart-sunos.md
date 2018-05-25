@@ -36,6 +36,9 @@ Then log out and log back in again.  Check.
 printenv PATH
 ```
 
+It's important to set the path now because some installation scripts may assume raven-specific
+executables are available during install time.
+
     ===============================================
                         NOTE
     ===============================================
