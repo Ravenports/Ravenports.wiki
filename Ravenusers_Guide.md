@@ -10,8 +10,9 @@ Once installed, the ravenadm tool can quickly install the latest conspiracy coll
 
 ## Table of Contents
 
-  1. [Quickstart guide for DragonFly testers](quickstart-df)  (testing, section will be removed later)
-  2. [Quickstart guide for Linux testers](quickstart-linux)  (testing, section will be removed later)
-  3. [Quickstart guide for FreeBSD testers](quickstart-freebsd) (testing, section will be removed later)
-  4. [Standard command descriptions](standard-commands)
+  1. [Quickstart guide for DragonFly testers](quickstart-df)
+  2. [Quickstart guide for Linux testers](quickstart-linux)
+  3. [Quickstart guide for FreeBSD testers](quickstart-freebsd)
+  4. [Quickstart guide for Solaris/Illumos testors](quickstart-sunos)
+  5. [Standard command descriptions](standard-commands)
 
