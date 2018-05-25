@@ -17,6 +17,24 @@ tar -C / -xzf raven-sunos-bootstrap.tar.gz
 
 ## Quickstep 3: Update search paths
 
+As root, edit the profile to alter path
+```
+vi ~/.profile
+```
+
+e.g. change PATH from
+```
+export PATH=/usr/gnu/bin:/usr/bin:/usr/sbin:/sbin
+```
+to
+```
+export PATH=/raven/bin:/raven/sbin:/usr/gnu/bin:/usr/bin:/usr/sbin:/sbin
+```
+
+Then log out and log back in again.  Check.
+```
+printenv PATH
+```
 
     ===============================================
                         NOTE
