@@ -56,5 +56,5 @@ That should result in functional Ravenports build system.
 
 # Additional references:
 
-1. [Current list of available ports](http://ravenports.ironwolf.systems/catalog/)
+1. [Current list of available ports](http://www.ravenports.com/catalog/)
 2. [standard command descriptions](standard-commands)
