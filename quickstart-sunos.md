@@ -6,7 +6,7 @@ Ravenports requires bootstrapping on each supported platform.  Currently it has 
 
 A static version of pkg(8) has been built for Solaris 10u8 and later (including Illumos derivatives). It has been prepackaged along with an initial configuration file to allow for quick installation. To obtain the tarball:
 ```
-fetch http://www.ravenports.com/repository/raven-sunos-bootstrap.tar.gz
+wget http://www.ravenports.com/repository/raven-sunos-bootstrap.tar.gz
 ```
 ## Quickstep 2: Extract contents
 
