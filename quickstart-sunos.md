@@ -15,28 +15,40 @@ To extract the contents to /raven:
 tar -C / -xzf raven-sunos-bootstrap.tar.gz
 ```
 
-## Quickstep 3. Fetch repository information
+## Quickstep 3: Update search paths
+
+
+    ===============================================
+                        NOTE
+    ===============================================
+    Solaris/Illumos may contain the IPS package manager pkg in the search path,
+    e.g. /usr/bin/pkg.  This name conflicts with the ravenports manager.  It
+    may be a good idea to rename the existing pkg to "pkg-ips".  Likewise,
+    one may use "pkg-static" instead of /raven/sbin/pkg to avoid name pollution.
+    The examples below continue with the full path for clarity's sake.
+
+## Quickstep 4. Fetch repository information
 ```
 /raven/sbin/pkg upgrade
 ```
 
-## Quickstep 4. Install Ravenports metaport
+## Quickstep 5. Install Ravenports metaport
 ```
 /raven/sbin/pkg install -y ravenports-single-sunos
 ```
 
-## Quickstep 5. Configure Ravenadm
+## Quickstep 6. Configure Ravenadm
 ```
 /raven/bin/ravenadm configure
 ```
 The default configuration should be okay.  Just hit RETURN key.
 
-## Quickstep 6. Get latest version of ravenports
+## Quickstep 7. Get latest version of ravenports
 ```
 /raven/bin/ravenadm update-ports
 ```
 
-## Quickstep 7. Try building some port
+## Quickstep 8. Try building some port
 ```
 /raven/bin/ravenadm build libxml2
 ```
