@@ -12,36 +12,36 @@ fetch http://www.ravenports.com/repository/raven-sunos-bootstrap.tar.gz
 
 To extract the contents to /raven:
 ```
-sudo tar -C / -xzf raven-sunos-bootstrap.tar.gz
+tar -C / -xzf raven-sunos-bootstrap.tar.gz
 ```
 
 ## Quickstep 3. Fetch repository information
 ```
-sudo /raven/sbin/pkg upgrade
+/raven/sbin/pkg upgrade
 ```
 
 ## Quickstep 4. Install Ravenports metaport
 ```
-sudo /raven/sbin/pkg install -y ravenports-single-sunos
+/raven/sbin/pkg install -y ravenports-single-sunos
 ```
 
 ## Quickstep 5. Configure Ravenadm
 ```
-sudo /raven/bin/ravenadm configure
+/raven/bin/ravenadm configure
 ```
 The default configuration should be okay.  Just hit RETURN key.
 
 ## Quickstep 6. Get latest version of ravenports
 ```
-sudo /raven/bin/ravenadm update-ports
+/raven/bin/ravenadm update-ports
 ```
 
 ## Quickstep 7. Try building some port
 ```
-sudo /raven/bin/ravenadm build libxml2
+/raven/bin/ravenadm build libxml2
 ```
 ```
-sudo /raven/bin/ravenadm build less:color
+/raven/bin/ravenadm build less:color
 ```
 
 That should result in functional Ravenports build system.
