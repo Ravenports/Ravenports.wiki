@@ -30,6 +30,7 @@ to
 ```
 export PATH=/raven/bin:/raven/sbin:/usr/gnu/bin:/usr/bin:/usr/sbin:/sbin
 ```
+(or perhaps add that line to ~/.bashrc)
 
 Then log out and log back in again.  Check.
 ```
@@ -76,7 +77,14 @@ a script similar to this:
   /export/ravenpkgs
 ```
 
-Execute the script, then modify pkg's configuration similar to this:
+Execute the script. 
+
+## Quickstep 5. Install Ravenports metaport
+```
+/raven/sbin/pkg install -y ravenports-single-sunos
+```
+
+If using the workaround above, modify pkg's configuration similar to this:
 ```
 --- /raven/etc/pkg/repos/01_raven.conf.orig     2018-05-25 20:27:34
 +++ /raven/etc/pkg/repos/01_raven.conf
@@ -87,11 +95,6 @@ Execute the script, then modify pkg's configuration similar to this:
      priority : 0,
      enabled  : yes
  }
-```
-
-## Quickstep 5. Install Ravenports metaport
-```
-/raven/sbin/pkg install -y ravenports-single-sunos
 ```
 
 ## Quickstep 6. Configure Ravenadm
