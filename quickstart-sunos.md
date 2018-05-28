@@ -10,7 +10,7 @@ wget http://www.ravenports.com/repository/raven-sunos-bootstrap.tar.gz
 ```
 ## Quickstep 2: Extract contents
 
-To extract the contents to /raven:
+To extract the contents to /raven, e.g:
 ```
 tar -xzf raven-sunos-bootstrap.tar.gz -C /
 ```
@@ -77,14 +77,7 @@ a script similar to this:
   /export/ravenpkgs
 ```
 
-Execute the script. 
-
-## Quickstep 5. Install Ravenports metaport
-```
-/raven/sbin/pkg install -y ravenports-single-sunos
-```
-
-If using the workaround above, modify pkg's configuration similar to this:
+Execute the script, then modify pkg's configuration similar to this:
 ```
 --- /raven/etc/pkg/repos/01_raven.conf.orig     2018-05-25 20:27:34
 +++ /raven/etc/pkg/repos/01_raven.conf
@@ -95,6 +88,11 @@ If using the workaround above, modify pkg's configuration similar to this:
      priority : 0,
      enabled  : yes
  }
+```
+
+## Quickstep 5. Install Ravenports metaport
+```
+/raven/sbin/pkg install -y ravenports-single-sunos
 ```
 
 ## Quickstep 6. Configure Ravenadm
