@@ -60,6 +60,10 @@ executables are available during install time.
     ```
     does not work.  
 
+### Testing workaround, downloads entire repository
+***
+
+
 The current workaround is to use rsync and duplicate the
 remote repository locally as follows (assumes rsync already installed).  Create
 a script similar to this:
@@ -73,8 +77,17 @@ a script similar to this:
 ```
 
 Execute the script, then modify pkg's configuration similar to this:
-
-
+```
+--- /raven/etc/pkg/repos/01_raven.conf.orig     2018-05-25 20:27:34
++++ /raven/etc/pkg/repos/01_raven.conf
+@@ -1,5 +1,5 @@
+ Raven: {
+-    url      : http://www.ravenports.com/repository/${ABI},
++    url      : file:///export/ravenpkgs,
+     priority : 0,
+     enabled  : yes
+ }
+```
 
 ## Quickstep 5. Install Ravenports metaport
 ```
