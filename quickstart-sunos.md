@@ -49,9 +49,32 @@ executables are available during install time.
     The examples below continue with the full path for clarity's sake.
 
 ## Quickstep 4. Fetch repository information
+
+    ===============================================
+                        NOTE
+    ===============================================
+    Currently pkg's fetch mechanism is broken on SunOS (due to missing funopen
+    functionality).  Until this is fixed, the standard method
+    ```
+    /raven/sbin/pkg upgrade
+    ```
+    does not work.  
+
+The current workaround is to use rsync and duplicate the
+remote repository locally as follows (assumes rsync already installed).  Create
+a script similar to this:
 ```
-/raven/sbin/pkg upgrade
+#!/bin/sh
+
+/opt/csw/bin/rsync \
+  -av --delete \
+  rsync://muscles.dragonflybsd.org/ravenports/Solaris:10:amd64/ \
+  /export/ravenpkgs
 ```
+
+Execute the script, then modify pkg's configuration similar to this:
+
+
 
 ## Quickstep 5. Install Ravenports metaport
 ```
