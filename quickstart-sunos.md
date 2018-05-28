@@ -15,6 +15,14 @@ To extract the contents to /raven, e.g:
 tar -xzf raven-sunos-bootstrap.tar.gz -C /
 ```
 
+The following files should be installed now:
+```
+/raven/etc/pkg.conf
+/raven/etc/pkg/repos/01_raven.conf
+/raven/sbin/pkg
+/raven/sbin/pkg-static
+```
+
 ## Quickstep 3: Update search paths
 
 As root, edit the profile to alter path
