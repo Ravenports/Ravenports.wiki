@@ -103,6 +103,17 @@ Execute the script, then modify pkg's configuration similar to this:
 /raven/sbin/pkg install -y ravenports-single-sunos
 ```
 
+    ===============================================
+                        NOTE
+    ===============================================
+    Unlike BSD and Linux, Solaris cannot execute older system libraries in
+    chroot.  Trying to build packages with ravenadm on any platform other
+    that Solaris 10u8 will result in bad syscall errors.  However, all the
+    packages downloaded from the ravenports repositories will work fine
+    with the newer platform's system libraries, including Solaris 11 and
+    Illumos variants.  Building packages will require a dedicated sysroot
+    for the _exact_ platform being built.
+
 ## Quickstep 6. Configure Ravenadm
 ```
 /raven/bin/ravenadm configure
