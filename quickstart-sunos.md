@@ -72,7 +72,7 @@ executables are available during install time.
 ## Quickstep 4. Fetch repository information
 
 ```
-/raven/sbin/pkg-static upgrade
+/raven/sbin/pkg upgrade
 ```
 
 ## Quickstep 5. Install Ravenports metaport
