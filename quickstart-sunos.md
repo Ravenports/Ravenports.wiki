@@ -75,7 +75,7 @@ executables are available during install time.
 /raven/sbin/pkg upgrade
 ```
 
-## Quickstep 5. Install Ravenports metaport
+## Quickstep 5. Install a package
 ```
 /raven/sbin/pkg install -y vim-single-standard
 ```
