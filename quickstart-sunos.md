@@ -83,4 +83,5 @@ executables are available during install time.
 # Additional references:
 
 1. [Current list of available ports](http://www.ravenports.com/catalog/)
-2. [standard command descriptions](standard-commands)
+2. [Current packages (subset of available ports)](http://www.ravenports.com/repository/Solaris%3A10%3Aamd64/All/)
+3. [standard command descriptions](standard-commands)
