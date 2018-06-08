@@ -57,6 +57,15 @@ The default configuration should be okay.  Just hit RETURN key.
 
 That should result in functional Ravenports build system.
 
+## Quickset 8.  Update search paths and rc.conf directories
+
+Set ~/.profile, ~/.cshrc, etc files to add "/raven/sbin" and "/raven/bin" to the PATH environment variable.  You may also wish to remove "/usr/pkg/*" and even "/usr/local/*" paths at the same time.
+
+add the following to /etc/rc.conf file:
+```
+local_startup="/raven/etc/rc.d"
+```
+
 # Additional references:
 
 1. [Current list of available ports](http://www.ravenports.com/catalog/)
