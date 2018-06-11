@@ -21,23 +21,30 @@ sudo tar -C / -xzf raven-linux-bootstrap.tar.gz
 sudo /raven/sbin/pkg-static upgrade
 ```
 
-## Quickstep 4. Install Ravenports metaport
+## Quickstep 4. Add /raven to sudo paths
+
+Edit /etc/sudoers secure_path to add /raven directories, e.g.
+```
+Defaults   secure_path = /sbin:/bin:/usr/sbin:/usr/bin:/raven/sbin:/raven/bin
+```
+
+## Quickstep 5. Install Ravenports metaport
 ```
 sudo /raven/sbin/pkg-static install -y ravenports-single-linux
 ```
 
-## Quickstep 5. Configure Ravenadm
+## Quickstep 6. Configure Ravenadm
 ```
 sudo /raven/bin/ravenadm configure
 ```
 The default configuration should be okay.  Just hit RETURN key.
 
-## Quickstep 6. Get latest version of ravenports
+## Quickstep 7. Get latest version of ravenports
 ```
 sudo /raven/bin/ravenadm update-ports
 ```
 
-## Quickstep 7. Try building some port
+## Quickstep 8. Try building some port
 ```
 sudo /raven/bin/ravenadm build libxml2
 ```
