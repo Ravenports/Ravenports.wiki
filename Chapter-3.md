@@ -77,7 +77,7 @@ The NAMEBASE is a unique identifier for the base port.  Conventionally it matche
 ```
 NAMEBASE=               joe
 ```
-Requirements: single, mandatory
+Requirements: single, mandatory.  Characters are limited to a-z, A-Z, 0-9, "-", "_", and "." but the "." cannot be in the first position of the string.
 
 ### VERSION
 
