@@ -19,7 +19,7 @@ SITES[<download group]= GITHUB/<account>:<project>:<tag>
 ```
 SITES[<download group]= GITHUB/<account>:<project>:<tag>:<extract directory>
 ```
-Note that GH can be used as an abbreviation of GITHUB.  The first three components of the tuplet are required:
+The first three components of the tuplet are required:
 
 * account: Account name of the GitHub user hosting the project
 * project: Name of the project on GitHub
@@ -34,7 +34,6 @@ SITES[main]=            GITHUB/bapt:indexinfo:306dbc7
 ```
 SITES[main]=            GITHUB/jrmarino:synth:v1.68:new_wrkdir
 ```
-
 ### DISTFILE 
 
 The distribution file is a function of the github account, project and tagname.  All distfile from github have the following format: 
@@ -46,6 +45,17 @@ for example, a simple port with a single distfile always has this entry:
 DISTFILE[1]            generated:main
 ```
 This entry will be expanded to the actual filename in the internal makefile.
+
+### Private GITHUB repository support
+
+It is now possible to fetch tarballs from private repositories.
+The format is similar to public github repositories, but GITHUB_PRIVATE (or alternately GHPRIV), e.g.
+```
+SITES[main]=            GITHUB_PRIVATE/mycorp:secret-sauce:0115353c49b977e75d4890af4b241c73cfc361ff
+DISTFILE[1]            generated:main
+```
+Note that private tarballs have different top level folder formats that public ones.
+The public tarball will be a folder with the name ${PROJECT}-${GIVEN_HASH} but the private tarball will extract to ${ACCOUNT}-${PROJECT}-${32-CHARACTER-HASH}.  To iterate, even if a 7-character hash is passed through SITES, the hash will be converted to its full 32-character length.  Therefore it is practical to just pass the 32-character hash so the same variable can be used to define the DISTNAME variable.
 
 
 | Previous Chapter: [USES modules](../wiki/Chapter-10) | [home](Ravenporters_Guide) | Next Chapter: [Testing](../wiki/Chapter-12)  |
