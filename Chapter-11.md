@@ -57,6 +57,19 @@ DISTFILE[1]            generated:main
 Note that private tarballs have different top level folder formats that public ones.
 The public tarball will be a folder with the name ${PROJECT}-${GIVEN_HASH} but the private tarball will extract to ${ACCOUNT}-${PROJECT}-${32-CHARACTER-HASH}.  To iterate, even if a 7-character hash is passed through SITES, the hash will be converted to its full 32-character length.  Therefore it is practical to just pass the 32-character hash so the same variable can be used to define the DISTNAME variable.
 
+In order to work, security tokens have to be present for every ACCOUNT/PROJECT combination.  The tokens are generated in the user settings: https://github.com/settings/tokens .  Make sure at least "Full control of private repositories" is checked (which checks 4 subcategories).
+
+The token security file contains 1 line of a 32-character hash, and they (or symlinks) are placed at /raven/etc/ravenadm/tokens  e.g.
+```
+ls -al /raven/etc/ravenadm/tokens
+total 4
+drwxr-xr-x  2 root  wheel  512 Jun 14 17:02 .
+drwxr-xr-x  3 root  wheel  512 Jun 14 16:57 ..
+lrwxr-xr-x  1 root  wheel   44 Jun 14 17:02 mycorp-secret-sauce -> /home/marino/.github-security/token.jrmarino
+lrwxr-xr-x  1 root  wheel   44 Jun 14 17:01 mycorp-sessions -> /home/marino/.github-security/token.jrmarino
+
+```
+
 
 | Previous Chapter: [USES modules](../wiki/Chapter-10) | [home](Ravenporters_Guide) | Next Chapter: [Testing](../wiki/Chapter-12)  |
 | ----- |:-----:| -----:|
