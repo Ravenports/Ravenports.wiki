@@ -9,7 +9,7 @@ The following abbreviations may be used for SITES definitions.  They are always 
 | APACHE_JAKARTA          | | Apache SF (Jakarta project) | _site_/jakarta/**rest**/
 | PERL_CPAN | CPAN | Comprehensive Perl Archive Network | _site_/modules/by-module/**rest**/
 | GCC | | GNU Compiler Collection mirrors | _site_/**rest**/
-| GITHUB | GH | Github.org projects | _site_/**formatted-tuple**
+| GITHUB | | Github.org projects | _site_/**formatted-tuple**
 | GITHUB_CLOUD | GHC | Github.org cloud | _site_/**account**/**project**/
 | GNU | | gnu.org mirrors |  _site_/**rest**/
 | OPENBSD | | OpenBSD.org mirrors |  _site_/**rest**/
