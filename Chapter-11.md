@@ -70,6 +70,7 @@ lrwxr-xr-x  1 root  wheel   44 Jun 14 17:01 mycorp-sessions -> /home/marino/.git
 
 ```
 
+Remember, every $ACCOUNT-$PROJECT combination requires a security token.  It's common that one token will be able to access many repositories so symlinks are practical here.
 
 | Previous Chapter: [USES modules](../wiki/Chapter-10) | [home](Ravenporters_Guide) | Next Chapter: [Testing](../wiki/Chapter-12)  |
 | ----- |:-----:| -----:|
