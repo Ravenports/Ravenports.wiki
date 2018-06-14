@@ -16,6 +16,17 @@ The following abbreviations may be used for SITES definitions.  They are always 
 | GNOME | | Gnome project mirrors | _site_/**rest**/
 | GNU | | gnu.org mirrors |  _site_/**rest**/
 | GNUPG | | gnupg.org mirrors | _site_/**rest**/
+| ISC | | Internet Systems Consortium mirrors | _site_/**rest**/
+| MOZILLA | | Mozilla.org mirrors | _site_/**rest**/
+| MYSQL | | MySQL (Oracle) mirrors | _site_/**rest**/
 | OPENBSD | | OpenBSD.org mirrors |  _site_/**rest**/
+| PGSQL | | PostgreSQL.org mirrors | _site_/**rest**/
+| PHP | | PHP.net mirrors | _site_/**rest**/
+| PYPI | | Python package mirrors | _site_/**rest**/
+| RUBY | | ruby-lang.org mirrors | _site_/**rest**/
+| SAVANNAH | | GNU Savannah project mirrors | _site_/**rest**/
 | SOURCEFORGE | SF | Sourceforge.net (generic) | _site_/**rest**/
 | SOURCEWARE | | Sourceware.org mirrors | _site_/**rest**/
+| TOR | | Tor Project mirrors | _site_/**rest**/
+| UBUNTU | | Ubuntu project mirrors | _site_/**rest**/
+| XORG | | X.org project mirrors | _site_/**rest**/
