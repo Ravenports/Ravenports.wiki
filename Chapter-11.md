@@ -72,5 +72,11 @@ lrwxr-xr-x  1 root  wheel   44 Jun 14 17:01 mycorp-sessions -> /home/marino/.git
 
 Remember, every $ACCOUNT-$PROJECT combination requires a security token.  It's common that one token will be able to access many repositories so symlinks are practical here.
 
+## Gitlab retrieval
+
+Downloading tarballs from Gitlab.com works very similarly to github.  Rather than prefix the site with "GITHUB/", use "GITLAB/" instead.  As with github, either a commit hash or a tag may be used.
+
+The tags with leading 'v' characters and plus signs will not be transformed by githab.  If the account or project has a weird character in it, it may have to be converted to URL encoding in order to get retrieval to work.
+
 | Previous Chapter: [USES modules](../wiki/Chapter-10) | [home](Ravenporters_Guide) | Next Chapter: [Testing](../wiki/Chapter-12)  |
 | ----- |:-----:| -----:|
