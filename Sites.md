@@ -10,9 +10,10 @@ The following abbreviations may be used for SITES definitions.  They are always 
 | PERL_CPAN | CPAN | Comprehensive Perl Archive Network | _site_/modules/by-module/**rest**/
 | FREELOCAL | | FreeBSD's developer pages | _site_/**rest**/
 | GCC | | GNU Compiler Collection mirrors | _site_/**rest**/
-| GITHUB | | Github.org projects | _site_/**formatted-tuple**
+| GITHUB | | Github.org projects | **generated-from-tuplet**
 | GITHUB_CLOUD | GHC | Github.org cloud | _site_/**account**/**project**/
-| GITHUB_PRIVATE | GHPRIV | Private repositories at Github.org | _site_/**formatted-tuple**
+| GITHUB_PRIVATE | GHPRIV | Private repositories at Github.org | **generated-from-tuplet**
+| GITLAB | | Public repositories at Gitlab.com | **generated-from-duplet/tuplet**
 | GNOME | | Gnome project mirrors | _site_/**rest**/
 | GNU | | gnu.org mirrors |  _site_/**rest**/
 | GNUPG | | gnupg.org mirrors | _site_/**rest**/
