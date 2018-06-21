@@ -12,19 +12,16 @@ Note: There are two reasons the existing pkg(8) isn't used:
 
 The ravenports repository is wildly distinct from the standard DPorts repositories, so having one pkg(8) handling both can easily lead to stock DPorts packages getting removed.  The major reason is that Ravenports packages are compressed with the Zstandard algorithm which the stock pkg(8) does not recognize.
 
-    Note: The original test repository (xz-compressed) at http://muscles.dragonflybsd.org/misc/Ravenports/
-          is no longer updated and will be removed in the future.
-
 ## Quickstep 2. Extract contents
 
 To extract the contents to /raven:
 
 tar -C / -xzf raven-dragonfly-bootstrap.tar.gz
 
-edit /raven/etc/pkg.conf to add the following line:
-```
-ABI = "dragonfly:5.0:x86:64";
-```
+~edit /raven/etc/pkg.conf to add the following line:~  
+~ABI = "dragonfly:5.0:x86:64";~  (now present in provided pkg.conf)
+
+
 
 ## Quickstep 3. Fetch repository information
 ```
