@@ -11,6 +11,7 @@ Welcome to the Ravenports wiki!
 
 ### Ravenports around the internet
 
+1. [eerielinux article: Ravenports: A modern, cross-platform package solution](https://eerielinux.wordpress.com/2018/06/30/ravenports-a-modern-cross-platform-package-solution/)
 1. [Distrowatch headline: Cross-platform ports with Ravenports](https://distrowatch.com/dwres.php?resource=showheadline&story=4175)
 1. [Distrowatch article: Building software with Ravenports](https://distrowatch.com/weekly.php?issue=20171023#tips)
 1. [NTECS Consulting: My first contribution to Ravenports](https://www.ntecs.de/blog/2017-10-28-my-first-contribution-to-ravenports/)
