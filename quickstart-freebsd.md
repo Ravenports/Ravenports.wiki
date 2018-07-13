@@ -54,7 +54,7 @@ The default configuration should be okay.  Just hit RETURN key.
 
 That should result in functional Ravenports build system.
 
-## Quickset 8.  Update search paths and rc.conf directories
+## Quickstep 8.  Update search paths and rc.conf directories
 
 Set ~/.profile, ~/.cshrc, etc files to add "/raven/sbin" and "/raven/bin" to the PATH environment variable.  You may also wish to remove "/usr/local/*" paths at the same time if FreeBSD ports will no longer be used.
 
@@ -62,6 +62,13 @@ add the following to /etc/rc.conf file:
 ```
 local_startup="/raven/etc/rc.d"
 ```
+
+## Quickstep 9.  Disable system pkg bootstrap
+
+FreeBSD is unique in that it comes with /usr/sbin/pkg which functions to bootstrap the pkg program.  Unfornately, even with /raven in the PATH, this system program is executed before /raven/sbin/pkg.
+
+For users that want to use ravenports exclusively, you may want to rename /usr/sbin/pkg (e.g. /usr/sbin/pkg.system).
+Alternatively you may wish to set an alias, or just specify pkg-static for ravenports.  This program is unique to ravenports and never suffers from ambiguity.
 
 # Additional references:
 
