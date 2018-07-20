@@ -1,6 +1,6 @@
 # Quickstart guide for FreeBSD testing
 
-Ravenports requires bootstrapping on each supported platform.  Currently it has been bootstrapped for FreeBSD64, DragonFly x86_64 and Linux x86_64.
+Ravenports requires bootstrapping on each supported platform.  Currently it has been bootstrapped for FreeBSD amd64, DragonFly x86_64, Linux x86_64 and Solaris/Illumos.
 
 ## Quickstep 1.  Obtain bootstrap pkg(8) for FreeBSD
 
@@ -30,7 +30,7 @@ tar -C / -xzf raven-freebsd64-bootstrap.tar.gz
 
 ## Quickstep 4. Install Ravenports metaport
 ```
- /raven/sbin/pkg-static install -y ravenports-single-freebsd64
+ /raven/sbin/pkg-static install -y ravenports-single-freebsd_amd64
 ```
 
 ## Quickstep 5. Configure Ravenadm
