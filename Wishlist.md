@@ -17,3 +17,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | x11-fm/thunar  | Peeter M.  | for desktop |
 | x11/xfce4-terminal  | Peeter M.  | for desktop |
 | www/chromium  | Peeter M.  | for desktop |
+| latest firefox | many | blocked by lack of rust compiler |
