@@ -18,3 +18,8 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | x11/xfce4-terminal  | Peeter M.  | for desktop |
 | www/chromium  | Peeter M.  | for desktop |
 | latest firefox | many | blocked by lack of rust compiler |
+| https://github.com/svn2github/abc | gautier d.M | ada |
+| https://github.com/svn2github/apdf | gautier d.M | ada |
+| https://github.com/svn2github/globe_3d | gautier d.M | ada |
+| https://github.com/svn2github/mathpaqs | gautier d.M | ada |
+| https://github.com/svn2github/p2ada | gautier d.M | ada |
