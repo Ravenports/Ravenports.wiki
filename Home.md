@@ -9,6 +9,9 @@ Welcome to the Ravenports wiki!
 1. [Switching to Ravenports on *BSD](Switch_Example)
 1. [Setting up lumina desktop](Lumina_Example)
 
+## Requests
+1. [List of software people want added](Wishlist)
+
 ### Ravenports around the internet
 
 1. [eerielinux article: Ravenports: Status update and the Dragonfly case](https://eerielinux.wordpress.com/2018/07/30/ravenports-status-update-and-the-dragonfly-case/)
