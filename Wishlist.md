@@ -10,3 +10,10 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | postfix               | Michael N. | per DF-users |
 | opensmtpd             | Michael N. | per DF-users |
 | rspamd                | Michael N. | per DF-users | 
+| recoll                | ML Wilson  | per personal email |
+| print/texlive-full    | Peeter M.  | for desktop |
+| graphics/okular  | Peeter M.  | for desktop |
+| irc/hexchat  | Peeter M.  | for desktop |
+| x11-fm/thunar  | Peeter M.  | for desktop |
+| x11/xfce4-terminal  | Peeter M.  | for desktop |
+| www/chromium  | Peeter M.  | for desktop |
