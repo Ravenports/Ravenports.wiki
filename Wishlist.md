@@ -7,11 +7,13 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | exim                  | Andrey O. | mail server | 
 | cyrus sasl            | Andrey O. | mail server | 
 | cyrus imap            | Andrey O. | mail server | 
+| imapsync              | Andrey O. | mail server | 
 | nginx njs             | Andrey O. | web server | 
 | nginx unit            | Andrey O. | web server | 
 | nsd                   | Andrey O. | dns server | 
 | mupdf-tools           | Andrey O. | pdf manipulatin tools | 
 | graphicsmagick        | Andrey O. | image manipulatin tool | 
+| memcached             | Andrey O. | memcache | 
 | net/isc-dhcp43-server | Justin S. | needed for DF nrelease | 
 | sysutils/cdrtools     | Justin S. | needed for DF nrelease |
 | dovecot               | Michael N. | per DF-users |
