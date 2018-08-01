@@ -4,6 +4,11 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 
 | FPC Port / Software   | Requested by | Comment |
 | :-----                | :----        | :----   |
+| exim                  | Andrey O. | mail server | 
+| cyrus sasl            | Andrey O. | mail server | 
+| cyrus imap            | Andrey O. | mail server | 
+| nginx njs             | Andrey O. | web server | 
+| nginx unit            | Andrey O. | web server | 
 | net/isc-dhcp43-server | Justin S. | needed for DF nrelease | 
 | sysutils/cdrtools     | Justin S. | needed for DF nrelease |
 | dovecot               | Michael N. | per DF-users |
