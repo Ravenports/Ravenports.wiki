@@ -13,16 +13,17 @@ update order:
 5. build ravensys-root
 6. build latest ravenadm
 7. move /raven/share/raven => /raven/share/raven.gccX
-7. pkd add ravensys-root, ravensys-toolchain
-8. replace ravenadm
-9. rename package directory
-10. "test" binutils:ravensys
-11. "test" gccx
-12. build ravensys-toolchain
-13. build ravensys-root:variant
-14. replace ravensys-root, ravensys-toolchain
-15. clear package directory
-16. clear ccache
-17. build everything
+8. pkg remove ravensys-root-* ravensys-toolchain-*
+9. pkd add ravensys-root, ravensys-toolchain
+10. replace ravenadm
+11. rename package directory
+12. "test" binutils:ravensys
+13. "test" gccx
+14. build ravensys-toolchain
+15. build ravensys-root:variant
+16. replace ravensys-root, ravensys-toolchain
+17. clear package directory
+18. clear ccache
+19. build everything
 
 ```
