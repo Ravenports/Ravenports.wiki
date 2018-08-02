@@ -25,7 +25,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | graphics/okular  | Peeter M.  | for desktop |
 | irc/hexchat  | Peeter M.  | for desktop |
 | x11-fm/thunar  | Peeter M.  | for desktop |
-| ~x11/xfce4-terminal~  | ~Peeter M.~  | **done / committed** |
 | www/chromium  | Peeter M.  | for desktop |
 | latest firefox | many | blocked by lack of rust compiler |
 | https://github.com/svn2github/abc | gautier d.M | ada |
@@ -33,3 +32,9 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | https://github.com/svn2github/globe_3d | gautier d.M | ada |
 | https://github.com/svn2github/mathpaqs | gautier d.M | ada |
 | https://github.com/svn2github/p2ada | gautier d.M | ada |
+
+## Ports accomplished (removed from wishlist)
+
+| FPC Port / Software   | Requested by |
+| :-----                | :----        |
+| ~x11/xfce4-terminal~  | Peeter M.  |
