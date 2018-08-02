@@ -25,7 +25,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | graphics/okular  | Peeter M.  | for desktop |
 | irc/hexchat  | Peeter M.  | for desktop |
 | x11-fm/thunar  | Peeter M.  | for desktop |
-| x11/xfce4-terminal  | Peeter M.  | assigned: kraileth |
+| **x11/xfce4-terminal**  | **Peeter M.**  | **done / committed** |
 | www/chromium  | Peeter M.  | for desktop |
 | latest firefox | many | blocked by lack of rust compiler |
 | https://github.com/svn2github/abc | gautier d.M | ada |
