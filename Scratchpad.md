@@ -19,7 +19,7 @@ update order:
 11. rename package directory
 12. clear ccache
 13. "test" binutils:ravensys
-14. "test" gccx
+14. "test" gccx (check bootstrap re-enabled)
 15. build ravensys-toolchain
 16. build ravensys-root:variant
 17. replace ravensys-root, ravensys-toolchain
