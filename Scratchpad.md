@@ -17,13 +17,13 @@ update order:
 9. pkd add ravensys-root, ravensys-toolchain
 10. replace ravenadm
 11. rename package directory
-12. "test" binutils:ravensys
-13. "test" gccx
-14. build ravensys-toolchain
-15. build ravensys-root:variant
-16. replace ravensys-root, ravensys-toolchain
-17. clear package directory
-18. clear ccache
+12. clear ccache
+13. "test" binutils:ravensys
+14. "test" gccx
+15. build ravensys-toolchain
+16. build ravensys-root:variant
+17. replace ravensys-root, ravensys-toolchain
+18. clear package directory
 19. build everything
 
 ```
