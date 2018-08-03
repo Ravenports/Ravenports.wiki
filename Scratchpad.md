@@ -7,8 +7,8 @@ This is a catch-all location to store notes.  It's not meant for source ports do
 ```
 update order:
 1. update ravenports source
-2. build gccX (disable-bootstrap?)
-3. build binutils:ravensys
+2. build binutils:ravensys
+3. build gccX (disable-bootstrap?)
 4. build ravensys-toolchain
 5. build ravensys-root
 6. build latest ravenadm
