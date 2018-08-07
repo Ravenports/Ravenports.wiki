@@ -21,11 +21,11 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | opensmtpd             | Michael N. | per DF-users |
 | rspamd                | Michael N. | per DF-users | 
 | recoll                | ML Wilson  | per personal email |
-| print/texlive-full    | Peeter M.  | for desktop |
+| print/texlive-full    | Peeter M. / Uwe. M | for desktop |
 | graphics/okular  | Peeter M.  | for desktop |
 | irc/hexchat  | Peeter M.  | for desktop |
 | x11-fm/thunar  | Peeter M.  | for desktop |
-| www/chromium  | Peeter M.  | for desktop |
+| www/chromium  | Peeter M. / Uwe. M | for desktop |
 | latest firefox | many | blocked by lack of rust compiler |
 | https://github.com/svn2github/abc | gautier d.M | ada |
 | https://github.com/svn2github/apdf | gautier d.M | ada |
@@ -49,7 +49,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | syslog-ng | Predrag P. | server essentials |
 | lsof | Predrag P. | server essentials (os-specific)|
 | clamav | Predrag P. | server essentials |
-| mupdf | Predrag P. | trivial |
+| mupdf | Predrag P. / Uwe M. | trivial |
 | unison | Predrag P. | trivial |
 | scrypt | Predrag P. | trivial |
 | lynx | Predrag P. | trivial |
@@ -59,6 +59,29 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ssvnc | Predrag P. | trivial |
 | rdesktop | Predrag P. | trivial |
 | acme-tiny | Predrag P. | trivial |
+| mariadb101 | Uwe M. | server
+| darktable | Uwe M. | desktop |
+| dia | Uwe M. | desktop |
+| docbook-utils | Uwe M. | desktop |
+| dvd+rw-tools | Uwe M. | desktop |
+| dwm | Uwe M. | desktop |
+| eclipse | Uwe M. | JAVA!! |
+| gimp | Uwe M. | desktop |
+| password-store | Uwe M. | desktop |
+| psutils | Uwe M. | desktop |
+| rdesktop or freerdp | Uwe M. | desktop |
+| rofi | Uwe M. | desktop |
+| rox-filer | Uwe M. | desktop |
+| slim | Uwe M. | desktop |
+| terminus-font | Uwe M. | desktop |
+| vimb | Uwe M. | desktop |
+| vpnc | Uwe M. | desktop |
+| webfonts | Uwe M. | desktop |
+| wifimgr | Uwe M. | desktop |
+| xbindkeys | Uwe M. | desktop |
+| de-ding | Uwe M. | desktop |
+| fish (the shell) | Uwe M. | desktop |
+| qiv | Uwe M. | desktop |
 
 ## Ports accomplished (removed from wishlist)
 
