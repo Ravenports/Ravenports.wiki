@@ -32,6 +32,33 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | https://github.com/svn2github/globe_3d | gautier d.M | ada |
 | https://github.com/svn2github/mathpaqs | gautier d.M | ada |
 | https://github.com/svn2github/p2ada | gautier d.M | ada |
+| smartmontools | Predrag P. | server essentials |
+| net-snmp | Predrag P. | server essentials |
+| nfdump | Predrag P. | server essentials |
+| nfsen | Predrag P. | server essentials |
+| bro | Predrag P. | server essentials |
+| rrdtool | Predrag P. | server essentials |
+| apcupsd | Predrag P. | server essentials |
+| nut | Predrag P. | server essentials |
+| collectd | Predrag P. | server essentials |
+| influxdb | Predrag P. | server essentials |
+| grafana | Predrag P. | server essentials |
+| ipmitool | Predrag P. | server essentials |
+| monit | Predrag P. | server essentials |
+| librenms | Predrag P. | server essentials |
+| syslog-ng | Predrag P. | server essentials |
+| lsof | Predrag P. | server essentials (os-specific)|
+| clamav | Predrag P. | server essentials |
+| mupdf | Predrag P. | trivial |
+| unison | Predrag P. | trivial |
+| scrypt | Predrag P. | trivial |
+| lynx | Predrag P. | trivial |
+| duplicity | Predrag P. | trivial |
+| borgbackup | Predrag P. | trivial |
+| rsnapshot | Predrag P. | trivial |
+| ssvnc | Predrag P. | trivial |
+| rdesktop | Predrag P. | trivial |
+| acme-tiny | Predrag P. | trivial |
 
 ## Ports accomplished (removed from wishlist)
 
