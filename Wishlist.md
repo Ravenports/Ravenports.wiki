@@ -14,7 +14,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | mupdf-tools           | Andrey O. | pdf manipulatin tools | 
 | graphicsmagick        | Andrey O. | image manipulatin tool | 
 | memcached             | Andrey O. | memcache | 
-| net/isc-dhcp43-server | Justin S. | needed for DF nrelease | 
 | sysutils/cdrtools     | Justin S. | needed for DF nrelease |
 | dovecot               | Michael N. | per DF-users |
 | postfix               | Michael N. | per DF-users |
@@ -85,6 +84,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 
 ## Ports accomplished (removed from wishlist)
 
-| FPC Port / Software   | Requested by |
-| :-----                | :----        |
+| FPC Port / Software   | Requested by | Comment |
+| :-----                | :----        | :----   |
 | ~x11/xfce4-terminal~  | Peeter M.  |
+| ~net/isc-dhcp43-server~ | Justin S. | name=dhcp, needed for DF nrelease | 
