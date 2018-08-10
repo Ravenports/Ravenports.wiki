@@ -13,7 +13,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | mupdf-tools           | Andrey O. | pdf manipulatin tools | 
 | graphicsmagick        | Andrey O. | image manipulatin tool | 
 | memcached             | Andrey O. | memcache | 
-| sysutils/cdrtools     | Justin S. | needed for DF nrelease |
 | dovecot               | Michael N. | per DF-users |
 | postfix               | Michael N. | per DF-users |
 | opensmtpd             | Michael N. | per DF-users |
@@ -87,4 +86,5 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | :-----                | :----        | :----   |
 | ~x11/xfce4-terminal~  | Peeter M.  |
 | ~net/isc-dhcp43-server~ | Justin S. | name=dhcp, needed for DF nrelease |
+| ~sysutils/cdrtools~     | Justin S. | needed for DF nrelease |
 | ~nginx njs~             | Andrey O. | was already done (part of nginx:loaded) |  
