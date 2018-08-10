@@ -7,7 +7,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | exim                  | Andrey O. | mail server | 
 | cyrus sasl            | Andrey O. | mail server | 
 | cyrus imap            | Andrey O. | mail server | 
-| imapsync              | Andrey O. | mail server | 
 | www/unit (nginx)      | Andrey O. | web server | 
 | nsd                   | Andrey O. | dns server | 
 | mupdf-tools           | Andrey O. | pdf manipulatin tools | 
@@ -88,3 +87,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~net/isc-dhcp43-server~ | Justin S. | name=dhcp, needed for DF nrelease |
 | ~sysutils/cdrtools~     | Justin S. | needed for DF nrelease |
 | ~nginx njs~             | Andrey O. | was already done (part of nginx:loaded) |  
+| ~imapsync~              | Andrey O. | mail server | 
