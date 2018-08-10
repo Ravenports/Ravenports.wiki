@@ -8,7 +8,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | cyrus sasl            | Andrey O. | mail server | 
 | cyrus imap            | Andrey O. | mail server | 
 | imapsync              | Andrey O. | mail server | 
-| nginx njs             | Andrey O. | web server | 
 | nginx unit            | Andrey O. | web server | 
 | nsd                   | Andrey O. | dns server | 
 | mupdf-tools           | Andrey O. | pdf manipulatin tools | 
@@ -87,4 +86,5 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | FPC Port / Software   | Requested by | Comment |
 | :-----                | :----        | :----   |
 | ~x11/xfce4-terminal~  | Peeter M.  |
-| ~net/isc-dhcp43-server~ | Justin S. | name=dhcp, needed for DF nrelease | 
+| ~net/isc-dhcp43-server~ | Justin S. | name=dhcp, needed for DF nrelease |
+| ~nginx njs~             | Andrey O. | was already done (part of nginx:loaded) |  
