@@ -8,7 +8,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | cyrus sasl            | Andrey O. | mail server | 
 | cyrus imap            | Andrey O. | mail server | 
 | imapsync              | Andrey O. | mail server | 
-| nginx unit            | Andrey O. | web server | 
+| www/unit (nginx)      | Andrey O. | web server | 
 | nsd                   | Andrey O. | dns server | 
 | mupdf-tools           | Andrey O. | pdf manipulatin tools | 
 | graphicsmagick        | Andrey O. | image manipulatin tool | 
