@@ -68,7 +68,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | rofi | Uwe M. | desktop |
 | rox-filer | Uwe M. | desktop |
 | slim | Uwe M. | desktop |
-| terminus-font | Uwe M. | desktop |
 | vimb | Uwe M. | desktop |
 | vpnc | Uwe M. | desktop |
 | webfonts | Uwe M. | desktop |
@@ -88,3 +87,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~nginx njs~             | Andrey O. | was already done (part of nginx:loaded) |  
 | ~imapsync~              | Andrey O. | mail server | 
 | ~nsd~                   | Andrey O. | dns server | 
+| ~terminus-font~ | Uwe M. | ttf version added too|
