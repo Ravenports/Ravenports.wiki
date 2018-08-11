@@ -8,7 +8,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | cyrus sasl            | Andrey O. | mail server | 
 | cyrus imap            | Andrey O. | mail server | 
 | www/unit (nginx)      | Andrey O. | web server | 
-| nsd                   | Andrey O. | dns server | 
 | mupdf-tools           | Andrey O. | pdf manipulatin tools | 
 | graphicsmagick        | Andrey O. | image manipulatin tool | 
 | memcached             | Andrey O. | memcache | 
@@ -88,3 +87,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~sysutils/cdrtools~     | Justin S. | needed for DF nrelease |
 | ~nginx njs~             | Andrey O. | was already done (part of nginx:loaded) |  
 | ~imapsync~              | Andrey O. | mail server | 
+| ~nsd~                   | Andrey O. | dns server | 
