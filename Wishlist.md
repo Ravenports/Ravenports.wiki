@@ -12,7 +12,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | graphicsmagick        | Andrey O. | image manipulatin tool | 
 | memcached             | Andrey O. | memcache | 
 | dovecot               | Michael N. | per DF-users |
-| postfix               | Michael N. | per DF-users |
 | opensmtpd             | Michael N. | per DF-users |
 | rspamd                | Michael N. | per DF-users | 
 | recoll                | ML Wilson  | per personal email |
@@ -88,3 +87,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~imapsync~              | Andrey O. | mail server | 
 | ~nsd~                   | Andrey O. | dns server | 
 | ~terminus-font~ | Uwe M. | ttf version added too|
+| ~postfix~               | Michael N. | per DF-users |
