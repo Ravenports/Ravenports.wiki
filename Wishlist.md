@@ -8,7 +8,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | cyrus imap            | Andrey O. | mail server | 
 | www/unit (nginx)      | Andrey O. | web server | 
 | mupdf-tools           | Andrey O. | pdf manipulatin tools | 
-| graphicsmagick        | Andrey O. | image manipulatin tool | 
+| graphicsmagick        | Andrey O. | image manipulatin tool | JRM
 | dovecot               | Michael N. | per DF-users | JRM
 | opensmtpd             | Michael N. | per DF-users |
 | rspamd                | Michael N. | per DF-users | 
