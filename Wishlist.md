@@ -7,13 +7,12 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | exim                  | Andrey O. | mail server | 
 | cyrus imap            | Andrey O. | mail server | 
 | www/unit (nginx)      | Andrey O. | web server | 
-| mupdf-tools           | Andrey O. | pdf manipulatin tools | 
 | graphicsmagick        | Andrey O. | image manipulatin tool | JRM
 | dovecot               | Michael N. | per DF-users | JRM
 | opensmtpd             | Michael N. | per DF-users |
 | rspamd                | Michael N. | per DF-users | 
 | recoll                | ML Wilson  | per personal email |
-| print/texlive-full    | Peeter M. / Uwe. M | for desktop |
+| print/texlive-full    | Peeter M. / Uwe. M / Andrey O. | for desktop |
 | graphics/okular  | Peeter M.  | for desktop |
 | irc/hexchat  | Peeter M.  | for desktop |
 | x11-fm/thunar  | Peeter M.  | for desktop |
