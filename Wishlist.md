@@ -9,7 +9,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | www/unit (nginx)      | Andrey O. | web server | 
 | mupdf-tools           | Andrey O. | pdf manipulatin tools | 
 | graphicsmagick        | Andrey O. | image manipulatin tool | 
-| dovecot               | Michael N. | per DF-users |
+| dovecot               | Michael N. | per DF-users | JRM
 | opensmtpd             | Michael N. | per DF-users |
 | rspamd                | Michael N. | per DF-users | 
 | recoll                | ML Wilson  | per personal email |
