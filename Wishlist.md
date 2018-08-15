@@ -70,7 +70,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | wifimgr | Uwe M. | desktop |
 | xbindkeys | Uwe M. | desktop |
 | de-ding | Uwe M. | desktop |
-| fish (the shell) | Uwe M. | desktop |
 | qiv | Uwe M. | desktop |
 
 ## Ports accomplished (removed from wishlist)
@@ -87,3 +86,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~postfix~               | Michael N. | per DF-users |
 | ~cyrus sasl~            | Andrey O. | mail server | 
 | ~memcached~             | Andrey O. | memcache | 
+| ~fish (the shell)~      | Uwe M. | desktop |
