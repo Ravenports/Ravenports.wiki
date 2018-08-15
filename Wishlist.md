@@ -5,12 +5,10 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | FPC Port / Software   | Requested by | Comment | Grabbed |
 | :-----                | :----        | :----   | :----   |
 | exim                  | Andrey O. | mail server | 
-| cyrus sasl            | Andrey O. | mail server | JRM |
 | cyrus imap            | Andrey O. | mail server | 
 | www/unit (nginx)      | Andrey O. | web server | 
 | mupdf-tools           | Andrey O. | pdf manipulatin tools | 
 | graphicsmagick        | Andrey O. | image manipulatin tool | 
-| memcached             | Andrey O. | memcache | JRM |
 | dovecot               | Michael N. | per DF-users |
 | opensmtpd             | Michael N. | per DF-users |
 | rspamd                | Michael N. | per DF-users | 
@@ -88,3 +86,5 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~nsd~                   | Andrey O. | dns server | 
 | ~terminus-font~ | Uwe M. | ttf version added too|
 | ~postfix~               | Michael N. | per DF-users |
+| ~cyrus sasl~            | Andrey O. | mail server | 
+| ~memcached~             | Andrey O. | memcache | 
