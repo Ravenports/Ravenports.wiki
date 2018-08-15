@@ -12,7 +12,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | opensmtpd             | Michael N. | per DF-users |
 | rspamd                | Michael N. | per DF-users | 
 | recoll                | ML Wilson  | per personal email |
-| print/texlive-full    | Peeter M. / Uwe. M / Andrey O. | for desktop |
+| print/texlive-full    | Peeter M. / Uwe. M | for desktop |
 | graphics/okular  | Peeter M.  | for desktop |
 | irc/hexchat  | Peeter M.  | for desktop |
 | x11-fm/thunar  | Peeter M.  | for desktop |
@@ -40,7 +40,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | syslog-ng | Predrag P. | server essentials |
 | lsof | Predrag P. | server essentials (os-specific)|
 | clamav | Predrag P. | server essentials |
-| mupdf | Predrag P. / Uwe M. | trivial |
+| mupdf | Predrag P. / Uwe M. / Andrey O. | trivial |
 | unison | Predrag P. | trivial |
 | scrypt | Predrag P. | trivial |
 | lynx | Predrag P. | trivial |
