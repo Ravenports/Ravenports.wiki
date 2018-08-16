@@ -40,7 +40,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | syslog-ng | Predrag P. | server essentials |
 | lsof | Predrag P. | server essentials (os-specific)|
 | clamav | Predrag P. | server essentials |
-| mupdf | Predrag P. / Uwe M. / Andrey O. | trivial | JRM
 | unison | Predrag P. | trivial |
 | scrypt | Predrag P. | trivial |
 | lynx | Predrag P. | trivial |
@@ -87,3 +86,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~cyrus sasl~            | Andrey O. | mail server | 
 | ~memcached~             | Andrey O. | memcache | 
 | ~fish (the shell)~      | Uwe M. | desktop |
+| ~mupdf~ | Predrag P. / Uwe M. / Andrey O. | 
