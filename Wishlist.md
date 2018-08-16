@@ -86,4 +86,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~cyrus sasl~            | Andrey O. | mail server | 
 | ~memcached~             | Andrey O. | memcache | 
 | ~fish (the shell)~      | Uwe M. | desktop |
-| ~mupdf~ | Predrag P. / Uwe M. / Andrey O. | 
+| ~mupdf~ | many | 
