@@ -71,6 +71,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | de-ding | Uwe M. | desktop |
 | qiv | Uwe M. | desktop |
 | www/radicale2 | Aaron L. | Simple CardDAV/CalDAV server in Python |
+| net/shadowsocks-libev | Aaron L. | SOCKS server to bypass the GFW |
 
 ## Ports accomplished (removed from wishlist)
 
