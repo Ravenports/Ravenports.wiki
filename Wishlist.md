@@ -82,6 +82,8 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | sysutils/ansible | Aaron L. | Config management automation tool in Python |
 | accessibility/redshift | Aaron L. | Adjust the color temperature of screen |
 | chinese/fcitx | Aaron L. | Chinese input method |
+| mail/claws-mail | Aaron L. | Lightweight mail client |
+| deskutils/py-vdirsyncer | Aaron L. | CardDAV/CalDAV sync tool |
 | net-im/tox | Leonid B. | chat protocol library |
 | toxic | Leonid B. | desktop |
 | qutebrowser | Leonid B. | desktop |
