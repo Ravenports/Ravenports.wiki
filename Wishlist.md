@@ -73,6 +73,8 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | www/radicale2 | Aaron L. | Simple CardDAV/CalDAV server in Python |
 | net/shadowsocks-libev | Aaron L. | SOCKS server to bypass the GFW |
 | irc/znc | Aaron L. | IRC bouncer |
+| irc/weechat | Aaron L. | IRC client (CLI) |
+| irc/hexchat | Aaron L. | IRC client (GUI) |
 | mail/opendkim | Aaron L. | OpenDKIM server for mail service |
 | mail/dovecot-pigeonhole | Aaron L.   | Sieve support |
 | net/mosh | Aaron L. | Mobile shell as an SSH alternative |
