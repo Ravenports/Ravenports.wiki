@@ -9,7 +9,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | www/unit (nginx)      | Andrey O. | web server | 
 | graphics/ImageMagick7 | Andrey O. / Aaron L. | image manipulatin tool | JRM
 | dovecot               | Michael N. | per DF-users | JRM
-| opensmtpd             | Michael N. | per DF-users |
+| opensmtpd             | Michael N. / Leonid B. | per DF-users |
 | rspamd                | Michael N. | per DF-users | 
 | recoll                | ML Wilson  | per personal email |
 | print/texlive-full    | Peeter M. / Uwe. M | for desktop |
@@ -42,7 +42,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | clamav | Predrag P. | server essentials |
 | unison | Predrag P. | trivial |
 | scrypt | Predrag P. | trivial |
-| lynx | Predrag P. | trivial |
+| lynx | Predrag P. / Leonid B. | trivial |
 | duplicity | Predrag P. | trivial |
 | borgbackup | Predrag P. | trivial |
 | rsnapshot | Predrag P. | trivial |
@@ -91,6 +91,9 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | qutebrowser | Leonid B. | desktop |
 | rust | Leonid B. | programming language |
 | cvs and opencvs | Leonid B. | version control system |
+| mutt | Leonid B. | trivial |
+| mail/fdm | Leonid B. | trivial |
+| openiked | Leonid B. | trivial |
 
 ## Ports accomplished (removed from wishlist)
 
