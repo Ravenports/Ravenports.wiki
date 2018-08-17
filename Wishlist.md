@@ -94,6 +94,10 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | mutt | Leonid B. | trivial |
 | mail/fdm | Leonid B. | trivial |
 | openiked | Leonid B. | trivial |
+| graphics/xv | Leonid B. | trivial |
+| www/links | Leonid B. | trivial |
+| ksh | Leonid B. | trivial, I think ksh from OpenBSD is most preferable |
+| audio/siren | Leonid B. | trivial |
 
 ## Ports accomplished (removed from wishlist)
 
