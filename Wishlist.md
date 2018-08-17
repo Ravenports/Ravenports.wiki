@@ -72,7 +72,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | qiv | Uwe M. | desktop |
 | www/radicale2 | Aaron L. | Simple CardDAV/CalDAV server in Python |
 | net/shadowsocks-libev | Aaron L. | SOCKS server to bypass the GFW |
-| tox | Leonid B. | chat protocol library |
+| net-im/tox | Leonid B. | chat protocol library |
 | toxic | Leonid B. | desktop |
 | qutebrowser | Leonid B. | desktop |
 | rust | Leonid B. | programming language |
