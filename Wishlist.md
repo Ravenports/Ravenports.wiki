@@ -70,20 +70,23 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | xbindkeys | Uwe M. | desktop |
 | de-ding | Uwe M. | desktop |
 | qiv | Uwe M. | desktop |
-| www/radicale2 | Aaron L. | Simple CardDAV/CalDAV server in Python |
-| net/shadowsocks-libev | Aaron L. | SOCKS server to bypass the GFW |
-| irc/znc | Aaron L. | IRC bouncer |
-| irc/weechat | Aaron L. | IRC client (CLI) |
-| irc/hexchat | Aaron L. | IRC client (GUI) |
-| mail/opendkim | Aaron L. | OpenDKIM server for mail service |
-| mail/dovecot-pigeonhole | Aaron L.   | Sieve support |
-| net/mosh | Aaron L. | Mobile shell as an SSH alternative |
+| accessibility/redshift       | Aaron L. | Adjust the color temperature of screen |
+| chinese/fcitx                | Aaron L. | Chinese input method |
+| deskutils/py-vdirsyncer      | Aaron L. | CardDAV/CalDAV sync tool |
+| graphics/ImageMagick7        | Aaron L. | Image processing tools |
+| graphics/scrot               | Aaron L. | Screen capture tool |
+| irc/hexchat                  | Aaron L. | IRC client (GUI) |
+| irc/weechat                  | Aaron L. | IRC client (CLI) |
+| irc/znc                      | Aaron L. | IRC bouncer |
+| mail/claws-mail              | Aaron L. | Lightweight mail client |
+| mail/dovecot-pigeonhole      | Aaron L. | Sieve support |
+| mail/opendkim                | Aaron L. | OpenDKIM server for mail service |
+| net/mosh                     | Aaron L. | Mobile shell as an SSH alternative |
+| net/shadowsocks-libev        | Aaron L. | SOCKS proxy to bypass the GFW |
+| sysutils/ansible             | Aaron L. | Config management automation tool in Python |
+| sysutils/password-store      | Aaron L. | CLI password management tool |
 | textproc/the_silver_searcher | Aaron L. | Code-searching tool similar to ack but faster |
-| sysutils/ansible | Aaron L. | Config management automation tool in Python |
-| accessibility/redshift | Aaron L. | Adjust the color temperature of screen |
-| chinese/fcitx | Aaron L. | Chinese input method |
-| mail/claws-mail | Aaron L. | Lightweight mail client |
-| deskutils/py-vdirsyncer | Aaron L. | CardDAV/CalDAV sync tool |
+| www/radicale2                | Aaron L. | Simple CardDAV/CalDAV server in Python |
 | net-im/tox | Leonid B. | chat protocol library |
 | toxic | Leonid B. | desktop |
 | qutebrowser | Leonid B. | desktop |
