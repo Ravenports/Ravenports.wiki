@@ -82,6 +82,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | net/mosh                     | Aaron L. | Mobile shell as an SSH alternative |
 | net/shadowsocks-libev        | Aaron L. | SOCKS proxy to bypass the GFW |
 | sysutils/ansible             | Aaron L. | Config management automation tool in Python |
+| sysutils/htop                | Aaron L. | Better top |
 | sysutils/password-store      | Aaron L. | CLI password management tool |
 | textproc/the_silver_searcher | Aaron L. | Code-searching tool similar to ack but faster |
 | www/radicale2                | Aaron L. | Simple CardDAV/CalDAV server in Python |
