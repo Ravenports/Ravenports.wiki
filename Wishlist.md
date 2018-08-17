@@ -77,6 +77,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | mail/dovecot-pigeonhole | Aaron L.   | Sieve support |
 | net/mosh | Aaron L. | Mobile shell as an SSH alternative |
 | textproc/the_silver_searcher | Aaron L. | Code-searching tool similar to ack but faster |
+| sysutils/ansible | Aaron L. | Config management automation tool in Python |
 | net-im/tox | Leonid B. | chat protocol library |
 | toxic | Leonid B. | desktop |
 | qutebrowser | Leonid B. | desktop |
