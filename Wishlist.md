@@ -70,6 +70,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | xbindkeys | Uwe M. | desktop |
 | de-ding | Uwe M. | desktop |
 | qiv | Uwe M. | desktop |
+| www/radicale2 | Aaron L. | Simple CardDAV/CalDAV server in Python |
 
 ## Ports accomplished (removed from wishlist)
 
