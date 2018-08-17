@@ -72,6 +72,11 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | qiv | Uwe M. | desktop |
 | www/radicale2 | Aaron L. | Simple CardDAV/CalDAV server in Python |
 | net/shadowsocks-libev | Aaron L. | SOCKS server to bypass the GFW |
+| irc/znc | Aaron L. | IRC bouncer |
+| mail/opendkim | Aaron L. | OpenDKIM server for mail service |
+| mail/dovecot-pigeonhole | Aaron L.   | Sieve support |
+| net/mosh | Aaron L. | Mobile shell as an SSH alternative |
+| textproc/the_silver_searcher | Aaron L. | Code-searching tool similar to ack but faster |
 | net-im/tox | Leonid B. | chat protocol library |
 | toxic | Leonid B. | desktop |
 | qutebrowser | Leonid B. | desktop |
