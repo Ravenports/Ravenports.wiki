@@ -7,14 +7,14 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | exim                  | Andrey O. | mail server | 
 | cyrus imap            | Andrey O. | mail server | 
 | www/unit (nginx)      | Andrey O. | web server | 
-| graphicsmagick        | Andrey O. | image manipulatin tool | JRM
+| graphics/ImageMagick7 | Andrey O. / Aaron L. | image manipulatin tool | JRM
 | dovecot               | Michael N. | per DF-users | JRM
 | opensmtpd             | Michael N. | per DF-users |
 | rspamd                | Michael N. | per DF-users | 
 | recoll                | ML Wilson  | per personal email |
 | print/texlive-full    | Peeter M. / Uwe. M | for desktop |
 | graphics/okular  | Peeter M.  | for desktop |
-| irc/hexchat  | Peeter M.  | for desktop |
+| irc/hexchat  | Peeter M. / Aaron L. | for desktop |
 | x11-fm/thunar  | Peeter M.  | for desktop |
 | www/chromium  | Peeter M. / Uwe. M | for desktop |
 | latest firefox | many | blocked by lack of rust compiler |
@@ -73,9 +73,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | accessibility/redshift       | Aaron L. | Adjust the color temperature of screen |
 | chinese/fcitx                | Aaron L. | Chinese input method |
 | deskutils/py-vdirsyncer      | Aaron L. | CardDAV/CalDAV sync tool |
-| graphics/ImageMagick7        | Aaron L. | Image processing tools |
 | graphics/scrot               | Aaron L. | Screen capture tool |
-| irc/hexchat                  | Aaron L. | IRC client (GUI) |
 | irc/weechat                  | Aaron L. | IRC client (CLI) |
 | irc/znc                      | Aaron L. | IRC bouncer |
 | mail/claws-mail              | Aaron L. | Lightweight mail client |
