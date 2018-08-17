@@ -81,7 +81,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | toxic | Leonid B. | desktop |
 | qutebrowser | Leonid B. | desktop |
 | rust | Leonid B. | programming language |
-| opencvs | Leonid B. | version control system |
+| cvs and opencvs | Leonid B. | version control system |
 
 ## Ports accomplished (removed from wishlist)
 
