@@ -88,12 +88,13 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | www/radicale2                | Aaron L. | Simple CardDAV/CalDAV server in Python |
 | net-im/tox | Leonid B. | chat protocol library |
 | toxic | Leonid B. | desktop |
+| utox | Leonid B. | desktop |
+| qtox | Leonid B. | desktop |
 | qutebrowser | Leonid B. | desktop |
 | rust | Leonid B. | programming language |
 | cvs and opencvs | Leonid B. | version control system |
-| mutt | Leonid B. | trivial |
+| mutt | Leonid B. | desktop |
 | mail/fdm | Leonid B. | trivial |
-| openiked | Leonid B. | trivial |
 | graphics/xv | Leonid B. | trivial |
 | www/links | Leonid B. | trivial |
 | ksh | Leonid B. | trivial, I think ksh from OpenBSD is most preferable |
@@ -112,6 +113,14 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | httpd | Leonid B. | OpenBSD HTTP daemon |
 | i2pd | Leonid B. | invisible internet (anonymizer) |
 | openntpd | Leonid B. | NTP daemon |
+| minetest | Leonid B. | game |
+| redeclipse | Leonid B. | game |
+| urbanterror | Leonid B. | game |
+| warsow | Leonid B. | game |
+| openjdk | Leonid B. | Java! |
+| lwjgl | Leonid B. | graphics library |
+| luakit | Leonid B. | desktop |
+| audio/cmus | Leonid B. | trivial |
 
 ## Ports accomplished (removed from wishlist)
 
