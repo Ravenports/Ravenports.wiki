@@ -63,7 +63,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | rofi | Uwe M. | desktop |
 | rox-filer | Uwe M. | desktop |
 | slim | Uwe M. | desktop |
-| vimb | Uwe M. | desktop |
+| vimb | Uwe M. / Leonid B. | desktop |
 | vpnc | Uwe M. | desktop |
 | webfonts | Uwe M. | requires cabextract to be ported first|
 | wifimgr | Uwe M. | desktop |
@@ -106,6 +106,12 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | lldb | Leonid B. | debugger |
 | mg | Leonid B. | emacs-like text editor |
 | full qt5 | Leonid B. | desktop |
+| wayland | Leonid B. | desktop |
+| openiked | Leonid B. | VPN |
+| tinc | Leonid B. | VPN |
+| httpd | Leonid B. | OpenBSD HTTP daemon |
+| i2pd | Leonid B. | invisible internet (anonymizer) |
+| openntpd | Leonid B. | NTP daemon |
 
 ## Ports accomplished (removed from wishlist)
 
