@@ -98,6 +98,14 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | www/links | Leonid B. | trivial |
 | ksh | Leonid B. | trivial, I think ksh from OpenBSD is most preferable |
 | audio/siren | Leonid B. | trivial |
+| aucatctl | Leonid B. | desktop |
+| more xorg-driver-video-* ports | Leonid B. | desktop |
+| xlockmore | Leonid B. | desktop |
+| xpaint | Leonid B. | desktop |
+| zathura and its plugins | Leonid B. | desktop |
+| lldb | Leonid B. | debugger |
+| mg | Leonid B. | emacs-like text editor |
+| full qt5 | Leonid B. | desktop |
 
 ## Ports accomplished (removed from wishlist)
 
