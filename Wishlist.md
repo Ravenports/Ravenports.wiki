@@ -73,7 +73,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | accessibility/redshift       | Aaron L. | Adjust the color temperature of screen |
 | chinese/fcitx                | Aaron L. | Chinese input method |
 | deskutils/py-vdirsyncer      | Aaron L. | CardDAV/CalDAV sync tool |
-| graphics/scrot               | Aaron L. | Screen capture tool |
+| graphics/scrot               | Aaron L. / Leonid B. | Screen capture tool |
 | irc/weechat                  | Aaron L. | IRC client (CLI) |
 | irc/znc                      | Aaron L. | IRC bouncer |
 | mail/claws-mail              | Aaron L. | Lightweight mail client |
