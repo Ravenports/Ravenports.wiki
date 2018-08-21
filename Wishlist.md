@@ -42,7 +42,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | clamav | Predrag P. | server essentials |
 | unison | Predrag P. | trivial |
 | scrypt | Predrag P. | trivial |
-| lynx | Predrag P. / Leonid B. | trivial |
 | duplicity | Predrag P. | trivial |
 | borgbackup | Predrag P. | trivial |
 | rsnapshot | Predrag P. | trivial |
@@ -138,3 +137,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~memcached~             | Andrey O. | memcache | 
 | ~fish (the shell)~      | Uwe M. | desktop |
 | ~mupdf~ | many | 
+| ~lynx~ | Predrag P. / Leonid B. |
