@@ -120,6 +120,9 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | lwjgl | Leonid B. | graphics library |
 | luakit | Leonid B. | desktop |
 | audio/cmus | Leonid B. | trivial |
+| qemu | Leonid B. | virtual machine |
+| games/wtf | Leonid B. | translates common internet acronyms |
+| obs-studio | Leonid B. | streaming/recording software |
 
 ## Ports accomplished (removed from wishlist)
 
