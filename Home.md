@@ -4,6 +4,7 @@ Welcome to the Ravenports wiki!
 
 1. [Ravenuser's guide](Ravenusers_Guide)
 1. [Ravenporter's guide](Ravenporters_Guide)
+1. [Infrastructure notes](Infrastructure_Notes)
 
 ### Examples
 1. [Switching to Ravenports on *BSD](Switch_Example)
