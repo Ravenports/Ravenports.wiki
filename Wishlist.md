@@ -7,7 +7,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | exim                  | Andrey O. | mail server | 
 | cyrus imap            | Andrey O. | mail server | 
 | www/unit (nginx)      | Andrey O. | web server | 
-| graphics/ImageMagick7 | Andrey O. / Aaron L. | image manipulatin tool | JRM
 | dovecot               | Michael N. | per DF-users | JRM
 | opensmtpd             | Michael N. / Leonid B. | per DF-users |
 | rspamd                | Michael N. | per DF-users | 
@@ -141,3 +140,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~fish (the shell)~      | Uwe M. | desktop |
 | ~mupdf~ | many | 
 | ~lynx~ | Predrag P. / Leonid B. |
+| ~graphics/ImageMagick7~ | Andrey O. / Aaron L. | image manipulatin tool |
