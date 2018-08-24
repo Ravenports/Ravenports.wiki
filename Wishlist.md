@@ -102,7 +102,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | xpaint | Leonid B. | desktop |
 | zathura and its plugins | Leonid B. | desktop |
 | lldb | Leonid B. | debugger |
-| mg | Leonid B. | emacs-like text editor |
 | full qt5 | Leonid B. | desktop |
 | wayland | Leonid B. | desktop |
 | openiked | Leonid B. | VPN |
@@ -141,3 +140,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~lynx~ | Predrag P. / Leonid B. |
 | ~graphics/ImageMagick7~ | Andrey O. / Aaron L. | image manipulatin tool |
 | ~irc/znc~                     | Aaron L. | IRC bouncer |
+| ~mg~ | Leonid B. | emacs-like text editor |
