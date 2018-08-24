@@ -140,4 +140,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~mupdf~ | many | 
 | ~lynx~ | Predrag P. / Leonid B. |
 | ~graphics/ImageMagick7~ | Andrey O. / Aaron L. | image manipulatin tool |
-| ~irc/znc!                      | Aaron L. | IRC bouncer |
+| ~irc/znc~                     | Aaron L. | IRC bouncer |
