@@ -73,7 +73,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | deskutils/py-vdirsyncer      | Aaron L. | CardDAV/CalDAV sync tool |
 | graphics/scrot               | Aaron L. / Leonid B. | Screen capture tool |
 | irc/weechat                  | Aaron L. | IRC client (CLI) |
-| irc/znc                      | Aaron L. | IRC bouncer |
 | mail/claws-mail              | Aaron L. | Lightweight mail client |
 | mail/dovecot-pigeonhole      | Aaron L. | Sieve support |
 | mail/opendkim                | Aaron L. | OpenDKIM server for mail service |
@@ -141,3 +140,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~mupdf~ | many | 
 | ~lynx~ | Predrag P. / Leonid B. |
 | ~graphics/ImageMagick7~ | Andrey O. / Aaron L. | image manipulatin tool |
+| ~irc/znc!                      | Aaron L. | IRC bouncer |
