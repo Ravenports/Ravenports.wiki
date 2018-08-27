@@ -56,8 +56,13 @@ In the above case, the .MAKE.OS.VERSION is invented based on Darwin Kernel Versi
 ```
 Download ftp://ftp.netbsd.org/pub/NetBSD/misc/sjg/bmake-20180512.tar.gz into ~/workzone/distfiles (e.g. with curl or browser).  Also create the patch above and put it at ~/workzone/distfiles/patch-bmake
 ```
-cd ~/workzone
-tar -xf ~/downloads/bmake-20180512.tar.gz
-cd bmake
-patch < ../distfiles/patch-bmake
+> cd ~/workzone
+> tar -xf ~/downloads/bmake-20180512.tar.gz
+> cd bmake
+> patch < ../distfiles/patch-bmake
+./configure --prefix=/raven \
+--with-default-sys-path="/xports/Mk:/raven/share/mk" \
+--with-machine-arch=x86_64 \
+--with-mksrc=no
+> /bin/sh ./make_bootstrap.sh
 ```
