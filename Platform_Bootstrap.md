@@ -4,6 +4,7 @@ Programs that must be hand-compiled:
 
    1. bmake with modifications
    1. custom uname
+   1. coreutils
    1. pkg(8)
    1. ravenadm (requires ada compiler)
 
@@ -89,4 +90,16 @@ Download https://raw.githubusercontent.com/jrmarino/ravensource/master/bucket_BC
 -e 's|@USERVER@|170700|g' \
 ../distfiles/uname.c.in > uname.c
 > gcc uname.c -o uname
+> cp uname ~/ravjail/usr/bin/
+```
+
+## compiling coreutils
+
+Download the latest coreutils https://ftp.gnu.org/gnu/coreutils/coreutils-8.30.tar.xz into the distfiles directory.
+
+```
+> cd ~/workzone
+> tar -xf ~/distfiles/coreutils-8.30.tar.xz
+> cd ~/coreutils-8.30
+> ./configure --disable-nls --without-gmp
 ```
