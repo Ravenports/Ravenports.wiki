@@ -101,5 +101,12 @@ Download the latest coreutils https://ftp.gnu.org/gnu/coreutils/coreutils-8.30.t
 > cd ~/workzone
 > tar -xf ~/distfiles/coreutils-8.30.tar.xz
 > cd ~/coreutils-8.30
-> ./configure --disable-nls --without-gmp
+> ./configure --prefix=/raven --disable-nls --without-gmp
+> make
+> sudo make install
 ```
+Copy from /raven/bin into ~/ravjail/bin:
+[, cat, chmod, cp, date, echo, expr, kill, link, ln, ls, mkdir, mv, pwd, realpath, rm, rmdir, sleep, test, unlink
+
+Copy from /raven/bin into ~/ravjail/usr/bin:
+basename, chgrp, chown, comm, cut, env, false, head, id, install, join, mkfifo, od, printenv, printf, readlink, seq, sort, tail, tee, touch, tr, true, tsort, uniq, wc, whoami
