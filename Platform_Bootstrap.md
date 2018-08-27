@@ -49,3 +49,9 @@ so for macos, this converts to:
 ```
 
 In the above case, the .MAKE.OS.VERSION is invented based on Darwin Kernel Version 17.7.0.  This information will likely never be used by a Ravenport (Its much more likely to be used to distinguish BSD versions).  The release version was provided by /usr/bin/sw_vers.
+
+```
+> cd ~/
+> mkdir -p workzone/distfiles
+```
+Download ftp://ftp.netbsd.org/pub/NetBSD/misc/sjg/bmake-20180512.tar.gz into ~/workzone/distfiles (e.g. with curl or browser)
