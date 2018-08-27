@@ -37,13 +37,15 @@ so for macos, this converts to:
  	    Var_Set(".MAKE.PID", tmp, VAR_GLOBAL, 0);
  	    snprintf(tmp, sizeof(tmp), "%u", getppid());
  	    Var_Set(".MAKE.PPID", tmp, VAR_GLOBAL, 0);
-+	    Var_Set(".MAKE.OS.NAME",          "MacOS",    VAR_GLOBAL, 0);
-+	    Var_Set(".MAKE.OS.VERSION",       OSVERSION, VAR_GLOBAL, 0);
-+	    Var_Set(".MAKE.OS.RELEASE",       OSRELEASE, VAR_GLOBAL, 0);
-+	    Var_Set(".MAKE.OS.MAJOR",         OSMAJOR,   VAR_GLOBAL, 0);
-+	    Var_Set(".MAKE.OS.ARCHITECTURE",  "x86_64",    VAR_GLOBAL, 0);
-+	    Var_Set(".MAKE.OS.ARCH.STANDARD", "x86_64",   VAR_GLOBAL, 0);
++	    Var_Set(".MAKE.OS.NAME",          "MacOS",   VAR_GLOBAL, 0);
++	    Var_Set(".MAKE.OS.VERSION",       "170700",  VAR_GLOBAL, 0);
++	    Var_Set(".MAKE.OS.RELEASE",       "10.13.6", VAR_GLOBAL, 0);
++	    Var_Set(".MAKE.OS.MAJOR",         "10.13",   VAR_GLOBAL, 0);
++	    Var_Set(".MAKE.OS.ARCHITECTURE",  "x86_64",  VAR_GLOBAL, 0);
++	    Var_Set(".MAKE.OS.ARCH.STANDARD", "x86_64",  VAR_GLOBAL, 0);
  	}
  	if (makelevel > 0) {
  		char pn[1024];
 ```
+
+In the above case, the .MAKE.OS.VERSION is invented based on Darwin Kernel Version 17.7.0.  This information will likely never be used by a Ravenport (Its much more likely to be used to distinguish BSD versions).
