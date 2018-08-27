@@ -48,4 +48,4 @@ so for macos, this converts to:
  		char pn[1024];
 ```
 
-In the above case, the .MAKE.OS.VERSION is invented based on Darwin Kernel Version 17.7.0.  This information will likely never be used by a Ravenport (Its much more likely to be used to distinguish BSD versions).
+In the above case, the .MAKE.OS.VERSION is invented based on Darwin Kernel Version 17.7.0.  This information will likely never be used by a Ravenport (Its much more likely to be used to distinguish BSD versions).  The release version was provided by /usr/bin/sw_vers.
