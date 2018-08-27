@@ -2,6 +2,48 @@ The objective here is to hand-construct a build environment for Ravenadm, one th
 
 Programs that must be hand-compiled:
 
-   1. pkg(8)
    1. bmake with modifications
+   1. pkg(8)
    1. ravenadm (requires ada compiler)
+
+## Compiling bmake
+
+The BSD make that ravenports uses is modified to provide additional information and this modification is required for the bootstrap environment.  Use the following patch as a template:
+
+```
+--- main.c.orig	2017-01-14 23:09:40 UTC
++++ main.c
+@@ -1063,6 +1063,12 @@ main(int argc, char **argv)
+ 	    Var_Set(".MAKE.PID", tmp, VAR_GLOBAL, 0);
+ 	    snprintf(tmp, sizeof(tmp), "%u", getppid());
+ 	    Var_Set(".MAKE.PPID", tmp, VAR_GLOBAL, 0);
++	    Var_Set(".MAKE.OS.NAME",          OSNAME,    VAR_GLOBAL, 0);
++	    Var_Set(".MAKE.OS.VERSION",       OSVERSION, VAR_GLOBAL, 0);
++	    Var_Set(".MAKE.OS.RELEASE",       OSRELEASE, VAR_GLOBAL, 0);
++	    Var_Set(".MAKE.OS.MAJOR",         OSMAJOR,   VAR_GLOBAL, 0);
++	    Var_Set(".MAKE.OS.ARCHITECTURE",  OSARCH,    VAR_GLOBAL, 0);
++	    Var_Set(".MAKE.OS.ARCH.STANDARD", STDARCH,   VAR_GLOBAL, 0);
+ 	}
+ 	if (makelevel > 0) {
+ 		char pn[1024];
+```
+
+so for macos, this converts to:
+
+```
+--- main.c.orig	2017-01-14 23:09:40 UTC
++++ main.c
+@@ -1063,6 +1063,12 @@ main(int argc, char **argv)
+ 	    Var_Set(".MAKE.PID", tmp, VAR_GLOBAL, 0);
+ 	    snprintf(tmp, sizeof(tmp), "%u", getppid());
+ 	    Var_Set(".MAKE.PPID", tmp, VAR_GLOBAL, 0);
++	    Var_Set(".MAKE.OS.NAME",          "MacOS",    VAR_GLOBAL, 0);
++	    Var_Set(".MAKE.OS.VERSION",       OSVERSION, VAR_GLOBAL, 0);
++	    Var_Set(".MAKE.OS.RELEASE",       OSRELEASE, VAR_GLOBAL, 0);
++	    Var_Set(".MAKE.OS.MAJOR",         OSMAJOR,   VAR_GLOBAL, 0);
++	    Var_Set(".MAKE.OS.ARCHITECTURE",  "x86_64",    VAR_GLOBAL, 0);
++	    Var_Set(".MAKE.OS.ARCH.STANDARD", "x86_64",   VAR_GLOBAL, 0);
+ 	}
+ 	if (makelevel > 0) {
+ 		char pn[1024];
+```
