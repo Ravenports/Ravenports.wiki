@@ -64,5 +64,5 @@ Download ftp://ftp.netbsd.org/pub/NetBSD/misc/sjg/bmake-20180512.tar.gz into ~/w
 --with-default-sys-path="/xports/Mk:/raven/share/mk" \
 --with-machine-arch=x86_64 \
 --with-mksrc=no
-> /bin/sh ./make_bootstrap.sh
+> /bin/sh ./make-bootstrap.sh
 ```
