@@ -110,3 +110,11 @@ Copy from /raven/bin into ~/ravjail/bin:
 
 Copy from /raven/bin into ~/ravjail/usr/bin:
 basename, chgrp, chown, comm, cut, env, false, head, id, install, join, mkfifo, od, printenv, printf, readlink, seq, sort, tail, tee, touch, tr, true, tsort, uniq, wc, whoami
+
+## Use native versions in our assembled jail
+
+```
+cp /bin/pax ~/ravjail/bin/
+cp /bin/sh ~/ravjail/bin/
+cp /bin/hostname ~/ravjail/bin
+```
