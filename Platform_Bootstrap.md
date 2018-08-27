@@ -79,4 +79,14 @@ cp ~/workzone/bmake/bmake ~/ravjail/usr/bin/
 
 Download https://raw.githubusercontent.com/jrmarino/ravensource/master/bucket_BC/ravensys-uname/files/uname.c.in to ~/workzone/distfiles
 
-
+```
+> mkdir -p ~/workzone/uname
+> cd ~/workzone/uname
+> sed -e 's|@OPSYS@|MacOS|g' \
+-e 's|@ARCH@|x86_64|g' \
+-e 's|@PLATFORM@|x86_64|g' \
+-e 's|@RELEASE@|MacOS-RAVEN|g' \
+-e 's|@USERVER@|170700|g' \
+../distfiles/uname.c.in > uname.c
+> gcc uname.c -o uname
+```
