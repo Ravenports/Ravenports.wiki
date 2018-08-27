@@ -128,4 +128,11 @@ cp /usr/bin/grep    ~/ravjail/usr/bin/
 cp /usr/bin/fgrep   ~/ravjail/usr/bin/
 cp /usr/bin/flex    ~/ravjail/usr/bin/
 cp /usr/bin/flex++  ~/ravjail/usr/bin/
+cp /usr/bin/gunzip  ~/ravjail/usr/bin/
+cp /usr/bin/gzip    ~/ravjail/usr/bin/
+cp /usr/bin/patch   ~/ravjail/usr/bin/
+cp /usr/bin/which   ~/ravjail/usr/bin/
+cp /usr/bin/xargs   ~/ravjail/usr/bin/
+cp /usr/bin/find    ~/ravjail/usr/bin/
+cp /usr/bin/diff    ~/ravjail/usr/bin/
 ```
