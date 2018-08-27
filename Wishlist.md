@@ -8,7 +8,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | cyrus imap            | Andrey O. | mail server | 
 | www/unit (nginx)      | Andrey O. | web server | 
 | dovecot               | Michael N. | per DF-users | JRM
-| opensmtpd             | Michael N. / Leonid B. | per DF-users |
+| opensmtpd             | Michael N. / Leonid B. / Aleksej L. | per DF-users |
 | rspamd                | Michael N. | per DF-users | 
 | recoll                | ML Wilson  | per personal email |
 | print/texlive-full    | Peeter M. / Uwe. M | for desktop |
@@ -113,13 +113,20 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | redeclipse | Leonid B. | game |
 | urbanterror | Leonid B. | game |
 | warsow | Leonid B. | game |
-| openjdk | Leonid B. | Java! |
+| openjdk | Leonid B. / Antonio O. | Java! |
 | lwjgl | Leonid B. | graphics library |
 | luakit | Leonid B. | desktop |
 | audio/cmus | Leonid B. | trivial |
 | qemu | Leonid B. | virtual machine |
 | games/wtf | Leonid B. | translates common internet acronyms |
 | obs-studio | Leonid B. | streaming/recording software |
+| roundcube | Aleksej L. | |
+| ikiwiki | Aleksej L. | |
+| syncthing | Aleksej L. | |
+| megatools| Aleksej L. | |
+| iced-tea | Antonio O. ||
+| mplayer | Antonio O. ||
+| vlc | Antonio O. ||
 
 ## Ports accomplished (removed from wishlist)
 
