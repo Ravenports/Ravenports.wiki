@@ -176,6 +176,30 @@ cp -a /usr/lib ~/ravjail/usr/
 
 Currently pkg(8) is still built with libarchive.  Hopefully this will change in the future.  Moreover, the ravenport's pkg(8) requires zstd support which is only available in release 3.3.3 of libarchive, which doesn't exist yet.
 
+### Build autoconf from source
+
+Download ftp://ftp.gnu.org/gnu/autoconf/autoconf-2.69.tar.xz and put in distfiles directory.
+
+```
+> cd ~/workzone
+> tar -xf distfiles/autoconf-2.69.tar.xz
+> cd autoconf-2.69
+> ./configure --prefix=/raven --without-lispdir
+> make
+> make install
+```
+
+### Build automake from source
+
+Download ftp://ftp.gnu.org/gnu/automake/automake-1.16.1.tar.xz and put in distfiles directory.
+
+```
+> cd ~/workzone
+> tar -xf distfiles/automake-1.16.1.tar.xz
+> cd automake-1.16.1
+> ./configure --prefix=/raven
+```
+
 ### Build libarchive from source
 
 Download zip tarball from head of https://github.com/libarchive/libarchive (unless libarchive 3.3.3 has already been released.  If so, grab the latest release instead.) and put in in the distfiles directory.
