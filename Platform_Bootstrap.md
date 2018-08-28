@@ -197,7 +197,9 @@ Download ftp://ftp.gnu.org/gnu/automake/automake-1.16.1.tar.xz and put in distfi
 > cd ~/workzone
 > tar -xf distfiles/automake-1.16.1.tar.xz
 > cd automake-1.16.1
-> ./configure --prefix=/raven
+> env PATH=/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin ./configure --prefix=/raven
+> make
+> sudo make install
 ```
 
 ### Build libarchive from source
