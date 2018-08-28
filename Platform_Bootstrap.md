@@ -135,4 +135,6 @@ cp /usr/bin/which   ~/ravjail/usr/bin/
 cp /usr/bin/xargs   ~/ravjail/usr/bin/
 cp /usr/bin/find    ~/ravjail/usr/bin/
 cp /usr/bin/diff    ~/ravjail/usr/bin/
+cp /usr/bin/yacc    ~/ravjail/usr/bin/
+cp /usr/bin/sed     ~/ravjail/usr/bin/
 ```
