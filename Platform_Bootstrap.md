@@ -288,6 +288,21 @@ Download zip tarball from head of https://github.com/libarchive/libarchive (unle
 > sudo make install
 ```
 
+### build libressl (simpler than openssl)
+
+Download tarball from https://ftp.openbsd.org/pub/OpenBSD/LibreSSL/libressl-2.7.4.tar.gz and put it in the distfiles directory.
+
+```
+> cd ~/workzone
+> tar -xf distfiles/libressl-2.7.4.tar.gz
+> cd libressl
+> env PATH=/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin ./configure \
+--prefix=/raven \
+--disable-hardening
+> make
+> sudo make install
+```
+
 ### Finally, build pkg(8)
 
 Download zip tarball from https://github.com/jrmarino/pkg and put it in the distfiles directory.
