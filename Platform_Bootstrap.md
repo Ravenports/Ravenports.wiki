@@ -256,5 +256,22 @@ Download zip tarball from head of https://github.com/libarchive/libarchive (unle
 > tar -xf distfiles/libarchive-master.zip
 > cd libarchive-master
 > env PATH=/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin ./build/autogen.sh
+> env PATH=/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin ./configure \
+--prefix=/raven \
+--without-xml2 \
+--without-iconv \
+--without-bz2lib \
+--without-zlib \
+--without-lz4 \
+--without-lzma \
+--without-xml2 \
+--without-expat \
+--with-zstd \
+--enable-shared=yes \
+--enable-bsdtar=no \
+--enable-bsdcat=no \
+--enable-bsdcpio=no
+> make
+> sudo make install
 ```
 
