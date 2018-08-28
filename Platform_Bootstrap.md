@@ -260,12 +260,12 @@ Download zip tarball from head of https://github.com/libarchive/libarchive (unle
 --prefix=/raven \
 --without-xml2 \
 --without-iconv \
---without-bz2lib \
---without-zlib \
 --without-lz4 \
---without-lzma \
 --without-xml2 \
 --without-expat \
+--with-bz2lib \
+--with-lzma \
+--with-zlib \
 --with-zstd \
 --enable-shared=yes \
 --enable-bsdtar=no \
