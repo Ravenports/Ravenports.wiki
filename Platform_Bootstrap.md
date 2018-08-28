@@ -288,3 +288,20 @@ Download zip tarball from head of https://github.com/libarchive/libarchive (unle
 > sudo make install
 ```
 
+### Finally, build pkg(8)
+
+Download zip tarball from https://github.com/jrmarino/pkg and put it in the distfiles directory.
+
+```
+> cd ~/workzone
+> tar -xf distfiles/pkg-master.zip
+> cd pkg-master
+> chmod 755 ./configure autosetup/autosetup-find-tclsh
+> env PATH=/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin ./configure \
+--mandir=/raven/share/man \
+--pkgconfigdir=/raven/lib/pkgconfig \
+--prefix=/raven
+> make
+> sudo make install
+```
+
