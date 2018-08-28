@@ -171,3 +171,19 @@ rm -rf apache2/
 
 cp -a /usr/lib ~/ravjail/usr/
 ```
+
+## Build pkg(8) from scratch
+
+Currently pkg(8) is still built with libarchive.  Hopefully this will change in the future.  Moreover, the ravenport's pkg(8) requires zstd support which is only available in release 3.3.3 of libarchive, which doesn't exist yet.
+
+### Build libarchive from source
+
+Download zip tarball from head of https://github.com/libarchive/libarchive (unless libarchive 3.3.3 has already been released.  If so, grab the latest release instead.) and put in in the distfiles directory.
+
+```
+> cd ~/workzone
+> tar -xf ../distfiles/libarchive-master.zip
+> cd libarchive-master
+
+```
+
