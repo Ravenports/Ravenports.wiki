@@ -320,3 +320,4 @@ Download zip tarball from https://github.com/jrmarino/pkg and put it in the dist
 > sudo make install
 ```
 
+Note external/libpkg/Makefile* specifies "ar -M" which is a gnu ar specific command.  You may need to build binutils and modify this Makefile to use gnu ar here.
