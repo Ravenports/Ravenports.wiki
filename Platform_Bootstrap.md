@@ -139,4 +139,8 @@ cp /usr/bin/yacc    ~/ravjail/usr/bin/
 cp /usr/bin/sed     ~/ravjail/usr/bin/
 cp /usr/bin/tar     ~/ravjail/usr/bin/
 cp /usr/bin/m4      ~/ravjail/usr/bin/
+
+mkdir ~/ravjail/usr/share/file/
+cp /usr/bin/file ~/ravjail/usr/bin/
+cp /usr/share/file/magic.mgc ~/ravjail/usr/share/file/
 ```
