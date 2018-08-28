@@ -214,6 +214,19 @@ Download tarball from https://github.com/facebook/zstd/archive/v1.3.5.tar.gz and
 > sudo make prefix=/raven install
 ```
 
+### Build libtoolize from source
+
+Download tarball from http://mirrors.syringanetworks.net/gnu/libtool/libtool-2.4.6.tar.xz and put in the distfiles directory.
+
+```
+> cd ~/workzone
+> tar -xf disfiles/libtool-2.4.6.tar.xz
+> cd libtool-2.4.6.tar.xz
+> env PATH=/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin ./configure --prefix=/raven --disable-ltdl-install --program-prefix=g
+> make
+> sudo make install
+```
+
 ### Build libarchive from source
 
 Download zip tarball from head of https://github.com/libarchive/libarchive (unless libarchive 3.3.3 has already been released.  If so, grab the latest release instead.) and put in in the distfiles directory.
@@ -222,6 +235,6 @@ Download zip tarball from head of https://github.com/libarchive/libarchive (unle
 > cd ~/workzone
 > tar -xf distfiles/libarchive-master.zip
 > cd libarchive-master
-
+> env PATH=/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin ./build/autogen.sh
 ```
 
