@@ -222,7 +222,27 @@ Download tarball from http://mirrors.syringanetworks.net/gnu/libtool/libtool-2.4
 > cd ~/workzone
 > tar -xf disfiles/libtool-2.4.6.tar.xz
 > cd libtool-2.4.6.tar.xz
-> env PATH=/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin ./configure --prefix=/raven --disable-ltdl-install --program-prefix=g
+> env PATH=/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin ./configure \
+--prefix=/raven \
+--disable-ltdl-install \
+--program-prefix=g
+> make
+> sudo make install
+```
+
+### Build pkgconfig from source
+
+Download tarball from https://distfiles.dereferenced.org/pkgconf/pkgconf-1.5.3.tar.xz and put in distfiles directory.
+
+```
+> cd ~/workzone
+> tar -xf distfiles/pkgconf-1.5.3.tar.xz
+> cd pkgconf-1.5.3
+> env PATH=/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin ./configure \
+--prefix=/raven \
+--with-pkg-config-dir=/usr/lib/pkgconfig:/raven/lib/pkgconfig \
+--with-system-libdir=/lib:/usr/lib \
+--with-system-includedir=/usr/include
 > make
 > sudo make install
 ```
