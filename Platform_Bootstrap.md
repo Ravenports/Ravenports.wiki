@@ -144,3 +144,11 @@ mkdir -p ~/ravjail/usr/share/file/
 cp /usr/bin/file ~/ravjail/usr/bin/
 cp /usr/share/file/magic.mgc ~/ravjail/usr/share/file/
 ```
+
+## Copy over headers and system libraries
+
+Copy everything over, then weed out files that could cause configuration and build issues
+
+```
+cp -a /usr/include ~/ravjail/usr/
+```
