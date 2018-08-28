@@ -269,7 +269,7 @@ Download zip tarball from head of https://github.com/libarchive/libarchive (unle
 > tar -xf distfiles/libarchive-master.zip
 > cd libarchive-master
 > env PATH=/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin ./build/autogen.sh
-> env PATH=/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin ./configure \
+> env PATH=/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin CFLAGS=-I/raven/include ./configure \
 --prefix=/raven \
 --without-xml2 \
 --without-iconv \
