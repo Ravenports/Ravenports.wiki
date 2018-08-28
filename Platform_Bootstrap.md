@@ -145,6 +145,15 @@ cp /usr/bin/file ~/ravjail/usr/bin/
 cp /usr/share/file/magic.mgc ~/ravjail/usr/share/file/
 ```
 
+## Mtree
+
+Often mtree has to be built from source (see ravenports mtree port for source)
+However, on MacOS, it's a native program, so just copy it over
+
+```
+cp /usr/sbin/mtree ~/ravjail/usr/bin/
+```
+
 ## Copy over headers and system libraries
 
 Copy everything over, then weed out directories that could cause configuration and build issues
