@@ -168,4 +168,6 @@ rm -rf c++/
 rm -rf libxml2/
 rm -rf libxslt/
 rm -rf apache2/
+
+cp -a /usr/lib ~/ravjail/usr/
 ```
