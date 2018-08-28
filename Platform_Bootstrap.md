@@ -137,4 +137,6 @@ cp /usr/bin/find    ~/ravjail/usr/bin/
 cp /usr/bin/diff    ~/ravjail/usr/bin/
 cp /usr/bin/yacc    ~/ravjail/usr/bin/
 cp /usr/bin/sed     ~/ravjail/usr/bin/
+cp /usr/bin/tar     ~/ravjail/usr/bin/
+cp /usr/bin/m4      ~/ravjail/usr/bin/
 ```
