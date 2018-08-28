@@ -312,15 +312,11 @@ Download zip tarball from https://github.com/jrmarino/pkg and put it in the dist
 > tar -xf distfiles/pkg-master.zip
 > cd pkg-master
 > chmod 755 ./configure autosetup/autosetup-find-tclsh
-```
-Now edit external/libfetch/Makefile.autosetup to add -I/raven/include to LOCAL_CFLAGS.
-
-```
 > env PATH=/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin ./configure \
 --mandir=/raven/share/man \
 --pkgconfigdir=/raven/lib/pkgconfig \
 --prefix=/raven
-> make
+> make CFLAGS=-I/raven/include
 > sudo make install
 ```
 
