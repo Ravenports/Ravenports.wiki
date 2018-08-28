@@ -316,7 +316,7 @@ Download zip tarball from https://github.com/jrmarino/pkg and put it in the dist
 --mandir=/raven/share/man \
 --pkgconfigdir=/raven/lib/pkgconfig \
 --prefix=/raven
-> make CFLAGS=-I/raven/include
+> make CFLAGS=-I/raven/include LDFLAGS=-L/raven/lib
 > sudo make install
 ```
 
