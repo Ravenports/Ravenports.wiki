@@ -202,13 +202,25 @@ Download ftp://ftp.gnu.org/gnu/automake/automake-1.16.1.tar.xz and put in distfi
 > sudo make install
 ```
 
+### Build zstd from source
+
+Download tarball from https://github.com/facebook/zstd/archive/v1.3.5.tar.gz and put in distfiles directory.
+
+```
+> cd ~/workzone
+> tar -xf distfiles/zstd-1.3.5.tar.gz
+> cd zstd-1.3.5
+> make
+> sudo make prefix=/raven install
+```
+
 ### Build libarchive from source
 
 Download zip tarball from head of https://github.com/libarchive/libarchive (unless libarchive 3.3.3 has already been released.  If so, grab the latest release instead.) and put in in the distfiles directory.
 
 ```
 > cd ~/workzone
-> tar -xf ../distfiles/libarchive-master.zip
+> tar -xf distfiles/libarchive-master.zip
 > cd libarchive-master
 
 ```
