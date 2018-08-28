@@ -147,8 +147,16 @@ cp /usr/share/file/magic.mgc ~/ravjail/usr/share/file/
 
 ## Copy over headers and system libraries
 
-Copy everything over, then weed out files that could cause configuration and build issues
+Copy everything over, then weed out directories that could cause configuration and build issues
 
 ```
 cp -a /usr/include ~/ravjail/usr/
+cd ~/ravjail/usr/include
+rm -rf python2.6/
+rm -rf python2.7/
+rm -rf php/
+rm -rf c++/
+rm -rf libxml2/
+rm -rf libxslt/
+rm -rf apache2/
 ```
