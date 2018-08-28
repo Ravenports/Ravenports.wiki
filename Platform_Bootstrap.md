@@ -247,6 +247,19 @@ Download tarball from https://distfiles.dereferenced.org/pkgconf/pkgconf-1.5.3.t
 > sudo make install
 ```
 
+### Build XZ from source
+
+Download tarball from https://tukaani.org/xz/xz-5.2.4.tar.gz and put in the distfiles directory.
+
+```
+> cd ~/workzone
+> tar -xf distfiles/xz-5.2.4.tar.gz
+> cd xz-5.2.4
+> ./configure --prefix=/raven --disable-nls --disable-doc
+> make
+> sudo make install
+```
+
 ### Build libarchive from source
 
 Download zip tarball from head of https://github.com/libarchive/libarchive (unless libarchive 3.3.3 has already been released.  If so, grab the latest release instead.) and put in in the distfiles directory.
