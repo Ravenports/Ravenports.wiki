@@ -348,7 +348,7 @@ env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/s
 sudo env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin ~/ravjail/usr/bin/make -m ~/workzone/mk install
 ```
 
-Add the following file to /raven/share/gpr/adacurses.gpr
+Add the following file to /raven/share/gprconfig/adacurses.gpr
 ```
 library project ADACURSES is
 
