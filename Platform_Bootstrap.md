@@ -323,10 +323,25 @@ LDFLAGS="-L/raven/lib -Wl,-rpath,/raven/lib"
 ```
 Note: pkg-static wouldn't link (similar to linux/solaris) statically and for some reason it's looking for zstd library at /usr/local/lib.  copying libzstd.* to /usr/local/lib allows pkg-static to work (on the surface at least)
 
+```
+> cp src/pkg-static ~/ravjail/usr/bin/
+```
+
 # Build ravenadm
 
 Macos already has libncurses installed on the system.  We're going to use that for the bootstrap.  The Ada Compiler with downloaded from https://www.adacore.com/download and installed.
 
 ## Build adacurses
 
-Obtain the tarball from https://invisible-mirror.net/archives/AdaCurses/AdaCurses-20180127.tgz
+Obtain the tarball from https://invisible-mirror.net/archives/AdaCurses/AdaCurses-20180127.tgz and put into distfiles directory.
+
+```
+> cd ~/workzone
+> tar -xf distfiles/AdaCurses-20180127.tgz
+> cd AdaCurses-20180127
+> env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin ./configure \
+--with-ada-include=/raven/include/adacurses \
+--with-ada-objects=/raven/lib/adacurses \
+--libdir=/raven/lib/adacurses \
+--prefix=/raven
+```
