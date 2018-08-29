@@ -305,7 +305,7 @@ Download tarball from https://ftp.openbsd.org/pub/OpenBSD/LibreSSL/libressl-2.7.
 
 ### Finally, build pkg(8)
 
-Download zip tarball from https://github.com/jrmarino/pkg and put it in the distfiles directory.
+We're going to use an older version of pkg(8) because the build system conversion to autosetup introduced the use of "ar -M" which is a gnu AR-specific command.  So download https://codeload.github.com/jrmarino/pkg/tar.gz/38c8e9f?dummy=/pkg-bootstrap.tar.gz and put it in the distfiles directory.
 
 ```
 > cd ~/workzone
