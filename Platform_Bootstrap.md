@@ -344,4 +344,6 @@ Obtain the tarball from https://invisible-mirror.net/archives/AdaCurses/AdaCurse
 --with-ada-objects=/raven/lib/adacurses \
 --libdir=/raven/lib/adacurses \
 --prefix=/raven
+env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin ~/ravjail/usr/bin/make -m ~/workzone/mk
+sudo env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin ~/ravjail/usr/bin/make -m ~/workzone/mk install
 ```
