@@ -305,19 +305,18 @@ Download tarball from https://ftp.openbsd.org/pub/OpenBSD/LibreSSL/libressl-2.7.
 
 ### Finally, build pkg(8)
 
-We're going to use an older version of pkg(8) because the build system conversion to autosetup introduced the use of "ar -M" which is a gnu AR-specific command.  So download https://codeload.github.com/jrmarino/pkg/tar.gz/38c8e9f?dummy=/pkg-bootstrap.tar.gz and put it in the distfiles directory.
+We're going to use an older version of pkg(8) because the build system conversion to autosetup introduced the use of "ar -M" which is a gnu AR-specific command.  So download https://codeload.github.com/jrmarino/pkg/tar.gz/38c8e9f?dummy=/pkg-38c8e9f.tar.gz and put it in the distfiles directory.
 
 ```
 > cd ~/workzone
-> tar -xf distfiles/pkg-master.zip
-> cd pkg-master
-> chmod 755 ./configure autosetup/autosetup-find-tclsh
+> tar -xf distfiles/pkg-38c8e9f.tar.gz
+> cd pkg-38c8e9f
 > env PATH=/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin ./configure \
 --mandir=/raven/share/man \
 --pkgconfigdir=/raven/lib/pkgconfig \
+--disable-maintainer-mode \
 --prefix=/raven
-> make CFLAGS=-I/raven/include LDFLAGS=-L/raven/lib
+> ~/ravjail/usr/bin/make -m ~/workzone/mk CFLAGS=-I/raven/include LDFLAGS=-L/raven/lib
 > sudo make install
 ```
 
-Note external/libpkg/Makefile* specifies "ar -M" which is a gnu ar specific command.  You may need to build binutils and modify this Makefile to use gnu ar here.
