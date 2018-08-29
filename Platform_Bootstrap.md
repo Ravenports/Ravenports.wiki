@@ -418,6 +418,8 @@ Download latest release (e.g. https://github.com/jrmarino/ravenadm/archive/v1.10
 > cd ravenadm-1.10
 > sed -i'' -e 's|:= dragonfly|:= macos|' src/definitions.ads
 > sed -i'' -e 's|"-gnat|"-g", "-gnat|' ravenadm.gpr
-> env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin gprbuild -aP /raven/share/gprconfig -p -P ravenadm
-> env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin gcc ravenexec/ravenexec.c -o build/ravenexec
+> env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin \
+gprbuild -aP /raven/share/gprconfig -p -P ravenadm
+> env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin \
+gcc ravenexec/ravenexec.c -o build/ravenexec
 ```
