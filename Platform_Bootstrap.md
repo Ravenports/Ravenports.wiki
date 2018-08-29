@@ -422,4 +422,6 @@ Download latest release (e.g. https://github.com/jrmarino/ravenadm/archive/v1.10
 gprbuild -aP /raven/share/gprconfig -p -P ravenadm
 > env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin \
 gcc ravenexec/ravenexec.c -o build/ravenexec
+> sudo mkdir -p /raven/libexec
+> sudo cp build/ravenexec /raven/libexec/
 ```
