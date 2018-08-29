@@ -311,6 +311,7 @@ We're going to use an older version of pkg(8) because the build system conversio
 > cd ~/workzone
 > tar -xf distfiles/pkg-38c8e9f.tar.gz
 > cd pkg-38c8e9f
+> env PATH=/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin ./autogen.sh
 > env PATH=/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin ./configure \
 --mandir=/raven/share/man \
 --pkgconfigdir=/raven/lib/pkgconfig \
