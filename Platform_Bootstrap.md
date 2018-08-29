@@ -73,7 +73,7 @@ Download ftp://ftp.netbsd.org/pub/NetBSD/misc/sjg/bmake-20180512.tar.gz into ~/w
 
 ```
 mkdir -p ~/ravjail/usr/bin 
-cp ~/workzone/bmake/bmake ~/ravjail/usr/bin/
+cp ~/workzone/bmake/bmake ~/ravjail/usr/bin/make
 ```
 
 ## compiling custom uname
