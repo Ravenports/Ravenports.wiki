@@ -407,3 +407,15 @@ library project ADACURSES is
 
 end ADACURSES;
 ```
+
+## Start actual ravenadm build
+
+Download latest release (e.g. https://github.com/jrmarino/ravenadm/archive/v1.10.tar.gz) and put it in the distfiles directory.
+
+```
+> cd ~/workzone
+> tar -xf distfiles/ravenadm-1.10.tar.gz
+> cd ravenadm-1.10
+> sed -i'' -e 's|:= dragonfly|:= macos|' src/definitions.ads
+> env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin gprbuild -aP /raven/share/gprconfig -p -P ravenadm
+```
