@@ -312,12 +312,11 @@ We're going to use an older version of pkg(8) because the build system conversio
 > tar -xf distfiles/pkg-38c8e9f.tar.gz
 > cd pkg-38c8e9f
 > env PATH=/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin LIBTOOLIZE=glibtoolize ./autogen.sh
-> env PATH=/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin ./configure \
+> env PATH=/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin \
+CFLAGS=-I/raven/include LDFLAGS=-L/raven/lib ./configure \
 --mandir=/raven/share/man \
---pkgconfigdir=/raven/lib/pkgconfig \
 --disable-maintainer-mode \
 --prefix=/raven
 > ~/ravjail/usr/bin/make -m ~/workzone/mk CFLAGS=-I/raven/include LDFLAGS=-L/raven/lib
 > sudo make install
 ```
-
