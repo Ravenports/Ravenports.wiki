@@ -506,6 +506,11 @@ Download binutils-2.30.tar.xz from https://ftp.gnu.org/gnu/binutils/ and put it 
 ```
 Note that "ld" and "as" and "gprof" programs will not build on MacOS.  The gold linker is ELF-only so it will not build either.
 
+```
+> sudo cp /usr/bin/as /raven/toolchain/bin/
+> sudo cp /usr/bin/ld /raven/toolchain/bin/
+```
+
 # build toolchain gcc
 
 Download gcc-8.2.0.tar.xz from gnu mirror and put it distfiles directory.
