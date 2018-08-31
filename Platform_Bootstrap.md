@@ -488,6 +488,7 @@ Download binutils-2.30.tar.xz from https://ftp.gnu.org/gnu/binutils/ and put it 
 > tar -xf distfiles/binutils-2.30.tar.xz
 > cd binutils-2.30
 > env PATH=/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin ./configure \
+--build=x86_64-raven-darwin17.7.0 \
 --target=x86_64-raven-darwin17.7.0 \
 --prefix=/raven/toolchain \
 --disable-werror \
