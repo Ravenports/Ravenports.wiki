@@ -499,10 +499,9 @@ Download binutils-2.30.tar.xz from https://ftp.gnu.org/gnu/binutils/ and put it 
 --with-lib-path=/usr/lib \
 --enable-targets-all \
 --enable-x86-relax-relocations=no \
---enable-gold=default \
 --enable-plugins \
 --enable-relro=no
 > env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin make
 > sudo env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin make install
 ```
-Note that "ld" and "as" and "gprof" programs will not build on MacOS.
+Note that "ld" and "as" and "gprof" programs will not build on MacOS.  The gold linker is ELF-only so it will not build either.
