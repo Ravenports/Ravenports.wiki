@@ -525,5 +525,30 @@ Download patch-diff-ada, patch-diff-core, patch-diff-cxx from https://github.com
 > patch -p0 < ../patch-diff-cxx
 > sed -i.bak -e 's;\@PREFIX\@;/raven/toolchain;' -e 's;\@GCCAUX\@;gcc8;' gcc/config/darwin.h
 > sed -i.bak -e 's|/usr/bin/addr2line|/raven/toolchain/bin/addr2line|g' gcc/ada/traceback_symbolic.c
-
+env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/toolchain/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin ./configure \
+--build=x86_64-raven-darwin17.7.0 \
+--target=x86_64-raven-darwin17.7.0 \
+--prefix=/raven/toolchain/gcc8 \
+--with-local-prefix=/raven \
+--enable-languages="c,c++,ada,fortran" \
+--with-system-zlib \
+--with-gmp=/raven \
+--with-mpc=/raven \
+--with-mpfr=/raven \
+--enable-shared \
+--enable-threads=posix \
+--enable-checking=release \
+--enable-libquadmath \
+--disable-nls \
+--disable-multilib \
+--disable-libsanitizer \
+--disable-libvtv \
+--disable-libmpx \
+--disable-libcilkrts \
+--without-gnu-as \
+--without-gnu-ld \
+--with-as=/raven/toolchain/bin/as \
+--with-ld=/raven/toolchain/bin/ld \
+--with-pkgversion="Ravenports"
+env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/toolchain/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin make
 ```
