@@ -525,7 +525,9 @@ Download patch-diff-ada, patch-diff-core, patch-diff-cxx from https://github.com
 > patch -p0 < ../patch-diff-cxx
 > sed -i.bak -e 's;\@PREFIX\@;/raven/toolchain;' -e 's;\@GCCAUX\@;gcc8;' gcc/config/darwin.h
 > sed -i.bak -e 's|/usr/bin/addr2line|/raven/toolchain/bin/addr2line|g' gcc/ada/traceback_symbolic.c
-env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/toolchain/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin ./configure \
+> mkdir ../gcc8-build
+> cd ../gcc8-build
+> env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/toolchain/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin ../gcc-8.2.0/configure \
 --build=x86_64-raven-darwin17.7.0 \
 --target=x86_64-raven-darwin17.7.0 \
 --prefix=/raven/toolchain/gcc8 \
@@ -550,5 +552,5 @@ env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/toolchain/bin:/raven/bin:/usr/
 --with-as=/raven/toolchain/bin/as \
 --with-ld=/raven/toolchain/bin/ld \
 --with-pkgversion="Ravenports"
-env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/toolchain/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin make
+> env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/toolchain/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin make
 ```
