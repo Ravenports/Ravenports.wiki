@@ -7,6 +7,7 @@ Programs that must be hand-compiled:
    1. coreutils
    1. pkg(8)
    1. ravenadm (requires ada compiler)
+   1. ravensys-toolchain
 
 ## Compiling bmake
 
@@ -41,8 +42,8 @@ so for macos, this converts to:
  	    Var_Set(".MAKE.PPID", tmp, VAR_GLOBAL, 0);
 +	    Var_Set(".MAKE.OS.NAME",          "MacOS",   VAR_GLOBAL, 0);
 +	    Var_Set(".MAKE.OS.VERSION",       "170700",  VAR_GLOBAL, 0);
-+	    Var_Set(".MAKE.OS.RELEASE",       "10.13.6", VAR_GLOBAL, 0);
-+	    Var_Set(".MAKE.OS.MAJOR",         "10.13",   VAR_GLOBAL, 0);
++	    Var_Set(".MAKE.OS.RELEASE",       "17.7.0", VAR_GLOBAL, 0);
++	    Var_Set(".MAKE.OS.MAJOR",         "17.7",   VAR_GLOBAL, 0);
 +	    Var_Set(".MAKE.OS.ARCHITECTURE",  "x86_64",  VAR_GLOBAL, 0);
 +	    Var_Set(".MAKE.OS.ARCH.STANDARD", "x86_64",  VAR_GLOBAL, 0);
  	}
@@ -424,4 +425,23 @@ gprbuild -aP /raven/share/gprconfig -p -P ravenadm
 gcc ravenexec/ravenexec.c -o build/ravenexec
 > sudo mkdir -p /raven/libexec
 > sudo cp build/ravenexec /raven/libexec/
+```
+
+# Build the ravensys-toolchain
+
+## build gmp library (static)
+
+Download gmp-6.1.2.tar.tx from https://ftp.gnu.org/gnu/gmp/ and put it into the distfiles directory.
+```
+> cd ~/workzone
+> tar -xf distfiles/gmp-6.1.2.tar.xz
+> cd gmp-6.1.2
+> env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin ./configure \
+--prefix=/raven \
+--build=x86_64-raven-darwin17.7.0 \
+--enable-cxx \
+--enable-shared=no \
+--enable-static=yes
+> env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin make
+> sudo env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin make install
 ```
