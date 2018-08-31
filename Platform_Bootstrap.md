@@ -478,3 +478,30 @@ Download mpc-1.0.0.tar.gz from https://ftp.gnu.org/gnu/mpc/ and put it into the 
 > env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin make
 > sudo env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin make install
 ```
+
+# build toolchain binutils
+
+Download binutils-2.30.tar.xz from https://ftp.gnu.org/gnu/binutils/ and put it in distfiles directory.
+
+```
+> cd ~/workzone
+> tar -xf distfiles/binutils-2.30.tar.xz
+> cd binutils-2.30
+> env PATH=/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin ./configure \
+--target=x86_64-raven-darwin17.7.0 \
+--prefix=/raven/toolchain \
+--disable-werror \
+--disable-shared \
+--with-system-zlib \
+--with-gmp=/raven \
+--with-mpfr=/raven \
+--with-lib-path=/usr/lib \
+--enable-targets-all \
+--enable-x86-relax-relocations=no \
+--enable-gold=default \
+--enable-plugins \
+--enable-relro=no
+> env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin make
+> sudo env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin make install
+```
+Note that "ld" and "as" and "gprof" programs will not build on MacOS.
