@@ -505,3 +505,17 @@ Download binutils-2.30.tar.xz from https://ftp.gnu.org/gnu/binutils/ and put it 
 > sudo env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin make install
 ```
 Note that "ld" and "as" and "gprof" programs will not build on MacOS.  The gold linker is ELF-only so it will not build either.
+
+# build toolchain gcc
+
+Download gcc-8.2.0.tar.xz from gnu mirror and put it distfiles directory.
+Download patch-diff-ada, patch-diff-core, patch-diff-cxx from https://github.com/jrmarino/ravensource/tree/master/bucket_D6/gcc8/patches and put them in the distfiles directory.
+
+```
+> cd ~/workzone
+> tar -xf distfiles/gcc-8.2.0.tar.xz
+> cd gcc-8.2.0
+> patch < ../patch-diff-ada
+> patch < ../patch-diff-core
+> patch < ../patch-diff-cxx
+```
