@@ -445,3 +445,19 @@ Download gmp-6.1.2.tar.tx from https://ftp.gnu.org/gnu/gmp/ and put it into the 
 > env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin make
 > sudo env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin make install
 ```
+
+## build mpfr library (static)
+
+Download mpfr-4.0.1.tar.xz from http://www.mpfr.org/mfpr-4.0.1/ and put it into the distfiles directory.
+```
+> cd ~/workzone
+> tar -xf distfiles/mpfr-4.0.1.xz
+> cd mpfr-4.0.1
+> env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin ./configure \
+--prefix=/raven \
+--with-gmp=/raven \
+--enable-shared=no \
+--enable-static=yes
+> env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin make
+> sudo env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin make install
+```
