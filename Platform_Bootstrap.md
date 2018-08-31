@@ -520,9 +520,9 @@ Download patch-diff-ada, patch-diff-core, patch-diff-cxx from https://github.com
 > cd ~/workzone
 > tar -xf distfiles/gcc-8.2.0.tar.xz
 > cd gcc-8.2.0
-> patch -p0 < ../patch-diff-ada
-> patch -p0 < ../patch-diff-core
-> patch -p0 < ../patch-diff-cxx
+> patch -p0 < ../distfiles/patch-diff-ada
+> patch -p0 < ../distfiles/patch-diff-core
+> patch -p0 < ../distfiles/patch-diff-cxx
 > sed -i.bak -e 's;\@PREFIX\@;/raven/toolchain;' -e 's;\@GCCAUX\@;gcc8;' gcc/config/darwin.h
 > sed -i.bak -e 's|/usr/bin/addr2line|/raven/toolchain/bin/addr2line|g' gcc/ada/traceback_symbolic.c
 > mkdir ../gcc8-build
