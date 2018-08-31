@@ -448,7 +448,7 @@ Download gmp-6.1.2.tar.tx from https://ftp.gnu.org/gnu/gmp/ and put it into the 
 
 ## build mpfr library (static)
 
-Download mpfr-4.0.1.tar.xz from http://www.mpfr.org/mfpr-4.0.1/ and put it into the distfiles directory.
+Download mpfr-4.0.1.tar.xz from http://www.mpfr.org/mpfr-4.0.1/ and put it into the distfiles directory.
 ```
 > cd ~/workzone
 > tar -xf distfiles/mpfr-4.0.1.xz
