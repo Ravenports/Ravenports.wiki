@@ -608,6 +608,15 @@ First, download all the files from https://github.com/jrmarino/ravensource/tree/
 > echo "x86_64" > ~/ravjail/usr/share/STDARCH
 ```
 
+## Install replicant information
+
+```
+> cd ~/ravjail/usr/share
+> cp -a /etc/passwd .
+> cp -a /etc/master.passwd .
+> cp -a /etc/group .
+```
+
 # Try to build something
 
 ```
