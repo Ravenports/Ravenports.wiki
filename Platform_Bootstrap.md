@@ -586,6 +586,16 @@ Change directory to where ravenadm was built, then:
 => press [return]
 ```
 
+## Build the fetch program
+
+First, download all the files from https://github.com/jrmarino/ravensource/tree/master/bucket_AD/fetch/files into ~/workzone/fetch-files
+
+```
+> cd ~/workzone/fetch-files
+> ~/ravjail/usr/bin/make -m ~/workzone/mk PREFIX=/raven
+> sudo cp fetch ~/ravjail/usr/bin
+```
+
 # Try to build something
 
 ```
