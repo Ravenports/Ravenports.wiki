@@ -504,7 +504,7 @@ Download binutils-2.30.tar.xz from https://ftp.gnu.org/gnu/binutils/ and put it 
 > env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin make
 > sudo env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin make install
 ```
-Note that "ld" and "as" and "gprof" programs will not build on MacOS.  The gold linker is ELF-only so it will not build either.  The "nm", "ar", and "ranlib" program are not usable by gcc on macos, so they need to be replaced by native versions.
+Note that "ld" and "as" and "gprof" programs will not build on MacOS.  The gold linker is ELF-only so it will not build either.  The "nm", "ar", and "ranlib" program are not usable by gcc on macos, so they need to be replaced by native versions.  The "strip" program also works differently.
 
 ```
 > sudo cp /usr/bin/as /raven/toolchain/bin/
