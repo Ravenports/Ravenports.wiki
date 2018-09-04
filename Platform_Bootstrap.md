@@ -576,7 +576,7 @@ These packages don't exist yet, so we'll put in placeholders and use an environm
 Change directory to where ravenadm was built, then:
 
 ```
-> sudo ravenadm configure
+> sudo ./ravenadm configure
 => press [>] to create a new profile
 => name the new profile "bootstrap"
 => press [A] to set root directory
@@ -584,4 +584,14 @@ Change directory to where ravenadm was built, then:
 => press [B] to set toolchain
 => enter "/raven/toolchain"
 => press [return]
+```
+
+# Try to build something
+
+```
+> sudo mkdir -p /var/ravenports/conspiracy
+> sudo mkdir -p /var/ravenports/distfiles
+> sudo mkdir -p /var/ravenports/bootstrap
+> sudo ./ravenadm update-ports
+> sudo ./ravenadm test indexinfo
 ```
