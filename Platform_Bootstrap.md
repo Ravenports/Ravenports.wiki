@@ -560,12 +560,12 @@ These packages don't exist yet, so we'll put in placeholders and use an environm
 
 ```
 > sudo mkdir /raven/toolchain/share
-> touch binutils-single-ravensys-2.3.1.tzst
-> touch gcc8-ada_run-standard-8.2.0.tzst
-> touch gcc8-compilers-standard-8.2.0.tzst
-> touch gcc8-complete-standard-8.2.0.tzst
-> touch gcc8-cxx_run-standard-8.2.0.tzst
-> touch gcc8-fortran_run-standard-8.2.0.tzst
-> touch gcc8-infopages-standard-8.2.0.tzst
-> touch gcc8-libs-standard-8.2.0.tzst
+> sudo touch binutils-single-ravensys-2.3.1.tzst
+> sudo touch gcc8-ada_run-standard-8.2.0.tzst
+> sudo touch gcc8-compilers-standard-8.2.0.tzst
+> sudo touch gcc8-complete-standard-8.2.0.tzst
+> sudo touch gcc8-cxx_run-standard-8.2.0.tzst
+> sudo touch gcc8-fortran_run-standard-8.2.0.tzst
+> sudo touch gcc8-infopages-standard-8.2.0.tzst
+> sudo touch gcc8-libs-standard-8.2.0.tzst
 ```
