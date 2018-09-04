@@ -576,6 +576,7 @@ These packages don't exist yet, so we'll put in placeholders and use an environm
 Change directory to where ravenadm was built, then:
 
 ```
+> sudo mkdir -p /var/obj/ravenports
 > sudo ./ravenadm configure
 => press [>] to create a new profile
 => name the new profile "bootstrap"
@@ -583,6 +584,8 @@ Change directory to where ravenadm was built, then:
 => enter something like "/Users/jrmarino/ravjail"
 => press [B] to set toolchain
 => enter "/raven/toolchain"
+=> press [J] to set build base (/usr/obj can't be used on macos)
+=> enter "/var/obj/ravenports"
 => press [return]
 ```
 
