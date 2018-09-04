@@ -425,7 +425,7 @@ gprbuild -aP /raven/share/gprconfig -p -P ravenadm
 gcc ravenexec/ravenexec.c -o build/ravenexec
 > sudo mkdir -p /raven/libexec /raven/share/ravenadm
 > sudo cp build/ravenexec /raven/libexec/
-> sudo cp www/raven-project.png /raven/share/ravenadm/
+> sudo cp www/* /raven/share/ravenadm/
 ```
 
 # Build the ravensys-toolchain
