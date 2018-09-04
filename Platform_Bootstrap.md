@@ -555,6 +555,16 @@ Download patch-diff-ada, patch-diff-core, patch-diff-cxx from https://github.com
 > sudo env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/toolchain/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin make install
 ```
 
+## compiling digest programs (requires openssl)
+
+Download all files from https://github.com/jrmarino/ravensource/tree/master/bucket_B3/sha256/files and place them in ~/workzone/sha256
+
+```
+> cd ~/workzone/sha256
+> ~/ravjail/usr/bin/make -m ~/workzone/mk PREFIX=/raven
+> sudo cp sha256 md5 ~/ravjail/bin/
+```
+
 ## Add fake compiler packages
 
 These packages don't exist yet, so we'll put in placeholders and use an environment variable to build packages without them (only during the bootstrap process, of course)
