@@ -596,6 +596,15 @@ First, download all the files from https://github.com/jrmarino/ravensource/tree/
 > sudo cp fetch ~/ravjail/usr/bin
 ```
 
+## Establish platform information
+
+```
+> echo "170700" > ~/ravjail/usr/share/OSVERSION
+> echo "17.7.0" > ~/ravjail/usr/share/OSRELEASE
+> echo "17.7"   > ~/ravjail/usr/share/OSMAJOR
+> echo "x86_64" > ~/ravjail/usr/share/STDARCH
+```
+
 # Try to build something
 
 ```
