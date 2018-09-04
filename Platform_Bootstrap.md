@@ -570,3 +570,18 @@ These packages don't exist yet, so we'll put in placeholders and use an environm
 > sudo touch gcc8-infopages-standard-8.2.0.tzst
 > sudo touch gcc8-libs-standard-8.2.0.tzst
 ```
+
+# Configure ravenadm
+
+Change directory to where ravenadm was built, then:
+
+```
+> sudo ravenadm configure
+=> press [>] to create a new profile
+=> name the new profile "bootstrap"
+=> press [A] to set root directory
+=> enter something like "/Users/jrmarino/ravjail"
+=> press [B] to set toolchain
+=> enter "/raven/toolchain"
+=> press [return]
+```
