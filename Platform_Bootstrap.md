@@ -580,6 +580,9 @@ These packages don't exist yet, so we'll put in placeholders and use an environm
 > sudo touch gcc8-fortran_run-standard-8.2.0.tzst
 > sudo touch gcc8-infopages-standard-8.2.0.tzst
 > sudo touch gcc8-libs-standard-8.2.0.tzst
+> cd /raven/toolchain/gcc8/bin
+> cp gcc cc
+> cp g++ CC
 ```
 
 # Configure ravenadm
