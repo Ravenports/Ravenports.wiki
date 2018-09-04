@@ -561,7 +561,7 @@ These packages don't exist yet, so we'll put in placeholders and use an environm
 ```
 > sudo mkdir /raven/toolchain/share
 > cd /raven/toolchain/share
-> sudo touch binutils-single-ravensys-2.3.1.tzst
+> sudo touch binutils-single-ravensys-2.31.1.tzst
 > sudo touch gcc8-ada_run-standard-8.2.0.tzst
 > sudo touch gcc8-compilers-standard-8.2.0.tzst
 > sudo touch gcc8-complete-standard-8.2.0.tzst
