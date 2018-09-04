@@ -462,7 +462,7 @@ Download mpfr-4.0.1.tar.xz from http://www.mpfr.org/mpfr-4.0.1/ and put it into 
 > sudo env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin make install
 ```
 
-# build mpc library (static)
+## build mpc library (static)
 
 Download mpc-1.0.0.tar.gz from https://ftp.gnu.org/gnu/mpc/ and put it into the distfiles directory.
 ```
@@ -479,7 +479,7 @@ Download mpc-1.0.0.tar.gz from https://ftp.gnu.org/gnu/mpc/ and put it into the 
 > sudo env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin make install
 ```
 
-# build toolchain binutils
+## build toolchain binutils
 
 Download binutils-2.30.tar.xz from https://ftp.gnu.org/gnu/binutils/ and put it in distfiles directory.
 
@@ -511,7 +511,7 @@ Note that "ld" and "as" and "gprof" programs will not build on MacOS.  The gold 
 > sudo cp /usr/bin/ld /raven/toolchain/bin/
 ```
 
-# build toolchain gcc
+## build toolchain gcc
 
 Download gcc-8.2.0.tar.xz from gnu mirror and put it distfiles directory.
 Download patch-diff-ada, patch-diff-core, patch-diff-cxx from https://github.com/jrmarino/ravensource/tree/master/bucket_D6/gcc8/patches and put them in the distfiles directory.
@@ -551,4 +551,21 @@ Download patch-diff-ada, patch-diff-core, patch-diff-cxx from https://github.com
 --with-ld=/raven/toolchain/bin/ld \
 --with-pkgversion="Ravenports"
 > env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/toolchain/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin make
+> sudo env PATH=/Users/jrmarino/opt/GNAT/2018/bin:/raven/toolchain/bin:/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin make install
+```
+
+## Add fake compiler packages
+
+These packages don't exist yet, so we'll put in placeholders and use an environment variable to build packages without them (only during the bootstrap process, of course)
+
+```
+> sudo mkdir /raven/toolchain/share
+> touch binutils-single-ravensys-2.3.1.tzst
+> gcc8-ada_run-standard-8.2.0.tzst
+> gcc8-compilers-standard-8.2.0.tzst
+> gcc8-complete-standard-8.2.0.tzst
+> gcc8-cxx_run-standard-8.2.0.tzst
+> gcc8-fortran_run-standard-8.2.0.tzst
+> gcc8-infopages-standard-8.2.0.tzst
+> gcc8-libs-standard-8.2.0.tzst
 ```
