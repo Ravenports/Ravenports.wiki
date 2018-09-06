@@ -40,7 +40,7 @@ so for macos, this converts to:
  	    Var_Set(".MAKE.PID", tmp, VAR_GLOBAL, 0);
  	    snprintf(tmp, sizeof(tmp), "%u", getppid());
  	    Var_Set(".MAKE.PPID", tmp, VAR_GLOBAL, 0);
-+	    Var_Set(".MAKE.OS.NAME",          "MacOS",   VAR_GLOBAL, 0);
++	    Var_Set(".MAKE.OS.NAME",          "Darwin",   VAR_GLOBAL, 0);
 +	    Var_Set(".MAKE.OS.VERSION",       "170700",  VAR_GLOBAL, 0);
 +	    Var_Set(".MAKE.OS.RELEASE",       "17.7.0", VAR_GLOBAL, 0);
 +	    Var_Set(".MAKE.OS.MAJOR",         "17.7",   VAR_GLOBAL, 0);
