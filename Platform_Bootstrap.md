@@ -40,7 +40,7 @@ so for macos, this converts to:
  	    Var_Set(".MAKE.PID", tmp, VAR_GLOBAL, 0);
  	    snprintf(tmp, sizeof(tmp), "%u", getppid());
  	    Var_Set(".MAKE.PPID", tmp, VAR_GLOBAL, 0);
-+	    Var_Set(".MAKE.OS.NAME",          "Darwin",   VAR_GLOBAL, 0);
++	    Var_Set(".MAKE.OS.NAME",          "MacOS",   VAR_GLOBAL, 0);
 +	    Var_Set(".MAKE.OS.VERSION",       "170700",  VAR_GLOBAL, 0);
 +	    Var_Set(".MAKE.OS.RELEASE",       "17.7.0", VAR_GLOBAL, 0);
 +	    Var_Set(".MAKE.OS.MAJOR",         "17.7",   VAR_GLOBAL, 0);
@@ -84,10 +84,10 @@ Download https://raw.githubusercontent.com/jrmarino/ravensource/master/bucket_BC
 ```
 > mkdir -p ~/workzone/uname
 > cd ~/workzone/uname
-> sed -e 's|@OPSYS@|MacOS|g' \
+> sed -e 's|@OPSYS@|Darwin|g' \
 -e 's|@ARCH@|x86_64|g' \
 -e 's|@PLATFORM@|x86_64|g' \
--e 's|@RELEASE@|MacOS-RAVEN|g' \
+-e 's|@RELEASE@|17.7-RAVEN|g' \
 -e 's|@USERVER@|170700|g' \
 ../distfiles/uname.c.in > uname.c
 > gcc uname.c -o uname
