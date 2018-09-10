@@ -211,7 +211,7 @@ Download tarball from https://github.com/facebook/zstd/archive/v1.3.5.tar.gz and
 > cd ~/workzone
 > tar -xf distfiles/zstd-1.3.5.tar.gz
 > cd zstd-1.3.5
-> make
+> make prefix=/raven
 > sudo make prefix=/raven install
 ```
 
