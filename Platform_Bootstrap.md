@@ -263,12 +263,12 @@ Download tarball from https://tukaani.org/xz/xz-5.2.4.tar.gz and put in the dist
 
 ### Build libarchive from source
 
-Download zip tarball from head of https://github.com/libarchive/libarchive (unless libarchive 3.3.3 has already been released.  If so, grab the latest release instead.) and put in in the distfiles directory.
+Download libarchive-3.3.3.tar.gz tarball from http://libarchive.org/downloads/ and put in in the distfiles directory.
 
 ```
 > cd ~/workzone
-> tar -xf distfiles/libarchive-master.zip
-> cd libarchive-master
+> tar -xf distfiles/libarchive-3.3.3.tar.gz
+> cd libarchive-3.3.3
 > env PATH=/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin ./build/autogen.sh
 > env PATH=/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin CFLAGS=-I/raven/include ./configure \
 --prefix=/raven \
