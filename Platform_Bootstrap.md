@@ -321,7 +321,7 @@ CFLAGS=-I/raven/include LDFLAGS="-L/raven/lib -Wl,-rpath,/raven/lib" ./configure
 LDFLAGS="-L/raven/lib -Wl,-rpath,/raven/lib"
 > sudo make install
 ```
-Note: pkg-static wouldn't link (similar to linux/solaris) statically and for some reason it's looking for zstd library at /usr/local/lib.  copying libzstd.* to /usr/local/lib allows pkg-static to work (on the surface at least)
+Note: pkg-static wouldn't link statically (similar to linux/solaris).
 
 ```
 > cp src/pkg-static ~/ravjail/usr/bin/
