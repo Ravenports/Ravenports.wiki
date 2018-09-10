@@ -285,8 +285,8 @@ Download libarchive-3.3.3.tar.gz tarball from http://libarchive.org/downloads/ a
 --enable-bsdtar=no \
 --enable-bsdcat=no \
 --enable-bsdcpio=no
-> make
-> sudo make install
+> env PATH=/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin make
+> sudo env PATH=/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin make install
 ```
 
 ### build libressl (simpler than openssl)
