@@ -87,10 +87,10 @@ Download https://raw.githubusercontent.com/jrmarino/ravensource/master/bucket_BC
 > sed -e 's|@OPSYS@|Darwin|g' \
 -e 's|@ARCH@|x86_64|g' \
 -e 's|@PLATFORM@|x86_64|g' \
--e 's|@RELEASE@|17.7-RAVEN|g' \
+-e 's|@RELEASE@|17-RAVEN|g' \
 -e 's|@USERVER@|170700|g' \
 ../distfiles/uname.c.in > uname.c
-> gcc uname.c -o uname
+> cc uname.c -o uname
 > cp uname ~/ravjail/usr/bin/
 ```
 
