@@ -269,7 +269,7 @@ Download libarchive-3.3.3.tar.gz tarball from http://libarchive.org/downloads/ a
 > cd ~/workzone
 > tar -xf distfiles/libarchive-3.3.3.tar.gz
 > cd libarchive-3.3.3
-> env PATH=/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin CFLAGS=-I/raven/include ./configure \
+> env PATH=/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin CFLAGS=-I/raven/include CPPFLAGS=-I/raven/include ./configure \
 --prefix=/raven \
 --without-xml2 \
 --without-iconv \
