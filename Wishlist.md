@@ -117,7 +117,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | luakit | Leonid B. | desktop |
 | audio/cmus | Leonid B. | trivial |
 | qemu | Leonid B. | virtual machine |
-| games/wtf | Leonid B. | translates common internet acronyms |
 | obs-studio | Leonid B. | streaming/recording software |
 | roundcube | Aleksej L. | |
 | ikiwiki | Aleksej L. | |
@@ -148,3 +147,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~irc/znc~                     | Aaron L. | IRC bouncer |
 | ~mg~ | Leonid B. | emacs-like text editor |
 | ~aucatctl~ | Leonid B. | desktop |
+| ~games/wtf~ | Leonid B. | translates common internet acronyms |
