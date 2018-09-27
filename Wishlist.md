@@ -96,7 +96,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | www/links | Leonid B. | trivial |
 | ksh | Leonid B. | trivial, I think ksh from OpenBSD is most preferable |
 | audio/siren | Leonid B. | trivial |
-| aucatctl | Leonid B. | desktop |
 | more xorg-driver-video-* ports | Leonid B. | desktop |
 | xlockmore | Leonid B. | desktop |
 | xpaint | Leonid B. | desktop |
@@ -148,3 +147,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~graphics/ImageMagick7~ | Andrey O. / Aaron L. | image manipulatin tool |
 | ~irc/znc~                     | Aaron L. | IRC bouncer |
 | ~mg~ | Leonid B. | emacs-like text editor |
+| ~aucatctl~ | Leonid B. | desktop |
