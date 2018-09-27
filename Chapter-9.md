@@ -12,7 +12,7 @@ If the standard variant has no defined options, there's no ability to configure 
 
 ## Syntax
 
-This section describes the main options and the option helpers usage.  It largely mirrors the information in [Specifications](../Chapter-3).
+This section describes the main options and the option helpers usage.  It largely mirrors the information in [Specifications](Chapter-3).
 
 ### OPTIONS_AVAILABLE
 
