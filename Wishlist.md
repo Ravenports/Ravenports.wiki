@@ -95,7 +95,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | graphics/xv | Leonid B. | trivial |
 | www/links | Leonid B. | trivial |
 | ksh | Leonid B. | trivial, I think ksh from OpenBSD is most preferable |
-| audio/siren | Leonid B. | trivial |
 | more xorg-driver-video-* ports | Leonid B. | desktop |
 | xlockmore | Leonid B. | desktop |
 | xpaint | Leonid B. | desktop |
@@ -148,3 +147,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~mg~ | Leonid B. | emacs-like text editor |
 | ~aucatctl~ | Leonid B. | desktop |
 | ~games/wtf~ | Leonid B. | translates common internet acronyms |
+| ~audio/siren~ | Leonid B. | trivial |
