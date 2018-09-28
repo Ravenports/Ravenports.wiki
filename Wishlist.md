@@ -102,7 +102,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | lldb | Leonid B. | debugger |
 | full qt5 | Leonid B. | desktop |
 | wayland | Leonid B. | desktop |
-| openiked | Leonid B. | VPN |
+| openiked and racoon | Leonid B. | VPN |
 | tinc | Leonid B. | VPN |
 | httpd | Leonid B. | OpenBSD HTTP daemon |
 | i2pd | Leonid B. | invisible internet (anonymizer) |
