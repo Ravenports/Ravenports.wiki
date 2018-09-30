@@ -117,6 +117,10 @@ Include Common Platform Enumeration (CPE) information in package manifest as a C
 > 
 > 3. The entire CPE string can be defined with CPE_STR which overrides all other settings.
 
+## desktop-utils
+
+TBW
+
 ## destdirfix
 
 Arguments: [none]
