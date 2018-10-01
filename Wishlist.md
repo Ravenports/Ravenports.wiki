@@ -89,14 +89,12 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | qtox | Leonid B. | desktop |
 | qutebrowser | Leonid B. | desktop |
 | rust | Leonid B. | programming language |
-| cvs and opencvs | Leonid B. | version control system |
 | mutt | Leonid B. | desktop |
 | mail/fdm | Leonid B. | trivial |
 | graphics/xv | Leonid B. | trivial |
 | www/links | Leonid B. | trivial |
 | ksh | Leonid B. | trivial, I think ksh from OpenBSD is most preferable |
 | more xorg-driver-video-* ports | Leonid B. | desktop |
-| xlockmore | Leonid B. | desktop |
 | xpaint | Leonid B. | desktop |
 | zathura and its plugins | Leonid B. | desktop |
 | lldb | Leonid B. | debugger |
@@ -117,6 +115,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | audio/cmus | Leonid B. | trivial |
 | qemu | Leonid B. | virtual machine |
 | obs-studio | Leonid B. | streaming/recording software |
+| imv | Leonid B. | image viewer |
 | roundcube | Aleksej L. | |
 | ikiwiki | Aleksej L. | |
 | syncthing | Aleksej L. | |
@@ -148,3 +147,5 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~aucatctl~ | Leonid B. | desktop |
 | ~games/wtf~ | Leonid B. | translates common internet acronyms |
 | ~audio/siren~ | Leonid B. | trivial |
+| ~xlockmore~ | Leonid B. | desktop |
+| ~cvs and opencvs~ | Leonid B. | version control system |
