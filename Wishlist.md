@@ -83,8 +83,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | sysutils/password-store      | Aaron L. | CLI password management tool |
 | textproc/the_silver_searcher | Aaron L. | Code-searching tool similar to ack but faster |
 | www/radicale2                | Aaron L. | Simple CardDAV/CalDAV server in Python |
-| net-im/tox | Leonid B. | chat protocol library |
-| toxic | Leonid B. | desktop |
 | utox | Leonid B. | desktop |
 | qtox | Leonid B. | desktop |
 | qutebrowser | Leonid B. | desktop |
@@ -149,3 +147,5 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~audio/siren~ | Leonid B. | trivial |
 | ~xlockmore~ | Leonid B. | desktop |
 | ~cvs and opencvs~ | Leonid B. | version control system |
+| ~net-im/tox~ | Leonid B. | chat protocol library |
+| ~toxic~ | Leonid B. | desktop |
