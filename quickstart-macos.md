@@ -16,7 +16,8 @@ A static version of pkg(8) has been built for Mac High Sierra and later. It has 
 
 To extract the contents to /raven, e.g:
 ```
-tar -xzf raven-darwin-bootstrap.tar.gz -C /
+cd ~/Downloads
+sudo tar -xzf raven-darwin-bootstrap.tar.gz -C /
 ```
 
 The following files should be installed now:
