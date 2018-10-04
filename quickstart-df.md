@@ -1,6 +1,6 @@
 # Quickstart guide for DragonFly testing
 
-Ravenports requires bootstrapping on each supported platform.  Currently it has  been bootstrapped for DragonFly, FreeBSD64, Linux x86_64 and Solaris/Illumos.
+Ravenports requires bootstrapping on each supported platform.  DragonFly only supports the x86_64 platform. 
 
 ## Quickstep 1.  Obtain bootstrap pkg(8) for DragonFly
 
