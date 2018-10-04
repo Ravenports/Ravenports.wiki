@@ -1,6 +1,6 @@
 # Quickstart guide for Linux testing
 
-Ravenports requires bootstrapping on each supported platform.  Currently it has been bootstrapped for DragonFly, FreeBSD64 and Linux x86_64.
+Ravenports requires bootstrapping on each supported platform.  For Linux, the only platform currently supported is x86_64. 
 
 ## Quickstep 1.  Obtain bootstrap pkg(8) for Linux
 
