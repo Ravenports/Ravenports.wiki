@@ -51,12 +51,12 @@ executables are available during install time.
 ## Quickstep 4. Fetch repository information
 
 ```
-/raven/sbin/pkg upgrade
+sudo pkg upgrade
 ```
 
 ## Quickstep 5. Install a package
 ```
-/raven/sbin/pkg install -y vim-single-standard
+sudo pkg install -y gmake-single-standard
 ```
 
 # Additional references:
