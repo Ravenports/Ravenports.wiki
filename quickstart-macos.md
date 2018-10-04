@@ -10,10 +10,8 @@ The plan is to add capability for Ravenports to function on non-NULL mount syste
 
 ## Quickstep 1.  Obtain bootstrap pkg(8) for Darwin
 
-A static version of pkg(8) has been built for Mac High Sierra and later. It has been prepackaged along with an initial configuration file to allow for quick installation. To obtain the tarball:
-```
-wget http://www.ravenports.com/repository/raven-darwin-bootstrap.tar.gz
-```
+A static version of pkg(8) has been built for Mac High Sierra and later. It has been prepackaged along with an initial configuration file to allow for quick installation. To obtain the tarball, grab it at [www.ravenports.com/repository/raven-darwin-bootstrap.tar.gz](http://www.ravenports.com/repository/raven-darwin-bootstrap.tar.gz)
+
 ## Quickstep 2: Extract contents
 
 To extract the contents to /raven, e.g:
