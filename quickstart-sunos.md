@@ -1,6 +1,6 @@
 # Quickstart guide for Solaris/Illumos users
 
-Ravenports requires bootstrapping on each supported platform.  Currently it has been bootstrapped for DragonFly, FreeBSD64 Linux x86_64, and Solaris/Illumos.
+Ravenports requires bootstrapping on each supported platform. For Solaris/Illumos, the only supported platform is x86_64 (forward compatible from Solaris 10u8 and later).
 
 ## NOTE: For Solaris/Illumos, Ravenports is effectively binary packages *ONLY*
 
