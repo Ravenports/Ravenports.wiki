@@ -32,20 +32,15 @@ The following files should be installed now:
 
 As root, edit the profile to alter path
 ```
-vi ~/.profile
+vi ~/.bash_profile
 ```
 
-e.g. change PATH from
+append with line something like:
 ```
-export PATH=/usr/gnu/bin:/usr/bin:/usr/sbin:/sbin
+export PATH=$PATH:/raven/sbin:/raven/bin
 ```
-to
-```
-export PATH=/raven/bin:/raven/sbin:/usr/gnu/bin:/usr/bin:/usr/sbin:/sbin
-```
-(or perhaps add that line to ~/.bashrc)
 
-Then log out and log back in again.  Check.
+The open a new terminal and check:
 ```
 printenv PATH
 ```
