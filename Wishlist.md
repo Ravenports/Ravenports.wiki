@@ -88,7 +88,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | qutebrowser | Leonid B. | desktop |
 | rust | Leonid B. | programming language |
 | mutt | Leonid B. | desktop |
-| mail/fdm | Leonid B. | trivial |
 | graphics/xv | Leonid B. | trivial |
 | www/links | Leonid B. | trivial |
 | ksh | Leonid B. | trivial, I think ksh from OpenBSD is most preferable |
@@ -146,6 +145,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~games/wtf~ | Leonid B. | translates common internet acronyms |
 | ~audio/siren~ | Leonid B. | trivial |
 | ~xlockmore~ | Leonid B. | desktop |
-| ~cvs and opencvs~ | Leonid B. | version control system |
+| opencvs~ | Leonid B. | version control system |
 | ~net-im/tox~ | Leonid B. | chat protocol library |
 | ~toxic~ | Leonid B. | desktop |
+| mail/fdm | Leonid B. | trivial |
