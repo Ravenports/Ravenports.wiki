@@ -145,7 +145,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~games/wtf~ | Leonid B. | translates common internet acronyms |
 | ~audio/siren~ | Leonid B. | trivial |
 | ~xlockmore~ | Leonid B. | desktop |
-| opencvs~ | Leonid B. | version control system |
+| ~opencvs~ | Leonid B. | version control system |
 | ~net-im/tox~ | Leonid B. | chat protocol library |
 | ~toxic~ | Leonid B. | desktop |
-| mail/fdm | Leonid B. | trivial |
+| ~mail/fdm~ | Leonid B. | trivial |
