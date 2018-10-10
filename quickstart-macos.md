@@ -40,7 +40,7 @@ append with line something like:
 export PATH=$PATH:/raven/sbin:/raven/bin
 ```
 
-The open a new terminal and check:
+Then open a new terminal and check:
 ```
 printenv PATH
 ```
