@@ -14,7 +14,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | print/texlive-full    | Peeter M. / Uwe. M | for desktop |
 | graphics/okular  | Peeter M.  | for desktop |
 | irc/hexchat  | Peeter M. / Aaron L. | for desktop |
-| x11-fm/thunar  | Peeter M.  | for desktop |
+| x11-fm/thunar  | Peeter M.  | for desktop | kraileth
 | www/chromium  | Peeter M. / Uwe. M | for desktop |
 | latest firefox | many | blocked by lack of rust compiler |
 | https://github.com/svn2github/abc | gautier d.M | ada |
@@ -58,7 +58,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | password-store | Uwe M. | desktop |
 | psutils | Uwe M. | desktop |
 | rdesktop or freerdp | Uwe M. | desktop |
-| rofi | Uwe M. | desktop |
 | rox-filer | Uwe M. | desktop |
 | slim | Uwe M. | desktop |
 | vimb | Uwe M. / Leonid B. | desktop |
@@ -149,3 +148,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~net-im/tox~ | Leonid B. | chat protocol library |
 | ~toxic~ | Leonid B. | desktop |
 | ~mail/fdm~ | Leonid B. | trivial |
+| ~rofi~ | Uwe M. | desktop |
