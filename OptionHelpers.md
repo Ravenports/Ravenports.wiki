@@ -23,7 +23,9 @@ The setting of every option can modify specification variables.  This is a compl
 | [x].CONFIGURE_ENV_ON      | **ON** | Add content to CONFIGURE_ENV list
 | [x].CONFIGURE_WITH_BOTH   | OFF    | Add "--without-{content}" to CONFIGURE_ARGS list
 |                           | **ON** | Add "--with-{content}" to CONFIGURE_ARGS list
+| [x].CPPFLAGS_OFF          | OFF    | Add content to CPPFLAGS list
 | [x].CPPFLAGS_ON           | **ON** | Add content to CPPFLAGS list
+| [x].CXXFLAGS_OFF          | OFF    | Add content to CXXFLAGS list
 | [x].CXXFLAGS_ON           | **ON** | Add content to CXXFLAGS list
 | [x].DESCRIPTION           | --     | Defines or overrides description of option
 | [x].DF_INDEX_OFF          | OFF    | Add content to DF_INDEX list
@@ -37,6 +39,7 @@ The setting of every option can modify specification variables.  This is a compl
 | [x].INFO_OFF              | OFF    | Add content to INFO list
 | [x].INSTALL_TARGET_ON     | **ON** | Add content to INSTALL_TARGET list
 | [x].KEYWORDS_ON           | **ON** | Add content to KEYWORDS list
+| [x].LDFLAGS_OFF           | OFF    | Add content to LDFLAGS list
 | [x].LDFLAGS_ON            | **ON** | Add content to LDFLAGS list
 | [x].MAKE_ARGS_ON          | **ON** | Add content to MAKE_ARGS list
 | [x].MAKE_ARGS_OFF         | OFF    | Add content to MAKE_ARGS list
