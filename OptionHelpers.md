@@ -7,6 +7,7 @@ The setting of every option can modify specification variables.  This is a compl
 | [x].BUILDRUN_DEPENDS_ON   | **ON** | Add content to BUILDRUN_DEPENDS list
 | [x].BUILD_DEPENDS_OFF     | OFF    | Add content to BUILD_DEPENDS list
 | [x].BUILD_DEPENDS_ON      | **ON** | Add content to BUILD_DEPENDS list
+| [x].BUILD_TARGET_OFF      | OFF    | Add content to BUILD_TARGET list
 | [x].BUILD_TARGET_ON       | **ON** | Add content to BUILD_TARGET list
 | [x].CFLAGS_OFF            | OFF    | Add content to CFLAGS list
 | [x].CFLAGS_ON             | **ON** | Add content to CFLAGS list
