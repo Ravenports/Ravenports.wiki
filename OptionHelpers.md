@@ -32,17 +32,17 @@ The setting of every option can modify specification variables.  This is a compl
 | [x].DF_INDEX_ON           | **ON** | Add content to DF_INDEX list
 | [x].EXTRA_PATCHES_ON      | **ON** | Add content to EXTRA_PATCHES list
 | [x].EXTRACT_ONLY_ON       | **ON** | Add content to EXTRA_ONLY list
-| [x].GNOME_COMPONENTS_ON   | **ON** | Add content to GNOME_COMPONENTS list
 | [x].GNOME_COMPONENTS_OFF  | OFF    | Add content to GNOME_COMPONENTS list
+| [x].GNOME_COMPONENTS_ON   | **ON** | Add content to GNOME_COMPONENTS list
 | [x].IMPLIES_ON            | **ON** | Causes content to be set ON also
-| [x].INFO_ON               | **ON** | Add content to INFO list
 | [x].INFO_OFF              | OFF    | Add content to INFO list
+| [x].INFO_ON               | **ON** | Add content to INFO list
 | [x].INSTALL_TARGET_ON     | **ON** | Add content to INSTALL_TARGET list
 | [x].KEYWORDS_ON           | **ON** | Add content to KEYWORDS list
 | [x].LDFLAGS_OFF           | OFF    | Add content to LDFLAGS list
 | [x].LDFLAGS_ON            | **ON** | Add content to LDFLAGS list
-| [x].MAKE_ARGS_ON          | **ON** | Add content to MAKE_ARGS list
 | [x].MAKE_ARGS_OFF         | OFF    | Add content to MAKE_ARGS list
+| [x].MAKE_ARGS_ON          | **ON** | Add content to MAKE_ARGS list
 | [x].MAKE_ENV_ON           | **ON** | Add content to MAKE_ENV list
 | [x].ONLY_FOR_OPSYS_ON     | **ON** | Add content to ONLY_FOR_OPSYS list
 | [x].PATCHFILES_ON         | **ON** | Add content to PATCHFILES list
