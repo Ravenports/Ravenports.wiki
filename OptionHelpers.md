@@ -21,6 +21,7 @@ The setting of every option can modify specification variables.  This is a compl
 | [x].CONFIGURE_ARGS_ON     | **ON** | Add content to CONFIGURE_ARGS list
 | [x].CONFIGURE_ENABLE_BOTH | OFF    | Add "--disable-{content}" to CONFIGURE_ARGS list
 |                           | **ON** | Add "--enable-{content}" to CONFIGURE_ARGS list
+| [x].CONFIGURE_ENV_OFF     | OFF    | Add content to CONFIGURE_ENV list
 | [x].CONFIGURE_ENV_ON      | **ON** | Add content to CONFIGURE_ENV list
 | [x].CONFIGURE_WITH_BOTH   | OFF    | Add "--without-{content}" to CONFIGURE_ARGS list
 |                           | **ON** | Add "--with-{content}" to CONFIGURE_ARGS list
