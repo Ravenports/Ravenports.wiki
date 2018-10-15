@@ -51,6 +51,7 @@ The setting of every option can modify specification variables.  This is a compl
 | [x].MAKE_ENV_OFF          | OFF    | Add content to MAKE_ENV list
 | [x].MAKE_ENV_ON           | **ON** | Add content to MAKE_ENV list
 | [x].ONLY_FOR_OPSYS_ON     | **ON** | Add content to ONLY_FOR_OPSYS list
+| [x].PATCHFILES_OFF        | OFF    | Add content to PATCHFILES list
 | [x].PATCHFILES_ON         | **ON** | Add content to PATCHFILES list
 | [x].PLIST_SUB_ON          | **ON** | Add content to PLIST_SUB list
 | [x].PREVENTS_ON           | **ON** | Causes content to set content OFF
