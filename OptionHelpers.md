@@ -41,8 +41,9 @@ The setting of every option can modify specification variables.  This is a compl
 | [x].IMPLIES_ON            | **ON** | Causes content to be set ON also
 | [x].INFO_OFF              | OFF    | Add content to INFO list
 | [x].INFO_ON               | **ON** | Add content to INFO list
-| [x].INSTALL_TARGET_OFF    | OFF | Add content to INSTALL_TARGET list
+| [x].INSTALL_TARGET_OFF    | OFF    | Add content to INSTALL_TARGET list
 | [x].INSTALL_TARGET_ON     | **ON** | Add content to INSTALL_TARGET list
+| [x].KEYWORDS_OFF          | OFF    | Add content to KEYWORDS list
 | [x].KEYWORDS_ON           | **ON** | Add content to KEYWORDS list
 | [x].LDFLAGS_OFF           | OFF    | Add content to LDFLAGS list
 | [x].LDFLAGS_ON            | **ON** | Add content to LDFLAGS list
