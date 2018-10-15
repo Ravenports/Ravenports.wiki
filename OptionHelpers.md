@@ -32,6 +32,7 @@ The setting of every option can modify specification variables.  This is a compl
 | [x].DESCRIPTION           | --     | Defines or overrides description of option
 | [x].DF_INDEX_OFF          | OFF    | Add content to DF_INDEX list
 | [x].DF_INDEX_ON           | **ON** | Add content to DF_INDEX list
+| [x].EXTRACT_ONLY_OFF      | OFF    | Add content to EXTRA_ONLY list
 | [x].EXTRACT_ONLY_ON       | **ON** | Add content to EXTRA_ONLY list
 | [x].EXTRA_PATCHES_OFF     | OFF    | Add content to EXTRA_PATCHES list
 | [x].EXTRA_PATCHES_ON      | **ON** | Add content to EXTRA_PATCHES list
