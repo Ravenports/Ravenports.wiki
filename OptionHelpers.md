@@ -64,6 +64,7 @@ The setting of every option can modify specification variables.  This is a compl
 | [x].SUB_FILES_ON          | **ON** | Add content to SUB_FILES list
 | [x].SUB_LIST_OFF          | OFF    | Add content to SUB_LIST list
 | [x].SUB_LIST_ON           | **ON** | Add content to SUB_LIST list
+| [x].TEST_TARGET_OFF       | OFF    | Add content to TEST_TARGET list
 | [x].TEST_TARGET_ON        | **ON** | Add content to TEST_TARGET list
 | [x].USES_OFF              | OFF    | Add content to USES list
 | [x].USES_ON               | **ON** | Add content to USES list
