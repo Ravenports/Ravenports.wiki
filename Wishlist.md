@@ -2,7 +2,7 @@
 
 Generally this software exists in FreeBSD ports collection, and people want the equivalent in Ravenports.
 
-| FPC Port / Software   | Requested by | Comment | Grabbed |
+| FPC Port / Software   | Requested by | Commentt | Grabbed |
 | :-----                | :----        | :----   | :----   |
 | exim                  | Andrey O. | mail server | 
 | cyrus imap            | Andrey O. | mail server | 
@@ -14,7 +14,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | print/texlive-full    | Peeter M. / Uwe. M | for desktop |
 | graphics/okular  | Peeter M.  | for desktop |
 | irc/hexchat  | Peeter M. / Aaron L. | for desktop |
-| x11-fm/thunar  | Peeter M.  | for desktop | kraileth
 | www/chromium  | Peeter M. / Uwe. M | for desktop |
 | latest firefox | many | blocked by lack of rust compiler |
 | https://github.com/svn2github/abc | gautier d.M | ada |
@@ -149,3 +148,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~toxic~ | Leonid B. | desktop |
 | ~mail/fdm~ | Leonid B. | trivial |
 | ~rofi~ | Uwe M. | desktop |
+| ~x11-fm/thunar~  | Peeter M.  | for desktop |
