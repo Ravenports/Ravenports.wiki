@@ -2,7 +2,7 @@
 
 Generally this software exists in FreeBSD ports collection, and people want the equivalent in Ravenports.
 
-| FPC Port / Software   | Requested by | Commentt | Grabbed |
+| FPC Port / Software   | Requested by | Comment | Grabbed |
 | :-----                | :----        | :----   | :----   |
 | exim                  | Andrey O. | mail server | 
 | cyrus imap            | Andrey O. | mail server | 
@@ -111,6 +111,10 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | qemu | Leonid B. | virtual machine |
 | obs-studio | Leonid B. | streaming/recording software |
 | imv | Leonid B. | image viewer |
+| ghc | Leonid B. | Haskell compiler |
+| darcs | Leonid B. | distributed patch-based version control system, needs Haskell |
+| pijul | Leonid B. | distributed patch-based version control system, needs Rust |
+| daala | Leonid B. | video coding format |
 | roundcube | Aleksej L. | |
 | ikiwiki | Aleksej L. | |
 | syncthing | Aleksej L. | |
