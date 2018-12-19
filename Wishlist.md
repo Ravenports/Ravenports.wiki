@@ -152,4 +152,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~mail/fdm~ | Leonid B. | trivial |
 | ~rofi~ | Uwe M. | desktop |
 | ~x11-fm/thunar~  | Peeter M.  | for desktop |
-| ~rust | Leonid B. | DF -- adding other platforms now |
+| ~rust~ | Leonid B. | DF -- adding other platforms now |
