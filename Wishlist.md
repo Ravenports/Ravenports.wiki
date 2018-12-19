@@ -84,7 +84,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | utox | Leonid B. | desktop |
 | qtox | Leonid B. | desktop |
 | qutebrowser | Leonid B. | desktop |
-| rust | Leonid B. | programming language |
 | mutt | Leonid B. | desktop |
 | graphics/xv | Leonid B. | trivial |
 | www/links | Leonid B. | trivial |
@@ -153,3 +152,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~mail/fdm~ | Leonid B. | trivial |
 | ~rofi~ | Uwe M. | desktop |
 | ~x11-fm/thunar~  | Peeter M.  | for desktop |
+| ~rust | Leonid B. | DF -- adding other platforms now |
