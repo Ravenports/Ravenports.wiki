@@ -121,6 +121,14 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | iced-tea | Antonio O. ||
 | mplayer | Antonio O. ||
 | vlc | Antonio O. ||
+| pdftk | kerma | pdf editing tools|
+| calibre | kerma | ebook manager and reader|
+| pcmanfm-qt | kerma | lightweight file browser using qt|
+| seamonkey | kerma | alternate web browser|
+| R | kerma | R statistical environment and programming language|
+| rkward-kde | kerma | qt based frontend for the R statistical environment|
+| lyx | kerma | WYSIWYM document processor|
+| zotero | kerma | citation management software|
 
 ## Ports accomplished (removed from wishlist)
 
