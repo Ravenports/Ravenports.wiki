@@ -129,6 +129,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | rkward-kde | kerma | qt based frontend for the R statistical environment|
 | lyx | kerma | WYSIWYM document processor|
 | zotero | kerma | citation management software|
+| ap24-py27-mod_wsgi | kerma | Python WSGI adapter module for Apache|
 
 ## Ports accomplished (removed from wishlist)
 
