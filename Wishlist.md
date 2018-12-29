@@ -130,6 +130,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | lyx | kerma | WYSIWYM document processor|
 | zotero | kerma | citation management software|
 | ap24-py27-mod_wsgi | kerma | Python WSGI adapter module for Apache|
+| Thunderbird | kerma | Cross platform mail client|
 
 ## Ports accomplished (removed from wishlist)
 
