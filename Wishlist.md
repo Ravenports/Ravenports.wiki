@@ -15,7 +15,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | graphics/okular  | Peeter M.  | for desktop |
 | irc/hexchat  | Peeter M. / Aaron L. | for desktop |
 | www/chromium  | Peeter M. / Uwe. M | for desktop |
-| latest firefox | many | blocked by lack of rust compiler |
+| latest firefox | many | rust blockage cleared |
 | https://github.com/svn2github/abc | gautier d.M | ada |
 | https://github.com/svn2github/apdf | gautier d.M | ada |
 | https://github.com/svn2github/globe_3d | gautier d.M | ada |
@@ -121,7 +121,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | iced-tea | Antonio O. ||
 | mplayer | Antonio O. ||
 | vlc | Antonio O. ||
-| pdftk | kerma | pdf editing tools|
+| pdftk | kerma | pdf editing tools (requires discontinued gcc/ecj)|
 | calibre | kerma | ebook manager and reader|
 | pcmanfm-qt | kerma | lightweight file browser using qt|
 | seamonkey | kerma | alternate web browser|
@@ -130,7 +130,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | lyx | kerma | WYSIWYM document processor|
 | zotero | kerma | citation management software|
 | ap24-py27-mod_wsgi | kerma | Python WSGI adapter module for Apache|
-| Thunderbird | kerma | Cross platform mail client|
+| Thunderbird | kerma | Cross platform mail client (needs rust)|
 
 ## Ports accomplished (removed from wishlist)
 
@@ -162,4 +162,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~mail/fdm~ | Leonid B. | trivial |
 | ~rofi~ | Uwe M. | desktop |
 | ~x11-fm/thunar~  | Peeter M.  | for desktop |
-| ~rust~ | Leonid B. | DF -- adding other platforms now |
+| ~rust~ | Leonid B. | DF, Free, Linux (Apple, Solaris pending) |
