@@ -15,6 +15,8 @@ Welcome to the Ravenports wiki!
 
 ### Ravenports around the internet
 
+1. [eerielinux article: Ravenports explained: Why not just join XYZ?](https://eerielinux.wordpress.com/2018/12/31/ravenports-explained-why-not-just-join-xyz/)
+1. [eerielinux article: One year of flying with the Raven: Ready for the Desktop?](https://eerielinux.wordpress.com/2018/11/30/one-year-of-flying-with-the-raven-ready-for-the-desktop/)
 1. [eerielinux article: Ravenports: Status update and the Dragonfly case](https://eerielinux.wordpress.com/2018/07/30/ravenports-status-update-and-the-dragonfly-case/)
 1. [eerielinux article: Ravenports: A modern, cross-platform package solution](https://eerielinux.wordpress.com/2018/06/30/ravenports-a-modern-cross-platform-package-solution/)
 1. [Distrowatch headline: Cross-platform ports with Ravenports](https://distrowatch.com/dwres.php?resource=showheadline&story=4175)
