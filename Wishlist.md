@@ -131,6 +131,8 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | zotero | kerma | citation management software|
 | ap24-py27-mod_wsgi | kerma | Python WSGI adapter module for Apache|
 | Thunderbird | kerma | Cross platform mail client (needs rust)|
+| [lxde](https://wiki.lxde.org/en/Main_Page) | brenuga | Lightweight X11 Desktop Environment|
+| [gnustep](http://www.gnustep.org/) | brenuga | Gnu implementation of OpenStep / Cocoa GUI|
 
 ## Ports accomplished (removed from wishlist)
 
