@@ -39,7 +39,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | lsof | Predrag P. | server essentials (os-specific)|
 | clamav | Predrag P. | server essentials |
 | unison | Predrag P. | requires ocaml |
-| scrypt | Predrag P. | trivial |
 | duplicity | Predrag P. | trivial |
 | borgbackup | Predrag P. | trivial |
 | rsnapshot | Predrag P. | trivial |
@@ -165,3 +164,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~x11-fm/thunar~  | Peeter M.  | for desktop |
 | ~rust~ | Leonid B. | DF, Free, Linux (Apple, Solaris pending) |
 | ~qemu~ | Leonid B. | virtual machine |
+| ~scrypt~ | Predrag P. | trivial |
