@@ -38,7 +38,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | syslog-ng | Predrag P. | server essentials |
 | lsof | Predrag P. | server essentials (os-specific)|
 | clamav | Predrag P. | server essentials |
-| unison | Predrag P. | trivial |
+| unison | Predrag P. | requires ocaml |
 | scrypt | Predrag P. | trivial |
 | duplicity | Predrag P. | trivial |
 | borgbackup | Predrag P. | trivial |
