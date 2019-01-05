@@ -40,7 +40,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | clamav | Predrag P. | server essentials |
 | unison | Predrag P. | requires ocaml |
 | duplicity | Predrag P. | trivial |
-| ssvnc | Predrag P. | trivial |
+| ssvnc | Predrag P. | requires stunnel|
 | mariadb101 | Uwe M. | server
 | darktable | Uwe M. | desktop |
 | dia | Uwe M. | desktop |
