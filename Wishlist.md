@@ -41,7 +41,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | unison | Predrag P. | requires ocaml |
 | duplicity | Predrag P. | trivial |
 | ssvnc | Predrag P. | trivial |
-| acme-tiny | Predrag P. | trivial |
 | mariadb101 | Uwe M. | server
 | darktable | Uwe M. | desktop |
 | dia | Uwe M. | desktop |
@@ -165,3 +164,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~borgbackup~ | Predrag P. | trivial |
 | ~rsnapshot~ | Predrag P. | trivial |
 | ~rdesktop~ | Predrag P. | trivial |
+| ~acme-tiny~ | Predrag P. | trivial |
