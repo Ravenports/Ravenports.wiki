@@ -40,7 +40,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | clamav | Predrag P. | server essentials |
 | unison | Predrag P. | requires ocaml |
 | duplicity | Predrag P. | trivial |
-| rsnapshot | Predrag P. | trivial |
 | ssvnc | Predrag P. | trivial |
 | rdesktop | Predrag P. | trivial |
 | acme-tiny | Predrag P. | trivial |
@@ -165,3 +164,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~qemu~ | Leonid B. | virtual machine |
 | ~scrypt~ | Predrag P. | trivial |
 | ~borgbackup~ | Predrag P. | trivial |
+| ~rsnapshot~ | Predrag P. | trivial |
