@@ -33,7 +33,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | influxdb | Predrag P. | server essentials |
 | grafana | Predrag P. | server essentials |
 | ipmitool | Predrag P. | server essentials |
-| monit | Predrag P. | server essentials |
 | librenms | Predrag P. | server essentials |
 | syslog-ng | Predrag P. | server essentials |
 | lsof | Predrag P. | server essentials (os-specific)|
@@ -165,3 +164,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~rsnapshot~ | Predrag P. | trivial |
 | ~rdesktop~ | Predrag P. | trivial |
 | ~acme-tiny~ | Predrag P. | trivial |
+| ~monit~ | Predrag P. | server essentials |
