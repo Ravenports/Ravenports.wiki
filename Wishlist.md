@@ -23,10 +23,10 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | https://github.com/svn2github/p2ada | gautier d.M | ada |
 | smartmontools | Predrag P. | server essentials |
 | net-snmp | Predrag P. | server essentials |
-| nfdump | Predrag P. | server essentials |
 | nfsen | Predrag P. | server essentials |
 | bro | Predrag P. | needs ipsumdump, lbl-cf, lbl-hf|
 | rrdtool | Predrag P. | server essentials |
+| nfdump | Predrag P. | needs rrdtool |
 | apcupsd | Predrag P. | server essentials |
 | nut | Predrag P. | server essentials |
 | collectd | Predrag P. | server essentials |
