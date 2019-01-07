@@ -55,7 +55,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | slim | Uwe M. | desktop |
 | vimb | Uwe M. / Leonid B. | desktop |
 | vpnc | Uwe M. | desktop |
-| webfonts | Uwe M. | requires cabextract to be ported first|
 | wifimgr | Uwe M. | desktop |
 | xbindkeys | Uwe M. | desktop |
 | de-ding | Uwe M. | desktop |
@@ -165,3 +164,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~rdesktop~ | Predrag P. | trivial |
 | ~acme-tiny~ | Predrag P. | trivial |
 | ~monit~ | Predrag P. | server essentials |
+| webfonts | Uwe M. | called "corefonts" on RP|
