@@ -164,4 +164,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~rdesktop~ | Predrag P. | trivial |
 | ~acme-tiny~ | Predrag P. | trivial |
 | ~monit~ | Predrag P. | server essentials |
-| webfonts | Uwe M. | called "corefonts" on RP|
+| ~webfonts~ | Uwe M. | called "corefonts" on RP|
