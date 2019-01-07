@@ -67,7 +67,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | mail/claws-mail              | Aaron L. | Lightweight mail client |
 | mail/dovecot-pigeonhole      | Aaron L. | Sieve support |
 | mail/opendkim                | Aaron L. | OpenDKIM server for mail service |
-| net/mosh                     | Aaron L. | Mobile shell as an SSH alternative |
 | net/shadowsocks-libev        | Aaron L. | SOCKS proxy to bypass the GFW |
 | sysutils/ansible             | Aaron L. | Config management automation tool in Python |
 | sysutils/htop                | Aaron L. | Better top |
@@ -165,3 +164,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~acme-tiny~ | Predrag P. | trivial |
 | ~monit~ | Predrag P. | server essentials |
 | ~webfonts~ | Uwe M. | called "corefonts" on RP|
+| ~net/mosh~ | Aaron L. | Mobile shell as an SSH alternative |
