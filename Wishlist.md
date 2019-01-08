@@ -6,7 +6,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | :-----                | :----        | :----   | :----   |
 | exim                  | Andrey O. | mail server | 
 | cyrus imap            | Andrey O. | mail server | 
-| dovecot               | Michael N. | per DF-users | JRM
 | opensmtpd             | Michael N. / Leonid B. / Aleksej L. | per DF-users |
 | rspamd                | Michael N. | per DF-users | 
 | recoll                | ML Wilson  | per personal email |
@@ -165,3 +164,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~webfonts~ | Uwe M. | called "corefonts" on RP|
 | ~net/mosh~ | Aaron L. | Mobile shell as an SSH alternative |
 | ~www/unit (nginx)~  | Andrey O. | web server | 
+| ~dovecot~  | Michael N. | per DF-users | 
