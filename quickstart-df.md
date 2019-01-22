@@ -6,7 +6,7 @@ Ravenports requires bootstrapping on each supported platform.  DragonFly only su
 
 A static version of pkg(8) has been built for DragonFly 5.0 and later. It has been prepackaged along with an initial configuration file to allow for quick installation. To obtain the tarball:
 
-fetch http://www.ravenports.com/repository/raven-dragonfly-bootstrap.tar.gz
+fetch http://www.ravenports.com/repository/raven-dragonfly-54-bootstrap.tar.gz
 
 Note: There are two reasons the existing pkg(8) isn't used:
 
