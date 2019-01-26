@@ -50,7 +50,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | rdesktop or freerdp | Uwe M. | desktop |
 | rox-filer | Uwe M. | desktop |
 | slim | Uwe M. | desktop |
-| vimb | Uwe M. / Leonid B. | desktop |
 | vpnc | Uwe M. | desktop |
 | wifimgr | Uwe M. | desktop |
 | xbindkeys | Uwe M. | desktop |
@@ -70,14 +69,12 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | sysutils/password-store      | Aaron L. | CLI password management tool |
 | textproc/the_silver_searcher | Aaron L. | Code-searching tool similar to ack but faster |
 | www/radicale2                | Aaron L. | Simple CardDAV/CalDAV server in Python |
-| utox | Leonid B. | desktop |
 | qtox | Leonid B. | desktop |
 | qutebrowser | Leonid B. | desktop |
 | mutt | Leonid B. | desktop |
 | graphics/xv | Leonid B. | trivial |
 | www/links | Leonid B. | trivial |
 | ksh | Leonid B. | trivial, I think ksh from OpenBSD is most preferable |
-| more xorg-driver-video-* ports | Leonid B. | desktop |
 | xpaint | Leonid B. | desktop |
 | zathura and its plugins | Leonid B. | desktop |
 | lldb | Leonid B. | debugger |
@@ -165,3 +162,5 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~www/unit (nginx)~  | Andrey O. | web server | 
 | ~dovecot~  | Michael N. | per DF-users | 
 | ~opensmtpd~ | Michael N. / Leonid B. / Aleksej L. | per DF-users |
+| ~vimb~ | Uwe M. / Leonid B. | desktop |
+| ~utox~ | Leonid B. | desktop |
