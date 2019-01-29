@@ -74,7 +74,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | mutt | Leonid B. | desktop |
 | graphics/xv | Leonid B. | trivial |
 | www/links | Leonid B. | trivial |
-| ksh | Leonid B. | trivial, I think ksh from OpenBSD is most preferable |
 | xpaint | Leonid B. | desktop |
 | zathura and its plugins | Leonid B. | desktop |
 | lldb | Leonid B. | debugger |
@@ -164,3 +163,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~opensmtpd~ | Michael N. / Leonid B. / Aleksej L. | per DF-users |
 | ~vimb~ | Uwe M. / Leonid B. | desktop |
 | ~utox~ | Leonid B. | desktop |
+| ~ksh~ | Leonid B. | trivial, I think ksh from OpenBSD is most preferable |
