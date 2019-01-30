@@ -10,7 +10,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | recoll                | ML Wilson  | per personal email |
 | print/texlive-full    | Peeter M. / Uwe. M | for desktop |
 | graphics/okular  | Peeter M.  | for desktop |
-| irc/hexchat  | Peeter M. / Aaron L. | for desktop |
 | www/chromium  | Peeter M. / Uwe. M | for desktop |
 | latest firefox | many | rust blockage cleared |
 | https://github.com/svn2github/abc | gautier d.M | ada |
@@ -164,3 +163,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~vimb~ | Uwe M. / Leonid B. | desktop |
 | ~utox~ | Leonid B. | desktop |
 | ~ksh~ | Leonid B. | trivial, I think ksh from OpenBSD is most preferable |
+| ~irc/hexchat~  | Peeter M. / Aaron L. | for desktop |
