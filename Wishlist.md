@@ -77,7 +77,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | zathura and its plugins | Leonid B. | desktop |
 | lldb | Leonid B. | debugger |
 | full qt5 | Leonid B. | desktop |
-| wayland | Leonid B. | desktop |
 | openiked and racoon | Leonid B. | VPN |
 | tinc | Leonid B. | VPN |
 | httpd | Leonid B. | OpenBSD HTTP daemon |
@@ -96,7 +95,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | darcs | Leonid B. | distributed patch-based version control system, needs Haskell |
 | pijul | Leonid B. | distributed patch-based version control system, needs Rust |
 | daala | Leonid B. | video coding format |
-| leveldb | Leonid B. | database |
 | roundcube | Aleksej L. | |
 | ikiwiki | Aleksej L. | |
 | syncthing | Aleksej L. | |
@@ -165,3 +163,5 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~ksh~ | Leonid B. | trivial, I think ksh from OpenBSD is most preferable |
 | ~irc/hexchat~  | Peeter M. / Aaron L. | for desktop |
 | ~minetest~ | Leonid B. | game |
+| ~leveldb~ | Leonid B. | database |
+| ~wayland~ | Leonid B. | desktop |
