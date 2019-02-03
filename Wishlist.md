@@ -83,7 +83,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | httpd | Leonid B. | OpenBSD HTTP daemon |
 | i2pd | Leonid B. | invisible internet (anonymizer) |
 | openntpd | Leonid B. | NTP daemon |
-| minetest | Leonid B. | game |
 | redeclipse | Leonid B. | game |
 | urbanterror | Leonid B. | game |
 | warsow | Leonid B. | game |
@@ -165,3 +164,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~utox~ | Leonid B. | desktop |
 | ~ksh~ | Leonid B. | trivial, I think ksh from OpenBSD is most preferable |
 | ~irc/hexchat~  | Peeter M. / Aaron L. | for desktop |
+| ~minetest~ | Leonid B. | game |
