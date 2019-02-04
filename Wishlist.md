@@ -94,6 +94,8 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | pijul | Leonid B. | distributed patch-based version control system, needs Rust |
 | daala | Leonid B. | video coding format |
 | [opengit](https://github.com/khanzf/opengit) | Leonid B. | BSD licensed clone of Git |
+| pcc | Leonid B. | Portable C Compiler |
+| tcc | Leonid B. | Tiny C Compiler |
 | roundcube | Aleksej L. | |
 | ikiwiki | Aleksej L. | |
 | syncthing | Aleksej L. | |
