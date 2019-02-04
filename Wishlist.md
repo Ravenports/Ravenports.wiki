@@ -57,7 +57,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | accessibility/redshift       | Aaron L. | Adjust the color temperature of screen |
 | chinese/fcitx                | Aaron L. | Chinese input method |
 | deskutils/py-vdirsyncer      | Aaron L. | CardDAV/CalDAV sync tool |
-| graphics/scrot               | Aaron L. / Leonid B. | Screen capture tool |
 | irc/weechat                  | Aaron L. | IRC client (CLI) |
 | mail/claws-mail              | Aaron L. | Lightweight mail client |
 | mail/dovecot-pigeonhole      | Aaron L. | Sieve support |
@@ -165,3 +164,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~leveldb~ | Leonid B. | database |
 | ~wayland~ | Leonid B. | desktop |
 | ~mutt~ | Leonid B. | desktop |
+| ~graphics/scrot~ | Aaron L. / Leonid B. | Screen capture tool (Leonid B.: personally I recommend maim) |
