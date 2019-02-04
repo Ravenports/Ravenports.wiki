@@ -93,7 +93,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | darcs | Leonid B. | distributed patch-based version control system, needs Haskell |
 | pijul | Leonid B. | distributed patch-based version control system, needs Rust |
 | daala | Leonid B. | video coding format |
-| opengit | Leonid B. | BSD licensed clone of Git |
+| [opengit](https://github.com/khanzf/opengit) | Leonid B. | BSD licensed clone of Git |
 | roundcube | Aleksej L. | |
 | ikiwiki | Aleksej L. | |
 | syncthing | Aleksej L. | |
