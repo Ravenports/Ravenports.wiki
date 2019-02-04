@@ -16,7 +16,7 @@ The ravenports repository is wildly distinct from the standard DPorts repositori
 
 To extract the contents to /raven:
 
-tar -xzf raven-dragonfly-bootstrap.tar.gz -C /
+tar -xzf raven-dragonfly-54-bootstrap.tar.gz -C /
 
 ~edit /raven/etc/pkg.conf to add the following line:~  
 ~ABI = "dragonfly:5.0:x86:64";~  (now present in provided pkg.conf)
