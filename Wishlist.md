@@ -70,7 +70,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | www/radicale2                | Aaron L. | Simple CardDAV/CalDAV server in Python |
 | qtox | Leonid B. | desktop |
 | qutebrowser | Leonid B. | desktop |
-| mutt | Leonid B. | desktop |
 | graphics/xv | Leonid B. | trivial |
 | www/links | Leonid B. | trivial |
 | xpaint | Leonid B. | desktop |
@@ -165,3 +164,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~minetest~ | Leonid B. | game |
 | ~leveldb~ | Leonid B. | database |
 | ~wayland~ | Leonid B. | desktop |
+| ~mutt~ | Leonid B. | desktop |
