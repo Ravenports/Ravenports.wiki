@@ -39,7 +39,8 @@ There are no limits; use as many as is applicable (within reason).
 |security               | System security software |
 |shells                 | Command line interpreters |
 |sysutils               | System utilities (often OS-specific) |
-|textproc               | text processing and search utiltiies |
+|textproc               | text processing and search utilities |
+|wayland                | display server protocol |
 |www                    | Web browsers, http servers, and utilities |
 |x11                    | X-Windows system utilities |
 |x11_clocks             | X-Windows clock applications |
@@ -47,6 +48,7 @@ There are no limits; use as many as is applicable (within reason).
 |x11_fm                 | X-Windows file managers |
 |x11_fonts              | X-Windows fonts and utilities |
 |x11_servers            | X-Windows servers |
+|x11_themes             | X-Windows themes |
 |x11_toolkits           | X-Windows development tools |
 |x11_wm                 | X-Windows windows managers |
 
@@ -62,6 +64,7 @@ There are no limits; use as many as is applicable (within reason).
 |php |
 |python |
 |ruby |
+|rust |
 |scheme |
 
 | Language/Region specific categories |
