@@ -8,7 +8,7 @@ The following abbreviations may be used for SITES definitions.  They are always 
 | APACHE_HTTPD            | | Apache SF (HTTP server project) | _site_/httpd/**rest**/
 | APACHE_JAKARTA          | | Apache SF (Jakarta project) | _site_/jakarta/**rest**/
 | CPAN                    | | Comprehensive Perl Archive Network | _site_/modules/by-module/**rest**/
-| CRATESIO  | | Rust crates repository | **generated-from-tuplet**
+| CRATES    | | Rust crates repository | **generated-from-tuplet**
 | DEBIAN    | | Debian mirror servers | _site_/**rest**/
 | FREELOCAL | | FreeBSD's developer pages | _site_/**rest**/
 | GCC | | GNU Compiler Collection mirrors | _site_/**rest**/
