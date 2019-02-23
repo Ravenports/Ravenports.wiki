@@ -16,3 +16,8 @@
    3. BINUTILS_VERSION
 4. Copy raven.information.mk to [conspiracy]/Mk/
 5. Run Scripts/miscellaneous/full_regen_by_list.sh with gcc.list
+   1. remove bucket_3E/ravensys-toolchain/distfile (should be empty)
+6. build binutils (if neccessary)
+7. build gcc (if necessary)
+   1. regen patches
+8 build ravensys-toolchain
