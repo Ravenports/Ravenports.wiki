@@ -26,3 +26,12 @@
 10. rename profile's package directory and create an empty directory in its place
 11. build ravensys-root
     1. bump version first
+12. use pkg(8) to replace ravensys-root-[opsys] with newly built version
+13. rename profile's package directory again, and create empty directory in its place
+14. rebuild binutils
+15. rebuild gcc8
+16. rebuild ravensys-toolchain
+17. replace ravensys-toolchain
+18. rebuild ravensys-root-[opsys]
+19. replace ravensys-root-[opsys]
+20. build everything
