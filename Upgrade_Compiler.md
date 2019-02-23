@@ -1,0 +1,18 @@
+## Steps to upgrade ports compiler and binutils
+
+1. Update ravenadm
+   1. go to definitions and update
+      1. compiler_version  
+      2. previous_compiler
+      3. binutils_version
+      4. previous_binutils
+   2. Also bump version
+   3. Release
+   4. Update ravenadm port to build new release
+2. Replace ravenadm with new version
+3. Update Scripts/Ravenports_Mk/raven.information.mk
+   1. GCC8_POINT
+   2. GCC8_SNAPSHOT
+   3. BINUTILS_VERSION
+4. Copy raven.information.mk to [conspiracy]/Mk/
+5. Run Scripts/miscellaneous/full_regen_by_list.sh with gcc.list
