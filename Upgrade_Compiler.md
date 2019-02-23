@@ -21,3 +21,6 @@
 7. build gcc (if necessary)
    1. regen patches
 8. build ravensys-toolchain
+9. replace ravensys-toolchain with newly built version
+10. rename profile's package directory and create an empty directory in its place
+11. build ravensys-root
