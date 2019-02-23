@@ -20,4 +20,4 @@
 6. build binutils (if neccessary)
 7. build gcc (if necessary)
    1. regen patches
-8 build ravensys-toolchain
+8. build ravensys-toolchain
