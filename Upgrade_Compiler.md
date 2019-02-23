@@ -9,6 +9,8 @@
    2. Also bump version
    3. Release
    4. Update ravenadm port to build new release
+   5. set-options to build without ncurses
+   6. build ravenadm (no ncurses)
 2. Replace ravenadm with new version
 3. Update Scripts/Ravenports_Mk/raven.information.mk
    1. GCC8_POINT
@@ -39,4 +41,5 @@
 17. replace ravensys-toolchain
 18. rebuild ravensys-root-[opsys]
 19. replace ravensys-root-[opsys]
+20. set-options on ravenadm to build with ncurses again
 20. build everything
