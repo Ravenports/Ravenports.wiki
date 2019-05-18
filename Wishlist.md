@@ -96,6 +96,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | [opengit](https://github.com/khanzf/opengit) | Leonid B. | BSD licensed clone of Git |
 | pcc | Leonid B. | Portable C Compiler |
 | tcc | Leonid B. | Tiny C Compiler |
+| weboob | Leonid B. | WEB Outside Of Browser |
 | roundcube | Aleksej L. | |
 | ikiwiki | Aleksej L. | |
 | syncthing | Aleksej L. | |
