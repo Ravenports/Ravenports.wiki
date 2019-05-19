@@ -82,7 +82,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | openntpd | Leonid B. | NTP daemon |
 | redeclipse | Leonid B. | game |
 | urbanterror | Leonid B. | game |
-| warsow | Leonid B. | game |
 | openjdk | Leonid B. / Antonio O. | Java! |
 | lwjgl | Leonid B. | graphics library |
 | luakit | Leonid B. | desktop |
@@ -170,3 +169,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~mutt~ | Leonid B. | desktop |
 | ~graphics/scrot~ | Aaron L. / Leonid B. | Screen capture tool (Leonid B.: personally I recommend maim) |
 | ~irc/weechat~ | Aaron L. | IRC client (CLI) |
+| ~warsow~ | Leonid B. | game |
