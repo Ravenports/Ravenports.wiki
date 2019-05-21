@@ -169,4 +169,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~graphics/scrot~ | Aaron L. / Leonid B. | Screen capture tool (Leonid B.: personally I recommend maim) |
 | ~irc/weechat~ | Aaron L. | IRC client (CLI) |
 | ~warsow~ | Leonid B. | game |
-| latest firefox | many | might not work but it's there |
+| ~latest firefox~ | many | might not work but it's there |
