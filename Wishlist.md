@@ -11,7 +11,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | print/texlive-full    | Peeter M. / Uwe. M | for desktop |
 | graphics/okular  | Peeter M.  | for desktop |
 | www/chromium  | Peeter M. / Uwe. M | for desktop |
-| latest firefox | many | rust blockage cleared |
 | https://github.com/svn2github/abc | gautier d.M | ada |
 | https://github.com/svn2github/apdf | gautier d.M | ada |
 | https://github.com/svn2github/globe_3d | gautier d.M | ada |
@@ -170,3 +169,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~graphics/scrot~ | Aaron L. / Leonid B. | Screen capture tool (Leonid B.: personally I recommend maim) |
 | ~irc/weechat~ | Aaron L. | IRC client (CLI) |
 | ~warsow~ | Leonid B. | game |
+| latest firefox | many | might not work but it's there |
