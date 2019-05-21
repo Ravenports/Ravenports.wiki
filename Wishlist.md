@@ -4,7 +4,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 
 | FPC Port / Software   | Requested by | Comment | Grabbed |
 | :-----                | :----        | :----   | :----   |
-| lang/pypy | Nick B | alternative python impl |
 | exim                  | Andrey O. | mail server | 
 | cyrus imap            | Andrey O. | mail server | 
 | rspamd                | Michael N. | per DF-users | 
@@ -115,6 +114,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | Thunderbird | kerma | Cross platform mail client (needs rust)|
 | [lxde](https://wiki.lxde.org/en/Main_Page) | brenuga | Lightweight X11 Desktop Environment|
 | [gnustep](http://www.gnustep.org/) | brenuga | Gnu implementation of OpenStep / Cocoa GUI|
+| lang/pypy | Nick B | alternative python impl |
 
 ## Ports accomplished (removed from wishlist)
 
