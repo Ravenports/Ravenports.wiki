@@ -91,7 +91,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | pijul | Leonid B. | distributed patch-based version control system, needs Rust |
 | daala | Leonid B. | video coding format |
 | [opengit](https://github.com/khanzf/opengit) | Leonid B. | BSD licensed clone of Git |
-| pcc | Leonid B. | Portable C Compiler |
 | tcc | Leonid B. | Tiny C Compiler |
 | weboob | Leonid B. | WEB Outside Of Browser |
 | roundcube | Aleksej L. | |
@@ -170,3 +169,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~irc/weechat~ | Aaron L. | IRC client (CLI) |
 | ~warsow~ | Leonid B. | game |
 | ~latest firefox~ | many | might not work but it's there |
+| ~pcc~ | Leonid B. | Portable C Compiler |
