@@ -93,6 +93,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | [opengit](https://github.com/khanzf/opengit) | Leonid B. | BSD licensed clone of Git |
 | tcc | Leonid B. | Tiny C Compiler |
 | weboob | Leonid B. | WEB Outside Of Browser |
+| wio | Leonid B. | Wayland compositor clone of Plan 9's rio |
 | roundcube | Aleksej L. | |
 | ikiwiki | Aleksej L. | |
 | syncthing | Aleksej L. | |
