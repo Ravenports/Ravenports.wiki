@@ -319,7 +319,7 @@ This array establishes the default options for the main variant.  The user can m
 | openbsd   | These options are set "ON" if OPSYS is "OpenBSD"
 | linux     | These options are set "ON" if OPSYS is "Linux"
 | sunos     | These options are set "ON" if OPSYS is "SunOS"
-| macos     | These options are set "ON" if OPSYS is "Darwin"
+| darwin    | These options are set "ON" if OPSYS is "Darwin"
 | x86_64    | These options are set "ON" if ARCH is "amd64" or "x86_64"
 | i386      | These options are set "ON" if ARCH is "i[3456]86"
 | aarch64   | These options are set "ON" if ARCH is "aarch64"
