@@ -770,7 +770,7 @@ This sets the -O flag in CFLAGS.  The default is "2", meaning the basic CFLAGS a
 ```
 OPTMIZER_LEVEL=         1
 ```
-Requirement: optional integer value, range 1 to 3.
+Requirement: optional integer value, range 0 to 3.
 
 ### SET_DEBUGGING_ON
 
