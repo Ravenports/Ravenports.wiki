@@ -22,7 +22,7 @@
 6. build binutils (if neccessary)
 7. build gcc (if necessary)
    1. regen patches
-8. build ravensys-toolchain
+8. build ravensys-toolchain with SKIPCCRUN=1 in the environment
    1. update COMPILER_VER DEF
    2. update GCC_VERSION DEF
    3. update GCC_BRANCH
