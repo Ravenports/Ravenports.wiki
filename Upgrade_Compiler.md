@@ -41,6 +41,7 @@
     3. copy ccache.conf back to new directory
     4. delete old cache later
 14. unset SKIPCCRUN if it's in environment
+14. from original packages/All directory, copy gcc[x]-libs-standard-[old compiler version].tzst to profile's package/All directory 
 14. rebuild binutils
 15. rebuild gcc8
 16. rebuild ravensys-toolchain
