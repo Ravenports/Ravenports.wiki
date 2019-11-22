@@ -43,7 +43,7 @@
 14. unset SKIPCCRUN if it's in environment
 14. from original packages/All directory, copy gcc[x]-libs-standard-[old compiler version].tzst to profile's package/All directory 
 14. rebuild binutils
-15. rebuild gcc8
+15. rebuild gccX
 16. rebuild ravensys-toolchain
 17. replace ravensys-toolchain
 18. rebuild ravensys-root-[opsys]
