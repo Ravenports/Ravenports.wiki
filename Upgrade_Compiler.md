@@ -23,7 +23,10 @@
 7. build gcc (if necessary)
    1. regen patches
 8. build ravensys-toolchain
-   1. bump version first (regen buildsheet)
+   1. update COMPILER_VER DEF
+   2. update GCC_VERSION DEF
+   3. update GCC_BRANCH
+   4. bump version (regen buildsheet)
 9. replace ravensys-toolchain with newly built version
 10. rename profile's package directory and create an empty directory in its place
 11. build ravensys-root
