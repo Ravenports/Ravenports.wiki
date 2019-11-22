@@ -40,6 +40,7 @@
     2. create new directory in it's place
     3. copy ccache.conf back to new directory
     4. delete old cache later
+14. unset SKIPCCRUN if it's in environment
 14. rebuild binutils
 15. rebuild gcc8
 16. rebuild ravensys-toolchain
