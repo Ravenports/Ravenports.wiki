@@ -13,9 +13,11 @@
    6. build ravenadm (no ncurses)
 2. Replace ravenadm with new version
 3. Update Scripts/Ravenports_Mk/raven.information.mk
-   1. GCC8_POINT
-   2. GCC8_SNAPSHOT
-   3. BINUTILS_VERSION
+   1. GCC[X]_POINT
+   2. GCC[X]_SNAPSHOT
+   3. CURRENT_GCC
+   4. CURRENT_GCC_VERSION
+   5. BINUTILS_VERSION
 4. Copy raven.information.mk to [conspiracy]/Mk/
 5. Run Scripts/miscellaneous/full_regen_by_list.sh with gcc.list
    1. remove bucket_3E/ravensys-toolchain/distfile (should be empty)
