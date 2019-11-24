@@ -48,5 +48,5 @@
 17. replace ravensys-toolchain
 18. rebuild ravensys-root-[opsys]
 19. replace ravensys-root-[opsys]
-20. set-options on ravenadm to build with ncurses again
+20. set-options on ravenadm to build with ncurses again (this doesn't work.  Remove options file, e.g. rm /var/ravenports/primary/options/ravenadm)
 20. build everything
