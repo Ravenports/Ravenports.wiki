@@ -31,7 +31,7 @@
    4. bump version (regen buildsheet)
 9. replace ravensys-toolchain with newly built version
 10. rename profile's package directory and create an empty directory in its place
-11. build ravensys-root
+11. build ravensys-root:[opsys]
     1. bump version first
 12. use ravensw(8) to replace ravensys-root-[opsys] with newly built version
 13. rename profile's package directory again, and create empty directory in its place
