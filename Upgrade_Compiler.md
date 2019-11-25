@@ -33,7 +33,7 @@
 10. rename profile's package directory and create an empty directory in its place
 11. build ravensys-root
     1. bump version first
-12. use pkg(8) to replace ravensys-root-[opsys] with newly built version
+12. use ravensw(8) to replace ravensys-root-[opsys] with newly built version
 13. rename profile's package directory again, and create empty directory in its place
 13. clear ccache
     1. relocate directory
