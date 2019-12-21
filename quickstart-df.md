@@ -6,7 +6,7 @@ Ravenports requires bootstrapping on each supported platform.  DragonFly only su
 
 A bootstrap version of ravensw(8) has been built for DragonFly 5.6 and later. It has been prepackaged along with an initial configuration file to allow for quick installation. To obtain the tarball:
 
-fetch http://www.ravenports.com/repository/raven-dragonfly-56-bootstrap.tar.gz
+fetch http://www.ravenports.com/repository/ravensw-dragonfly-56-bootstrap.tar.gz
 
 Note: ravensw(8) is functionally very similar to FreeBSD's and DPort's pkg(8).  The former has been modified with different configuration names and different defaults to avoid clashing with the standard pkg and programs with similar names (e.g. on OpenSolaris).  Also, ravensw(8) compresses with Zstandard which the stock pkg(8) does not support.
 
@@ -14,7 +14,7 @@ Note: ravensw(8) is functionally very similar to FreeBSD's and DPort's pkg(8).  
 
 To extract the contents to /raven:
 
-tar -xzf raven-dragonfly-56-bootstrap.tar.gz -C /
+tar -xzf ravensw-dragonfly-56-bootstrap.tar.gz -C /
 
 ## Quickstep 3. Fetch repository information
 ```
