@@ -2,35 +2,28 @@
 
 Ravenports requires bootstrapping on each supported platform.  DragonFly only supports the x86_64 platform. 
 
-## Quickstep 1.  Obtain bootstrap pkg(8) for DragonFly
+## Quickstep 1.  Obtain bootstrap ravensw(8) for DragonFly
 
-A static version of pkg(8) has been built for DragonFly 5.0 and later. It has been prepackaged along with an initial configuration file to allow for quick installation. To obtain the tarball:
+A bootstrap version of ravensw(8) has been built for DragonFly 5.6 and later. It has been prepackaged along with an initial configuration file to allow for quick installation. To obtain the tarball:
 
-fetch http://www.ravenports.com/repository/raven-dragonfly-54-bootstrap.tar.gz
+fetch http://www.ravenports.com/repository/raven-dragonfly-56-bootstrap.tar.gz
 
-Note: There are two reasons the existing pkg(8) isn't used:
-
-The ravenports repository is wildly distinct from the standard DPorts repositories, so having one pkg(8) handling both can easily lead to stock DPorts packages getting removed.  The major reason is that Ravenports packages are compressed with the Zstandard algorithm which the stock pkg(8) does not recognize.
+Note: ravensw(8) is functionally very similar to FreeBSD's and DPort's pkg(8).  The former has been modified with different configuration names and different defaults to avoid clashing with the standard pkg and programs with similar names (e.g. on OpenSolaris).  Also, ravensw(8) compresses with Zstandard which the stock pkg(8) does not support.
 
 ## Quickstep 2. Extract contents
 
 To extract the contents to /raven:
 
-tar -xzf raven-dragonfly-54-bootstrap.tar.gz -C /
-
-~edit /raven/etc/pkg.conf to add the following line:~  
-~ABI = "dragonfly:5.0:x86:64";~  (now present in provided pkg.conf)
-
-
+tar -xzf raven-dragonfly-56-bootstrap.tar.gz -C /
 
 ## Quickstep 3. Fetch repository information
 ```
-/raven/sbin/pkg-static upgrade
+/raven/sbin/ravensw upgrade
 ```
 
 ## Quickstep 4. Install Ravenports metaport
 ```
-/raven/sbin/pkg-static install -y ravenports-single-dragonfly
+/raven/sbin/ravensw install -y ravenports-single-dragonfly
 ```
 
 ## Quickstep 5. Configure Ravenadm
