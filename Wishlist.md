@@ -6,7 +6,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | :-----                | :----        | :----   | :----   |
 | exim                  | Andrey O. | mail server | 
 | cyrus imap            | Andrey O. | mail server | 
-| rspamd                | Michael N. | per DF-users | 
 | recoll                | ML Wilson  | per personal email |
 | print/texlive-full    | Peeter M. / Uwe. M | for desktop |
 | graphics/okular  | Peeter M.  | for desktop |
@@ -171,3 +170,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~warsow~ | Leonid B. | game |
 | ~latest firefox~ | many | might not work but it's there |
 | ~pcc~ | Leonid B. | Portable C Compiler |
+| ~rspamd~ | Michael N. | per DF-users | 
