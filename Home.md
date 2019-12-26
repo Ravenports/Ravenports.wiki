@@ -9,6 +9,7 @@ Welcome to the Ravenports wiki!
 ### Examples
 1. [Switching to Ravenports on *BSD](Switch_Example)
 1. [Setting up lumina desktop](Lumina_Example)
+1. [Removing Ravenports completely (e.g. to start fresh)](Removing_Raven)
 
 ### Requests
 1. [List of software people want added](Wishlist)
