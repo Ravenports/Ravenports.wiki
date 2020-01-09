@@ -19,7 +19,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | net-snmp | Predrag P. | server essentials |
 | nfsen | Predrag P. | server essentials |
 | bro | Predrag P. | needs ipsumdump, lbl-cf, lbl-hf|
-| nfdump | Predrag P. | needs rrdtool |
 | apcupsd | Predrag P. | server essentials |
 | nut | Predrag P. | server essentials |
 | collectd | Predrag P. | server essentials |
@@ -171,3 +170,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~rspamd~ | Michael N. | per DF-users | 
 | ~sysutils/ansible~ | Aaron L. | Config management automation tool in Python |
 | ~rrdtool~ | Predrag P. | server essentials |
+| ~nfdump~ | Predrag P. | needs rrdtool |
