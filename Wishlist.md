@@ -59,7 +59,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | mail/dovecot-pigeonhole      | Aaron L. | Sieve support |
 | mail/opendkim                | Aaron L. | OpenDKIM server for mail service |
 | net/shadowsocks-libev        | Aaron L. | SOCKS proxy to bypass the GFW |
-| sysutils/ansible             | Aaron L. | Config management automation tool in Python |
 | sysutils/htop                | Aaron L. | Better top |
 | sysutils/password-store      | Aaron L. | CLI password management tool |
 | textproc/the_silver_searcher | Aaron L. | Code-searching tool similar to ack but faster |
@@ -171,3 +170,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~latest firefox~ | many | might not work but it's there |
 | ~pcc~ | Leonid B. | Portable C Compiler |
 | ~rspamd~ | Michael N. | per DF-users | 
+| ~sysutils/ansible~ | Aaron L. | Config management automation tool in Python |
