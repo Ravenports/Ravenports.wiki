@@ -53,8 +53,10 @@ The setting of every option can modify specification variables.  This is a compl
 | [x].ONLY_FOR_OPSYS_ON     | **ON** | Add content to ONLY_FOR_OPSYS list
 | [x].PATCHFILES_OFF        | OFF    | Add content to PATCHFILES list
 | [x].PATCHFILES_ON         | **ON** | Add content to PATCHFILES list
-| [x].PLIST_SUB_OFF         | OFF | Add content to PLIST_SUB list
+| [x].PLIST_SUB_OFF         | OFF    | Add content to PLIST_SUB list
 | [x].PLIST_SUB_ON          | **ON** | Add content to PLIST_SUB list
+| [x].PHP_EXTENSIONS_OFF    | OFF    | Add content to PHP_EXTENSIONS list
+| [x].PHP_EXTENSION_ON      | **ON** | Add content to PHP_EXTENSIONS list
 | [x].PREVENTS_ON           | **ON** | Causes content to set content OFF
 | [x].QMAKE_ARGS_OFF        | OFF    | Add content to QMAKE_ARGS
 | [x].QMAKE_ARGS_ON         | **ON** | Add content to QMAKE_ARGS
