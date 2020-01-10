@@ -826,7 +826,7 @@ VAR4
 Finally, to include operating system or architecture specific lines to the generated makefile, use the following variable name is many times as necessary:
 
 ```
-MAKEFILE
+MAKEFILE_LINE
 ```
 
 ### Variables defined as a function of the operating system
