@@ -823,6 +823,12 @@ VAR3
 VAR4
 ```
 
+Finally, to include operating system or architecture specific lines to the generated makefile, use the following variable name is many times as necessary:
+
+```
+MAKEFILE
+```
+
 ### Variables defined as a function of the operating system
 
 The format for defining an OS-specific variable is "VAR_OPSYS[${opsys}]= ${variable name}=${single value}.  The ${opsys} value must match those seen in the [OPT_ON](#opt_on) section.  The ${variable name} is one of those listed above and the ${single value} is a single string.  Spaces are allowed in this string only if they are quoted is quoted. Example:
