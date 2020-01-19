@@ -15,7 +15,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | https://github.com/svn2github/globe_3d | gautier d.M | ada |
 | https://github.com/svn2github/mathpaqs | gautier d.M | ada |
 | https://github.com/svn2github/p2ada | gautier d.M | ada |
-| smartmontools | Predrag P. | server essentials |
 | net-snmp | Predrag P. | server essentials |
 | nfsen | Predrag P. | server essentials |
 | bro | Predrag P. | needs ipsumdump, lbl-cf, lbl-hf|
@@ -172,3 +171,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~rrdtool~ | Predrag P. | server essentials |
 | ~nfdump~ | Predrag P. | needs rrdtool |
 | ~fossil~ | Leonid B. | cathedral distributed version control system |
+| ~smartmontools~ | Predrag P. | server essentials |
