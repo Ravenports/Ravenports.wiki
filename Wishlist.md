@@ -90,7 +90,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | tcc | Leonid B. | Tiny C Compiler |
 | weboob | Leonid B. | WEB Outside Of Browser |
 | wio | Leonid B. | Wayland compositor clone of Plan 9's rio |
-| fossil | Leonid B. | cathedral distributed version control system |
 | roundcube | Aleksej L. | |
 | ikiwiki | Aleksej L. | |
 | syncthing | Aleksej L. | |
@@ -172,3 +171,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~sysutils/ansible~ | Aaron L. | Config management automation tool in Python |
 | ~rrdtool~ | Predrag P. | server essentials |
 | ~nfdump~ | Predrag P. | needs rrdtool |
+| ~fossil~ | Leonid B. | cathedral distributed version control system |
