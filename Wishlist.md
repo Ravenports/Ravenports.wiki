@@ -69,7 +69,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | lldb | Leonid B. | debugger |
 | full qt5 | Leonid B. | desktop |
 | openiked and racoon | Leonid B. | VPN |
-| tinc | Leonid B. | VPN |
 | httpd | Leonid B. | OpenBSD HTTP daemon |
 | i2pd | Leonid B. | invisible internet (anonymizer) |
 | openntpd | Leonid B. | NTP daemon |
@@ -173,3 +172,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~nfdump~ | Predrag P. | needs rrdtool |
 | ~fossil~ | Leonid B. | cathedral distributed version control system |
 | ~smartmontools~ | Predrag P. | server essentials |
+| ~tinc~ | Leonid B. | VPN |
