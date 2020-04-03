@@ -38,7 +38,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | dvd+rw-tools | Uwe M. | desktop |
 | dwm | Uwe M. | desktop |
 | eclipse | Uwe M. | JAVA!! |
-| gimp | Uwe M. | desktop |
 | password-store | Uwe M. | desktop |
 | psutils | Uwe M. | desktop |
 | rdesktop or freerdp | Uwe M. | desktop |
@@ -173,3 +172,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~smartmontools~ | Predrag P. | server essentials |
 | ~tinc~ | Leonid B. | VPN |
 | ~plan9port~ | Leonid B. | Plan 9 from User Space |
+| ~gimp~ | Uwe M. | desktop |
