@@ -100,7 +100,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | seamonkey | kerma | alternate web browser|
 | R | kerma | R statistical environment and programming language|
 | rkward-kde | kerma | qt based frontend for the R statistical environment|
-| lyx | kerma | WYSIWYM document processor|
 | zotero | kerma | citation management software|
 | ap24-py27-mod_wsgi | kerma | Python WSGI adapter module for Apache|
 | Thunderbird | kerma | Cross platform mail client (needs rust)|
@@ -173,3 +172,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~tinc~ | Leonid B. | VPN |
 | ~plan9port~ | Leonid B. | Plan 9 from User Space |
 | ~gimp~ | Uwe M. | desktop |
+| ~lyx~ | kerma | WYSIWYM document processor|
