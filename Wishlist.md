@@ -31,7 +31,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | unison | Predrag P. | requires ocaml |
 | duplicity | Predrag P. | trivial |
 | ssvnc | Predrag P. | requires stunnel|
-| mariadb101 | Uwe M. | server
+| mariadb | Uwe M. | server, REP:42 
 | darktable | Uwe M. | desktop |
 | dia | Uwe M. | desktop |
 | docbook-utils | Uwe M. | desktop |
@@ -93,16 +93,16 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | megatools| Aleksej L. | |
 | iced-tea | Antonio O. ||
 | mplayer | Antonio O. ||
-| vlc | Antonio O. ||
+| vlc | Antonio O. | REP:43 |
 | pdftk | kerma | pdf editing tools (requires discontinued gcc/ecj)|
 | calibre | kerma | ebook manager and reader|
 | pcmanfm-qt | kerma | lightweight file browser using qt|
 | seamonkey | kerma | alternate web browser|
-| R | kerma | R statistical environment and programming language|
+| R | kerma | R statistical language, REP:41|
 | rkward-kde | kerma | qt based frontend for the R statistical environment|
 | zotero | kerma | citation management software|
 | ap24-py27-mod_wsgi | kerma | Python WSGI adapter module for Apache|
-| Thunderbird | kerma | Cross platform mail client (needs rust)|
+| Thunderbird | kerma |needs rust, REP:42|
 | [lxde](https://wiki.lxde.org/en/Main_Page) | brenuga | Lightweight X11 Desktop Environment|
 | [gnustep](http://www.gnustep.org/) | brenuga | Gnu implementation of OpenStep / Cocoa GUI|
 | lang/pypy | Nick B | alternative python impl |
