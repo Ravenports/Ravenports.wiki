@@ -31,7 +31,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | unison | Predrag P. | requires ocaml |
 | duplicity | Predrag P. | trivial |
 | ssvnc | Predrag P. | requires stunnel|
-| mariadb | Uwe M. | server, REP:42 
 | darktable | Uwe M. | desktop |
 | dia | Uwe M. | desktop |
 | docbook-utils | Uwe M. | desktop |
@@ -173,3 +172,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~plan9port~ | Leonid B. | Plan 9 from User Space |
 | ~gimp~ | Uwe M. | desktop |
 | ~lyx~ | kerma | WYSIWYM document processor|
+| ~mariadb~ | Uwe M. | server, REP:42 |
