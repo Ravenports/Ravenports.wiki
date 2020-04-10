@@ -38,9 +38,12 @@
     1. bump version first
 7. use ravensw(8) to replace ravensys-root-[opsys] with newly built version
 8. rename profile's package directory again, and create empty directory in its place
-9. force-build binutils:ravensys
-10. force-build gccX
-11. build-everything
+9. final toolchain generation
+    1. force-build binutils:ravensys
+    2. force-build gccX
+    3. build ravensys-toolchain
+    4. use ravensw(8) to replace ravensys-toolchain with newly built version
+10. build-everything
 
 ***
 
