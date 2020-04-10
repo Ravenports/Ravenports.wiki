@@ -1,4 +1,50 @@
-## Steps to upgrade ports compiler and binutils
+## Steps to upgrade port compiler and binutils
+
+1. Upgrade binutils and/or compiler
+   1. Update Scripts/Ravenports_Mk/raven.information.mk
+       1. GCC[X]_POINT
+       2. GCC[X]_SNAPSHOT
+       3. CURRENT_GCC
+       4. CURRENT_GCC_VERSION
+       5. BINUTILS_VERSION
+   2. regenerate conspiracy (to replace raven.information.mk)
+   3. Run Scripts/miscellaneous/full_regen_by_list.sh with gcc.list
+       1. remove bucket_3E/ravensys-toolchain/distfile (should be empty)
+   4. build binutils (if necessary)
+       1. regen patches
+       2. fix plist
+   5. build gcc (if necessary)
+       1. update patches (probably not necessary)
+   6. rebuild ravensys-toolchain
+       1. bump version or revisions
+2. Update ravenadm
+   1. go to github repository definitions and update
+      1. compiler_version  
+      2. previous_compiler
+      3. binutils_version
+      4. previous_binutils  
+      5. ravenadm version
+   2. Tag release
+   3. Update ravenadm port to build new release
+   4. Build ravenadm
+3. use ravensw(8) to replace ravensys-toolchain with newly built version
+4. rename profile's package directory and create an empty directory in its place
+5. clear ccache
+    1. relocate directory
+    2. create new directory in it's place
+    3. copy ccache.conf back to new directory
+    4. delete old cache later
+6. build ravensys-root:[opsys]
+    1. bump version first
+7. use ravensw(8) to replace ravensys-root-[opsys] with newly built version
+8. rename profile's package directory again, and create empty directory in its place
+9. force-build binutils
+10. force-build gccX
+11. build-everything
+
+***
+
+#### Steps to upgrade ports compiler and binutils (previous; archived)
 
 1. Update ravenadm
    1. go to definitions and update
