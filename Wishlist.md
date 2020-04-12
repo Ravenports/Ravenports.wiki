@@ -93,7 +93,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | iced-tea | Antonio O. ||
 | mplayer | Antonio O. ||
 | vlc | Antonio O. | REP:43 |
-| pdftk | kerma | pdf editing tools (requires discontinued gcc/ecj)|
 | calibre | kerma | ebook manager and reader|
 | pcmanfm-qt | kerma | lightweight file browser using qt|
 | seamonkey | kerma | alternate web browser|
@@ -173,3 +172,8 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~lyx~ | kerma | WYSIWYM document processor|
 | ~mariadb~ | Uwe M. | server, REP:42 |
 | ~Thunderbird~ | kerma |needs rust, REP:42|
+
+## Requests that can't be accomplished (removed from wishlist)
+
+| FPC Port / Software   | Requested by | Comment |
+| pdftk | kerma | pdf editing tools (requires discontinued gcc/ecj)|
