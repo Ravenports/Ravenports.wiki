@@ -101,7 +101,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | rkward-kde | kerma | qt based frontend for the R statistical environment|
 | zotero | kerma | citation management software|
 | ap24-py27-mod_wsgi | kerma | Python WSGI adapter module for Apache|
-| Thunderbird | kerma |needs rust, REP:42|
 | [lxde](https://wiki.lxde.org/en/Main_Page) | brenuga | Lightweight X11 Desktop Environment|
 | [gnustep](http://www.gnustep.org/) | brenuga | Gnu implementation of OpenStep / Cocoa GUI|
 | lang/pypy | Nick B | alternative python impl |
@@ -173,3 +172,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~gimp~ | Uwe M. | desktop |
 | ~lyx~ | kerma | WYSIWYM document processor|
 | ~mariadb~ | Uwe M. | server, REP:42 |
+| ~Thunderbird~ | kerma |needs rust, REP:42|
