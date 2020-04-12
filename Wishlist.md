@@ -176,4 +176,5 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 ## Requests that can't be accomplished (removed from wishlist)
 
 | FPC Port / Software   | Requested by | Comment |
+| :-----                | :----        | :----   |
 | pdftk | kerma | pdf editing tools (requires discontinued gcc/ecj)|
