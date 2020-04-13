@@ -96,7 +96,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | calibre | kerma | ebook manager and reader|
 | pcmanfm-qt | kerma | lightweight file browser using qt|
 | seamonkey | kerma | alternate web browser|
-| R | kerma | R statistical language, REP:41|
 | rkward-kde | kerma | qt based frontend for the R statistical environment|
 | zotero | kerma | citation management software|
 | ap24-py27-mod_wsgi | kerma | Python WSGI adapter module for Apache|
@@ -172,6 +171,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~lyx~ | kerma | WYSIWYM document processor|
 | ~mariadb~ | Uwe M. | server, REP:42 |
 | ~Thunderbird~ | kerma |needs rust, REP:42|
+| ~R~ | kerma | R statistical language, REP:41|
 
 ## Requests that can't be accomplished (removed from wishlist)
 
