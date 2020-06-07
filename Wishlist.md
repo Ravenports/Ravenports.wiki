@@ -7,7 +7,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | exim                  | Andrey O. | mail server | 
 | cyrus imap            | Andrey O. | mail server | 
 | recoll                | ML Wilson  | per personal email |
-| print/texlive-full    | Peeter M. / Uwe. M | for desktop |
 | graphics/okular  | Peeter M.  | for desktop |
 | www/chromium  | Peeter M. / Uwe. M | for desktop |
 | https://github.com/svn2github/abc | gautier d.M | ada |
@@ -172,6 +171,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~mariadb~ | Uwe M. | server, REP:42 |
 | ~Thunderbird~ | kerma |needs rust, REP:42|
 | ~R~ | kerma | R statistical language, REP:41|
+| ~print/texlive-full~    | Peeter M. / Uwe. M | for desktop |
 
 ## Requests that can't be accomplished (removed from wishlist)
 
