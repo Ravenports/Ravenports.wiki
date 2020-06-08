@@ -9,7 +9,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | recoll                | ML Wilson  | per personal email |
 | graphics/okular  | Peeter M.  | for desktop |
 | www/chromium  | Peeter M. / Uwe. M | for desktop |
-| https://github.com/svn2github/abc | gautier d.M | ada |
+| https://github.com/svn2github/abc | galutier d.M | ada |
 | https://github.com/svn2github/apdf | gautier d.M | ada |
 | https://github.com/svn2github/globe_3d | gautier d.M | ada |
 | https://github.com/svn2github/mathpaqs | gautier d.M | ada |
@@ -60,7 +60,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | qtox | Leonid B. | desktop |
 | qutebrowser | Leonid B. | desktop |
 | graphics/xv | Leonid B. | trivial |
-| www/links | Leonid B. | trivial |
 | xpaint | Leonid B. | desktop |
 | zathura and its plugins | Leonid B. | desktop |
 | lldb | Leonid B. | debugger |
@@ -172,6 +171,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~Thunderbird~ | kerma |needs rust, REP:42|
 | ~R~ | kerma | R statistical language, REP:41|
 | ~print/texlive-full~    | Peeter M. / Uwe. M | for desktop |
+| ~www/links~ | Leonid B. | trivial |
 
 ## Requests that can't be accomplished (removed from wishlist)
 
