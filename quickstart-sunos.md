@@ -18,21 +18,21 @@ As Solaris 10u8 is very difficult to come by, for most users Ravenports is effec
 
 A static version of pkg(8) has been built for Solaris 10u8 and later (including Illumos derivatives). It has been prepackaged along with an initial configuration file to allow for quick installation. To obtain the tarball:
 ```
-wget http://www.ravenports.com/repository/raven-sunos-bootstrap.tar.gz
+wget http://www.ravenports.com/repository/ravensw-sunos-bootstrap.tar.gz
 ```
 ## Quickstep 2: Extract contents
 
 To extract the contents to /raven, e.g:
 ```
-tar -xzf raven-sunos-bootstrap.tar.gz -C /
+tar -xzf ravensw-sunos-bootstrap.tar.gz -C /
 ```
 
 The following files should be installed now:
 ```
-/raven/etc/pkg.conf
-/raven/etc/pkg/repos/01_raven.conf
-/raven/sbin/pkg
-/raven/sbin/pkg-static
+raven/sbin/ravensw
+raven/etc/ravensw/repos/01_raven.conf
+raven/etc/ravensw/keys/ravenports.key
+raven/etc/ravensw.conf
 ```
 
 ## Quickstep 3: Update search paths
@@ -59,15 +59,6 @@ printenv PATH
 
 It's important to set the path now because some installation scripts may assume raven-specific
 executables are available during install time.
-
-    ===============================================
-                        NOTE
-    ===============================================
-    Solaris/Illumos may contain the IPS package manager pkg in the search path,
-    e.g. /usr/bin/pkg.  This name conflicts with the ravenports manager.  It
-    may be a good idea to rename the existing pkg to "pkg-ips".  Likewise,
-    one may use "pkg-static" instead of /raven/sbin/pkg to avoid name pollution.
-    The examples below continue with the full path for clarity's sake.
 
 ## Quickstep 4. Fetch repository information
 
