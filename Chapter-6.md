@@ -152,16 +152,19 @@ Execute command as part of the post-deinstall scripts.
 If command contains any of these sequences somewhere in it, they are expanded inline. For these examples, assume that @cwd is set to /usr/local and the last extracted file was bin/emacs.
 
 ##### %F
-Expand to the last filename extracted (as specified). In the example case bin/emacs.
+Ravensw expands to the last filename extracted (as specified). In the example case bin/emacs.
 
 ##### %D
-Expand to the current directory prefix, as set with @cwd. In the example case /usr/local.
+Ravensw expands to the current directory prefix, as set with @cwd. In the example case /usr/local.
 
 ##### %B
-Expand to the basename of the fully qualified filename, that is, the current directory prefix plus the last filespec, minus the trailing filename. In the example case, that would be /usr/local/bin.
+Ravensw expands to the basename of the fully qualified filename, that is, the current directory prefix plus the last filespec, minus the trailing filename. In the example case, that would be /usr/local/bin.
 
 ##### %f
-Expand to the filename part of the fully qualified name, or the converse of %B. In the example case, emacs.
+Ravensw expands to the filename part of the fully qualified name, or the converse of %B. In the example case, emacs.
+
+##### %LOCALBASE%
+Ravenadm replaces this pattern with the localbase defined by the profile.  This occurs before ravensw packages the port.
 
 #### @mode mode
 Set default permission for all subsequently extracted files to mode. Format is the same as that used by chmod(1). Use without an arg to set back to default permissions (mode of the file while being packed).
