@@ -44,7 +44,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | vpnc | Uwe M. | desktop |
 | wifimgr | Uwe M. | desktop |
 | xbindkeys | Uwe M. | desktop |
-| de-ding | Uwe M. | desktop |
 | qiv | Uwe M. | desktop |
 | accessibility/redshift       | Aaron L. | Adjust the color temperature of screen |
 | chinese/fcitx                | Aaron L. | Chinese input method |
@@ -172,6 +171,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~R~ | kerma | R statistical language, REP:41|
 | ~print/texlive-full~    | Peeter M. / Uwe. M | for desktop |
 | ~www/links~ | Leonid B. | trivial |
+| ~de-ding~ | Uwe M. | desktop |
 
 ## Requests that can't be accomplished (removed from wishlist)
 
