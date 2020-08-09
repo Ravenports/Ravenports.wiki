@@ -4,7 +4,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 
 | FPC Port / Software   | Requested by | Comment | Grabbed |
 | :-----                | :----        | :----   | :----   |
-| exim                  | Andrey O. | mail server | 
+| exim                  | Andrey O. | mail server  (absurd # of patches)| 
 | cyrus imap            | Andrey O. | mail server | 
 | recoll                | ML Wilson  | per personal email |
 | graphics/okular  | Peeter M.  | for desktop |
