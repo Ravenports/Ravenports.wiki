@@ -78,7 +78,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | darcs | Leonid B. | distributed patch-based version control system, needs Haskell |
 | pijul | Leonid B. | distributed patch-based version control system, needs Rust |
 | daala | Leonid B. | video coding format |
-| [opengit](https://github.com/khanzf/opengit) | Leonid B. | BSD licensed clone of Git |
 | tcc | Leonid B. | Tiny C Compiler |
 | weboob | Leonid B. | WEB Outside Of Browser |
 | wio | Leonid B. | Wayland compositor clone of Plan 9's rio |
@@ -177,3 +176,4 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | FPC Port / Software   | Requested by | Comment |
 | :-----                | :----        | :----   |
 | pdftk | kerma | pdf editing tools (requires discontinued gcc/ecj)|
+| [opengit](https://github.com/khanzf/opengit) | Leonid B. | development halted; not present in repology |
