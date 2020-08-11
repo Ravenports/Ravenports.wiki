@@ -40,7 +40,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | psutils | Uwe M. | desktop |
 | rdesktop or freerdp | Uwe M. | desktop |
 | rox-filer | Uwe M. | desktop |
-| slim | Uwe M. | desktop | kraileth
 | vpnc | Uwe M. | desktop |
 | wifimgr | Uwe M. | desktop |
 | xbindkeys | Uwe M. | desktop |
@@ -170,6 +169,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~print/texlive-full~    | Peeter M. / Uwe. M | for desktop |
 | ~www/links~ | Leonid B. | trivial |
 | ~de-ding~ | Uwe M. | desktop |
+| ~slim~ | Uwe M. | desktop |
 
 ## Requests that can't be accomplished (removed from wishlist)
 
