@@ -5,7 +5,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | FPC Port / Software   | Requested by | Comment | Grabbed |
 | :-----                | :----        | :----   | :----   |
 | exim                  | Andrey O. | mail server  (absurd # of patches)| 
-| cyrus imap            | Andrey O. | mail server | marino
 | recoll                | ML Wilson  | per personal email | marino
 | graphics/okular  | Peeter M.  | for desktop |
 | www/chromium  | Peeter M. / Uwe. M | for desktop |
@@ -170,6 +169,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~www/links~ | Leonid B. | trivial |
 | ~de-ding~ | Uwe M. | desktop |
 | ~slim~ | Uwe M. | desktop |
+| ~cyrus imap~ | Andrey O. | mail server |
 
 ## Requests that can't be accomplished (removed from wishlist)
 
