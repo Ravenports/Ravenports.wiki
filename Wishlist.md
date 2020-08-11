@@ -52,7 +52,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | mail/dovecot-pigeonhole      | Aaron L. | Sieve support |
 | mail/opendkim                | Aaron L. | OpenDKIM server for mail service |
 | net/shadowsocks-libev        | Aaron L. | SOCKS proxy to bypass the GFW |
-| sysutils/htop                | Aaron L. | Better top |
+| sysutils/htop                | Aaron L. | Better top (REP:43) |
 | sysutils/password-store      | Aaron L. | CLI password management tool |
 | textproc/the_silver_searcher | Aaron L. | Code-searching tool similar to ack but faster |
 | www/radicale2                | Aaron L. | Simple CardDAV/CalDAV server in Python |
@@ -88,7 +88,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | megatools| Aleksej L. | |
 | iced-tea | Antonio O. ||
 | mplayer | Antonio O. ||
-| vlc | Antonio O. | REP:43 |
+| vlc | Antonio O. | REP:46 |
 | calibre | kerma | ebook manager and reader|
 | pcmanfm-qt | kerma | lightweight file browser using qt|
 | seamonkey | kerma | alternate web browser|
