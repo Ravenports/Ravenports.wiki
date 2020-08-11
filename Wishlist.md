@@ -5,8 +5,8 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | FPC Port / Software   | Requested by | Comment | Grabbed |
 | :-----                | :----        | :----   | :----   |
 | exim                  | Andrey O. | mail server  (absurd # of patches)| 
-| cyrus imap            | Andrey O. | mail server | 
-| recoll                | ML Wilson  | per personal email |
+| cyrus imap            | Andrey O. | mail server | marino
+| recoll                | ML Wilson  | per personal email | marino
 | graphics/okular  | Peeter M.  | for desktop |
 | www/chromium  | Peeter M. / Uwe. M | for desktop |
 | https://github.com/svn2github/abc | galutier d.M | ada |
@@ -40,7 +40,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | psutils | Uwe M. | desktop |
 | rdesktop or freerdp | Uwe M. | desktop |
 | rox-filer | Uwe M. | desktop |
-| slim | Uwe M. | desktop |
+| slim | Uwe M. | desktop | kraileth
 | vpnc | Uwe M. | desktop |
 | wifimgr | Uwe M. | desktop |
 | xbindkeys | Uwe M. | desktop |
