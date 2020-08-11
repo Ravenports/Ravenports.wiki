@@ -25,7 +25,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ipmitool | Predrag P. | server essentials |
 | librenms | Predrag P. | server essentials |
 | syslog-ng | Predrag P. | server essentials |
-| lsof | Predrag P. | server essentials (os-specific)|
+| lsof | Predrag P. | server essentials (os-specific, REP:41)|
 | clamav | Predrag P. | server essentials |
 | unison | Predrag P. | requires ocaml |
 | duplicity | Predrag P. | trivial |
