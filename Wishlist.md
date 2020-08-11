@@ -62,7 +62,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | xpaint | Leonid B. | desktop |
 | zathura and its plugins | Leonid B. | desktop |
 | lldb | Leonid B. | debugger |
-| full qt5 | Leonid B. | desktop |
 | openiked and racoon | Leonid B. | VPN |
 | httpd | Leonid B. | OpenBSD HTTP daemon |
 | i2pd | Leonid B. | invisible internet (anonymizer) |
