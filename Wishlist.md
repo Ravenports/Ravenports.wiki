@@ -169,7 +169,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~de-ding~ | Uwe M. | desktop |
 | ~slim~ | Uwe M. | desktop |
 | ~cyrus imap~ | Andrey O. | mail server |
-| ssvnc | Predrag P. | requires stunnel|
+| ~ssvnc~ | Predrag P. | requires stunnel|
 
 ## Requests that can't be accomplished (removed from wishlist)
 
