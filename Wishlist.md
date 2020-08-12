@@ -28,7 +28,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | clamav | Predrag P. | server essentials |
 | unison | Predrag P. | requires ocaml |
 | duplicity | Predrag P. | trivial |
-| ssvnc | Predrag P. | requires stunnel| marino
 | darktable | Uwe M. | desktop |
 | dia | Uwe M. | desktop |
 | docbook-utils | Uwe M. | desktop |
@@ -170,6 +169,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~de-ding~ | Uwe M. | desktop |
 | ~slim~ | Uwe M. | desktop |
 | ~cyrus imap~ | Andrey O. | mail server |
+| ssvnc | Predrag P. | requires stunnel|
 
 ## Requests that can't be accomplished (removed from wishlist)
 
