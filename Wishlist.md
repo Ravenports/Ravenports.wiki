@@ -5,7 +5,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | FPC Port / Software   | Requested by | Comment | Grabbed |
 | :-----                | :----        | :----   | :----   |
 | exim                  | Andrey O. | mail server  (absurd # of patches)| 
-| recoll                | ML Wilson  | per personal email | marino
 | graphics/okular  | Peeter M.  | for desktop |
 | www/chromium  | Peeter M. / Uwe. M | for desktop |
 | https://github.com/svn2github/abc | galutier d.M | ada |
@@ -170,6 +169,8 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~slim~ | Uwe M. | desktop |
 | ~cyrus imap~ | Andrey O. | mail server |
 | ~ssvnc~ | Predrag P. | requires stunnel|
+| ~recoll~ | ML Wilson  | per personal email |
+
 
 ## Requests that can't be accomplished (removed from wishlist)
 
