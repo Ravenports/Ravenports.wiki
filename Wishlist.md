@@ -44,7 +44,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | chinese/fcitx                | Aaron L. | Chinese input method |
 | deskutils/py-vdirsyncer      | Aaron L. | CardDAV/CalDAV sync tool |
 | mail/claws-mail              | Aaron L. | Lightweight mail client |
-| mail/dovecot-pigeonhole      | Aaron L. | Sieve support | marino
 | mail/opendkim                | Aaron L. | OpenDKIM server for mail service |
 | net/shadowsocks-libev        | Aaron L. | SOCKS proxy to bypass the GFW | marino
 | sysutils/htop                | Aaron L. | Better top (REP:43) |
@@ -169,6 +168,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~ssvnc~ | Predrag P. | requires stunnel|
 | ~recoll~ | ML Wilson  | per personal email |
 | ~textproc/the_silver_searcher~ | Aaron L. | Code-searching tool similar to ack but faster
+| ~mail/dovecot-pigeonhole~ | Aaron L. | Sieve support |
 
 ## Requests that can't be accomplished (removed from wishlist)
 
