@@ -33,7 +33,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | dvd+rw-tools | Uwe M. | desktop |
 | dwm | Uwe M. | desktop |
 | eclipse | Uwe M. | JAVA!! |
-| password-store | Uwe M. | desktop |
 | psutils | Uwe M. | desktop |
 | rdesktop or freerdp | Uwe M. | desktop |
 | rox-filer | Uwe M. | desktop |
@@ -49,7 +48,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | mail/opendkim                | Aaron L. | OpenDKIM server for mail service |
 | net/shadowsocks-libev        | Aaron L. | SOCKS proxy to bypass the GFW | marino
 | sysutils/htop                | Aaron L. | Better top (REP:43) |
-| sysutils/password-store      | Aaron L. | CLI password management tool |
+| sysutils/password-store      | Aaron L. / Uwe M. | CLI password management tool |
 | textproc/the_silver_searcher | Aaron L. | Code-searching tool similar to ack but faster | marino
 | www/radicale2                | Aaron L. | Simple CardDAV/CalDAV server in Python |
 | qtox | Leonid B. | desktop |
