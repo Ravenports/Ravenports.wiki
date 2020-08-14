@@ -50,7 +50,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | net/shadowsocks-libev        | Aaron L. | SOCKS proxy to bypass the GFW | marino
 | sysutils/htop                | Aaron L. | Better top (REP:43) |
 | sysutils/password-store      | Aaron L. | CLI password management tool |
-| textproc/the_silver_searcher | Aaron L. | Code-searching tool similar to ack but faster |
+| textproc/the_silver_searcher | Aaron L. | Code-searching tool similar to ack but faster | marino
 | www/radicale2                | Aaron L. | Simple CardDAV/CalDAV server in Python |
 | qtox | Leonid B. | desktop |
 | qutebrowser | Leonid B. | desktop |
