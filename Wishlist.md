@@ -45,7 +45,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | deskutils/py-vdirsyncer      | Aaron L. | CardDAV/CalDAV sync tool |
 | mail/claws-mail              | Aaron L. | Lightweight mail client |
 | mail/opendkim                | Aaron L. | OpenDKIM server for mail service |
-| net/shadowsocks-libev        | Aaron L. | SOCKS proxy to bypass the GFW | marino
 | sysutils/htop                | Aaron L. | Better top (REP:43) |
 | sysutils/password-store      | Aaron L. / Uwe M. | CLI password management tool |
 | www/radicale2                | Aaron L. | Simple CardDAV/CalDAV server in Python |
@@ -169,8 +168,9 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~cyrus imap~ | Andrey O. | mail server |
 | ~ssvnc~ | Predrag P. | requires stunnel|
 | ~recoll~ | ML Wilson  | per personal email |
-| ~textproc/the_silver_searcher~ | Aaron L. | Code-searching tool similar to ack but faster
+| ~textproc/the_silver_searcher~ | Aaron L. | Code-searching tool similar to ack but faster |
 | ~mail/dovecot-pigeonhole~ | Aaron L. | Sieve support |
+| ~net/shadowsocks-libev~ | Aaron L. | SOCKS proxy to bypass the GFW |
 
 ## Requests that can't be accomplished (removed from wishlist)
 
