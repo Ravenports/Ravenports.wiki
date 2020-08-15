@@ -42,7 +42,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | qiv | Uwe M. | desktop |
 | accessibility/redshift       | Aaron L. | Adjust the color temperature of screen |
 | chinese/fcitx                | Aaron L. | Chinese input method |
-| deskutils/py-vdirsyncer      | Aaron L. | CardDAV/CalDAV sync tool |
 | mail/claws-mail              | Aaron L. | Lightweight mail client |
 | mail/opendkim                | Aaron L. | OpenDKIM server for mail service |
 | sysutils/htop                | Aaron L. | Better top (REP:43) |
@@ -171,6 +170,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~net/shadowsocks-libev~ | Aaron L. | SOCKS proxy to bypass the GFW |
 | ~sysutils/password-store~ | Aaron L. / Uwe M. | CLI password management tool |
 | ~www/radicale2~ (actually v3)               | Aaron L. | Simple CardDAV/CalDAV server in Python |
+| ~deskutils/py-vdirsyncer~  | Aaron L. | CardDAV/CalDAV sync tool |
 
 ## Requests that can't be accomplished (removed from wishlist)
 
