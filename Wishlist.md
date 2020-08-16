@@ -70,7 +70,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | weboob | Leonid B. | WEB Outside Of Browser |
 | wio | Leonid B. | Wayland compositor clone of Plan 9's rio |
 | ikiwiki | Aleksej L. | |
-| megatools| Aleksej L. | |
 | iced-tea | Antonio O. ||
 | mplayer | Antonio O. ||
 | vlc | Antonio O. | REP:46 |
@@ -171,6 +170,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~sysutils/htop~ | Aaron L. | Better top (REP:43) |
 | ~roundcube~ | Aleksej L. | one variant for each supported version of php|
 | ~syncthing~ | Aleksej L. | |
+| ~megatools~ | Aleksej L. | |
 
 
 ## Requests that can't be accomplished (removed from wishlist)
