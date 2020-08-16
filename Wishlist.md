@@ -44,7 +44,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | chinese/fcitx                | Aaron L. | Chinese input method |
 | mail/claws-mail              | Aaron L. | Lightweight mail client |
 | mail/opendkim                | Aaron L. | OpenDKIM server for mail service |
-| sysutils/htop                | Aaron L. | Better top (REP:43) |
 | qtox | Leonid B. | desktop |
 | qutebrowser | Leonid B. | desktop |
 | graphics/xv | Leonid B. | trivial |
@@ -171,6 +170,8 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~sysutils/password-store~ | Aaron L. / Uwe M. | CLI password management tool |
 | ~www/radicale2~ (actually v3)               | Aaron L. | Simple CardDAV/CalDAV server in Python |
 | ~deskutils/py-vdirsyncer~  | Aaron L. | CardDAV/CalDAV sync tool |
+| ~sysutils/htop~ | Aaron L. | Better top (REP:43) |
+
 
 ## Requests that can't be accomplished (removed from wishlist)
 
