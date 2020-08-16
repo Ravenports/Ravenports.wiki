@@ -69,7 +69,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | tcc | Leonid B. | Tiny C Compiler |
 | weboob | Leonid B. | WEB Outside Of Browser |
 | wio | Leonid B. | Wayland compositor clone of Plan 9's rio |
-| roundcube | Aleksej L. | |
 | ikiwiki | Aleksej L. | |
 | syncthing | Aleksej L. | |
 | megatools| Aleksej L. | |
@@ -171,7 +170,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~www/radicale2~ (actually v3)               | Aaron L. | Simple CardDAV/CalDAV server in Python |
 | ~deskutils/py-vdirsyncer~  | Aaron L. | CardDAV/CalDAV sync tool |
 | ~sysutils/htop~ | Aaron L. | Better top (REP:43) |
-
+| ~roundcube~ | Aleksej L. | one variant for each supported version of php|
 
 ## Requests that can't be accomplished (removed from wishlist)
 
