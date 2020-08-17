@@ -74,7 +74,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | mplayer | Antonio O. ||
 | vlc | Antonio O. | REP:46 |
 | calibre | kerma | ebook manager and reader|
-| pcmanfm-qt | kerma | lightweight file browser using qt|
 | seamonkey | kerma | alternate web browser|
 | rkward-kde | kerma | qt based frontend for the R statistical environment|
 | zotero | kerma | citation management software|
@@ -171,6 +170,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~roundcube~ | Aleksej L. | one variant for each supported version of php|
 | ~syncthing~ | Aleksej L. | |
 | ~megatools~ | Aleksej L. | |
+| ~pcmanfm-qt~ | kerma | lightweight file browser using qt|
 
 
 ## Requests that can't be accomplished (removed from wishlist)
