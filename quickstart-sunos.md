@@ -14,9 +14,9 @@ for the _exact_ platform being built.
 
 As Solaris 10u8 is very difficult to come by, for most users Ravenports is effectively only a binary package system.  However, if demand warrants it, system roots can be built for specific releases to allow users to build and configure their only packages as is done by users of other platforms.
 
-## Quickstep 1.  Obtain bootstrap pkg(8) for SunOS
+## Quickstep 1.  Obtain bootstrap ravensw(8) for SunOS
 
-A static version of pkg(8) has been built for Solaris 10u8 and later (including Illumos derivatives). It has been prepackaged along with an initial configuration file to allow for quick installation. To obtain the tarball:
+A static version of ravensw(8) has been built for Solaris 10u8 and later (including Illumos derivatives). It has been prepackaged along with an initial configuration file to allow for quick installation. To obtain the tarball:
 ```
 wget http://www.ravenports.com/repository/ravensw-sunos-bootstrap.tar.gz
 ```
@@ -63,12 +63,12 @@ executables are available during install time.
 ## Quickstep 4. Fetch repository information
 
 ```
-/raven/sbin/pkg upgrade
+/raven/sbin/ravensw upgrade
 ```
 
 ## Quickstep 5. Install a package
 ```
-/raven/sbin/pkg install -y vim-single-standard
+/raven/sbin/ravensw install -y vim-single-standard
 ```
 
 # Additional references:
