@@ -6,19 +6,19 @@ Ravenports requires bootstrapping on each supported platform.  For Linux, the on
 
 A static version of pkg(8) has been built for glibc 2.6.32-based Linuxen.  It has been prepackaged along with an initial configuration file to allow for quick installation.  To obtain the tarball:
 ```
-wget http://www.ravenports.com/repository/raven-linux-bootstrap.tar.gz
+wget http://www.ravenports.com/repository/ravensw-linux-bootstrap.tar.gz
 ```
 
 ## Quickstep 2: Extract contents
 
 To extract the contents to /raven:
 ```
-sudo tar -C / -xzf raven-linux-bootstrap.tar.gz
+sudo tar -C / -xzf ravensw-linux-bootstrap.tar.gz
 ```
 
 ## Quickstep 3. Fetch repository information
 ```
-sudo /raven/sbin/pkg-static upgrade
+sudo /raven/sbin/ravensw upgrade
 ```
 
 ## Quickstep 4. Add /raven to sudo paths
@@ -30,7 +30,7 @@ Defaults   secure_path = /sbin:/bin:/usr/sbin:/usr/bin:/raven/sbin:/raven/bin
 
 ## Quickstep 5. Install Ravenports metaport
 ```
-sudo /raven/sbin/pkg-static install -y ravenports-single-linux
+sudo /raven/sbin/ravensw install -y ravenports-single-linux
 ```
 
 ## Quickstep 6. Configure Ravenadm
