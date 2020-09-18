@@ -2,9 +2,9 @@
 
 Ravenports requires bootstrapping on each supported platform.  For Linux, the only platform currently supported is x86_64. 
 
-## Quickstep 1.  Obtain bootstrap pkg(8) for Linux
+## Quickstep 1.  Obtain bootstrap ravensw(8) for Linux
 
-A static version of pkg(8) has been built for glibc 2.6.32-based Linuxen.  It has been prepackaged along with an initial configuration file to allow for quick installation.  To obtain the tarball:
+A static version of ravensw(8) has been built for glibc 2.6.32-based Linuxen.  It has been prepackaged along with an initial configuration file to allow for quick installation.  To obtain the tarball:
 ```
 wget http://www.ravenports.com/repository/ravensw-linux-bootstrap.tar.gz
 ```
