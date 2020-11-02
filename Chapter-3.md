@@ -20,7 +20,7 @@ VARIANTS=               standard
                         super
 ```
 
-If it is desired to refer to an internal Makefile variable, it's possible to that by wrapping it with a double-set of curly braces.
+If it is desired to refer to an internal Makefile variable, it's possible to do that by wrapping it with a double-set of curly braces.
 ```
 PATCH_WRKSRC=           {{WRKDIR}}
 ```
