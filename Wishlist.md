@@ -13,7 +13,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | https://github.com/svn2github/mathpaqs | gautier d.M | ada |
 | https://github.com/svn2github/p2ada | gautier d.M | ada |
 | net-snmp | Predrag P. | server essentials |
-| nfsen | Predrag P. | server essentials |
 | bro | Predrag P. | needs ipsumdump, lbl-cf, lbl-hf|
 | apcupsd | Predrag P. | server essentials |
 | nut | Predrag P. | server essentials |
@@ -171,6 +170,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~megatools~ | Aleksej L. | |
 | ~pcmanfm-qt~ | kerma | lightweight file browser using qt|
 | ~clamav~ | Predrag P. | server essentials |
+| ~nfsen~ | Predrag P. | server essentials |
 
 
 ## Requests that can't be accomplished (removed from wishlist)
