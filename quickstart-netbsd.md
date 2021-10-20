@@ -52,9 +52,9 @@ That should result in functional Ravenports build system.
 
 Set ~/.profile, ~/.cshrc, etc files to add "/raven/sbin" and "/raven/bin" to the PATH environment variable.  You may also wish to remove "/usr/local/*" paths at the same time if FreeBSD ports will no longer be used.
 
-add the following to /etc/rc.conf file:
+add the following to /etc/rc.conf file (directories must be separated by a space):
 ```
-local_startup="/raven/etc/rc.d"
+rc_directories="/raven/etc/rc.d /etc/rc.d"
 ```
 
 # Additional references:
