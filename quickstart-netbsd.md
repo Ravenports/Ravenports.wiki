@@ -6,7 +6,7 @@ Ravenports requires bootstrapping on each supported platform.  For NetBSD, the o
 
 A bootstrap version of ravensw(8) has been built for NetBSD 9.2 and later. It has been prepackaged along with an initial configuration file to allow for quick installation. To obtain the tarball:
 ```
-fetch http://www.ravenports.com/repository/ravensw-netbsd64-bootstrap.tar.gz
+ftp http://www.ravenports.com/repository/ravensw-netbsd64-bootstrap.tar.gz
 ```
 Note: ravensw(8) is functionally very similar to FreeBSD's pkg(8). The former has been modified with different configuration names and different defaults to avoid clashing with the standard pkg and programs with similar names (e.g. on OpenSolaris). Also, ravensw(8) compresses with Zstandard which the stock pkg(8) did not support at the time of the fork.
 
@@ -50,7 +50,7 @@ That should result in functional Ravenports build system.
 
 ## Quickstep 8.  Update search paths and rc.conf directories
 
-Set ~/.profile, ~/.cshrc, etc files to add "/raven/sbin" and "/raven/bin" to the PATH environment variable.  You may also wish to remove "/usr/local/*" paths at the same time if FreeBSD ports will no longer be used.
+Set ~/.profile, ~/.cshrc, etc files to add "/raven/sbin" and "/raven/bin" to the PATH environment variable. You may also wish to remove "/usr/pkg/*" paths at the same time if Pkgsrc will no longer be used.
 
 add the following to /etc/rc.conf file (directories must be separated by a space):
 ```
