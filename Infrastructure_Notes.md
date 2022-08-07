@@ -3,3 +3,5 @@ This page is used to document items involving Ravenports itself, perhaps primari
 [Procedure to bootstrap to new platform](Platform_Bootstrap)
 
 [Procedure to upgrade ports compiler and binutils](Upgrade_Compiler)
+
+[Procedure to update system root version](Update_system_root)
