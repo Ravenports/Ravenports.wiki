@@ -8,6 +8,9 @@
 1. Rebuild ravensys-root:* package
 1. Use ravensw to uninstall ravensys-root-single-*, install rebuilt version
 1. ravenadm force ravensys-binutils
-1. ravenadm force ravensys-gcc
-
+1. env SKIPCCRUN=1 ravenadm force ravensys-gcc
+1. env SKIPCCRUN=1 ravenadm build ravensys-toolchain
+1. ravensw remove ravensys-toolchain-single-standard
+1. ravensw add /build/ravenports/releaseXX/packages/All/ravensys-toolchain-single-standard...
 1. Rename profile directory, recreate directory and packages subdirectory
+1. Rebuild ravensys-root:* package
