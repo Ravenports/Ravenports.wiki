@@ -10,6 +10,7 @@ Welcome to the Ravenports wiki!
 1. [Switching to Ravenports on *BSD](Switch_Example)
 1. [Setting up lumina desktop](Lumina_Example)
 1. [Removing Ravenports completely (e.g. to start fresh)](Removing_Raven)
+1. [Instructions to install Synth for FreeBSD AMD64](Synth_Install)
 
 ### Requests
 1. [List of software people want added](Wishlist)
