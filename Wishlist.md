@@ -77,8 +77,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | [lxde](https://wiki.lxde.org/en/Main_Page) | brenuga | Lightweight X11 Desktop Environment|
 | [gnustep](http://www.gnustep.org/) | brenuga | Gnu implementation of OpenStep / Cocoa GUI|
 | lang/pypy | Nick B | alternative python impl |
-| sysutils/cbsd | kraileth | Versatile Jails/Bhyve/Xen management utility for fbsd and DF|
-| www/trac | kraileth | Issue tracker / Wiki (Py27-only currently, Py3 version WIP)|
 
 ## Ports accomplished (removed from wishlist)
 
@@ -170,6 +168,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~clamav~ | Predrag P. | server essentials |
 | ~nfsen~ | Predrag P. | server essentials |
 | ~psutils~ | Uwe M. | desktop |
+| ~sysutils/cbsd~ | kraileth | Versatile Jails/Bhyve/Xen management utility for fbsd and DF|
 | ~dia~ | Uwe M. | desktop |
 
 
