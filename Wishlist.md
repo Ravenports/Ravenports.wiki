@@ -26,12 +26,10 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | unison | Predrag P. | requires ocaml |
 | duplicity | Predrag P. | trivial |
 | darktable | Uwe M. | desktop |
-| dia | Uwe M. | desktop |
 | docbook-utils | Uwe M. | desktop |
 | dvd+rw-tools | Uwe M. | desktop |
 | dwm | Uwe M. | desktop |
 | eclipse | Uwe M. | JAVA!! |
-| psutils | Uwe M. | desktop |
 | rdesktop or freerdp | Uwe M. | desktop |
 | rox-filer | Uwe M. | desktop |
 | vpnc | Uwe M. | desktop |
@@ -171,6 +169,8 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~pcmanfm-qt~ | kerma | lightweight file browser using qt|
 | ~clamav~ | Predrag P. | server essentials |
 | ~nfsen~ | Predrag P. | server essentials |
+| ~psutils~ | Uwe M. | desktop |
+| ~dia~ | Uwe M. | desktop |
 
 
 ## Requests that can't be accomplished (removed from wishlist)
