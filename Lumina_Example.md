@@ -3,7 +3,7 @@
 ## 1. Install packages
 
 ```
-pkg install lumina-single-standard xorg-single-standard
+ravensw install lumina-single-standard xorg-single-standard
 ```
 
 (alternatively, xorg-single-minimal could be used for the latter)
