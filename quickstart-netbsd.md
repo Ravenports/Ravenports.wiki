@@ -50,10 +50,12 @@ Determine which set of packages is appropriate (normally the latest), and then e
 ```
 > cat /raven/etc/ravensw.conf
 ABI = "NetBSD:9:amd64"
+ALTABI = "netbsd:9:x86:64";
 ```
 Use your favorite editor, to change it, e.g. to
 ```
 ABI = "NetBSD:10:amd64"
+ALTABI = "netbsd:10:x86:64";
 ```
 
 ## Quickstep 4. Fetch repository information
