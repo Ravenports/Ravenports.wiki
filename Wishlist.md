@@ -27,7 +27,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | darktable | Uwe M. | desktop |
 | docbook-utils | Uwe M. | desktop |
 | dvd+rw-tools | Uwe M. | desktop |
-| dwm | Uwe M. | desktop |
 | eclipse | Uwe M. | JAVA!! |
 | rdesktop or freerdp | Uwe M. | desktop |
 | rox-filer | Uwe M. | desktop |
@@ -170,6 +169,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~sysutils/cbsd~ | kraileth | Versatile Jails/Bhyve/Xen management utility for fbsd and DF|
 | ~dia~ | Uwe M. | desktop |
 | ~net-snmp~ | Predrag P. | server essentials |
+| ~dwm~ | Uwe M. | desktop |
 
 
 ## Requests that can't be accomplished (removed from wishlist)
