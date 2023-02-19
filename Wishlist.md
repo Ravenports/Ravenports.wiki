@@ -47,7 +47,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | openiked and racoon | Leonid B. | VPN |
 | httpd | Leonid B. | OpenBSD HTTP daemon |
 | i2pd | Leonid B. | invisible internet (anonymizer) |
-| openntpd | Leonid B. | NTP daemon |
 | redeclipse | Leonid B. | game |
 | urbanterror | Leonid B. | game |
 | openjdk | Leonid B. / Antonio O. | Java! |
@@ -170,6 +169,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~dia~ | Uwe M. | desktop |
 | ~net-snmp~ | Predrag P. | server essentials |
 | ~dwm~ | Uwe M. | desktop |
+| ~openntpd~ | Leonid B. | NTP daemon |
 
 
 ## Requests that can't be accomplished (removed from wishlist)
