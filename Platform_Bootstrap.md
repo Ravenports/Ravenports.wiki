@@ -303,14 +303,14 @@ Download tarball from https://ftp.openbsd.org/pub/OpenBSD/LibreSSL/libressl-2.7.
 > sudo make install
 ```
 
-### Finally, build pkg(8)
+### Finally, build ravensw(8)
 
-We're going to use an older version of pkg(8) because the build system conversion to autosetup introduced the use of "ar -M" which is a gnu AR-specific command.  So download https://codeload.github.com/jrmarino/pkg/tar.gz/38c8e9f?dummy=/pkg-38c8e9f.tar.gz and put it in the distfiles directory.
+Download https://github.com/Ravenports/ravensw/archive/refs/tags/1.11.1_rev10.tar.gz and put it in the distfiles directory.
 
 ```
 > cd ~/workzone
-> tar -xf distfiles/pkg-38c8e9f.tar.gz
-> cd pkg-38c8e9f
+> tar -xf distfiles/1.11.1_rev10.tar.gz
+> cd ravensw-1.11.1_rev10
 > env PATH=/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin LIBTOOLIZE=glibtoolize ./autogen.sh
 > env PATH=/raven/bin:/usr/bin:/bin:/usr/sbin:/sbin \
 CFLAGS=-I/raven/include LDFLAGS="-L/raven/lib -Wl,-rpath,/raven/lib" ./configure \
@@ -321,10 +321,9 @@ CFLAGS=-I/raven/include LDFLAGS="-L/raven/lib -Wl,-rpath,/raven/lib" ./configure
 LDFLAGS="-L/raven/lib -Wl,-rpath,/raven/lib"
 > sudo make install
 ```
-Note: pkg-static wouldn't link statically (similar to linux/solaris).
 
 ```
-> cp src/pkg-static ~/ravjail/usr/bin/
+> cp src/ravensw ~/ravjail/usr/bin/
 ```
 
 # Build ravenadm
