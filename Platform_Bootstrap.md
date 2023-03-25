@@ -79,7 +79,7 @@ cp ~/workzone/bmake/bmake ~/ravjail/usr/bin/make
 
 ## compiling custom uname
 
-Download https://raw.githubusercontent.com/jrmarino/ravensource/master/bucket_BC/ravensys-uname/files/uname.c.in to ~/workzone/distfiles
+Download https://raw.githubusercontent.com/Ravenports/ravensys-utils/master/uname/uname.c.in to ~/workzone/distfiles
 
 ```
 > mkdir -p ~/workzone/uname
