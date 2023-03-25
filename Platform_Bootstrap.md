@@ -1,11 +1,11 @@
-The objective here is to hand-construct a build environment for Ravenadm, one that is capable enough to build a brand new environment, ravenadm, and pkg(8).
+The objective here is to hand-construct a build environment for Ravenadm, one that is capable enough to build a brand new environment, ravenadm, and ravensw(8).
 
 Programs that must be hand-compiled:
 
    1. bmake with modifications
    1. custom uname
    1. coreutils
-   1. pkg(8)
+   1. ravensw(8)
    1. ravenadm (requires ada compiler)
    1. ravensys-toolchain
 
@@ -173,9 +173,9 @@ rm -rf apache2/
 cp -a /usr/lib ~/ravjail/usr/
 ```
 
-## Build pkg(8) from scratch
+## Build ravensw(8) from scratch
 
-Currently pkg(8) is still built with libarchive.  Hopefully this will change in the future.  Moreover, the ravenport's pkg(8) requires zstd support which is only available in release 3.3.3 of libarchive, which doesn't exist yet.
+Currently ravensw(8) is still built with libarchive.  Hopefully this will change in the future.  Moreover, the ravenport's ravensw(8) requires zstd support which is only available in release 3.3.3 of libarchive, which doesn't exist yet.
 
 ### Build autoconf from source
 
