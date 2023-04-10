@@ -4,47 +4,40 @@ Ravenports requires bootstrapping on each supported platform.  For Linux, the on
 
 ## Quickstep 1.  Obtain bootstrap ravensw(8) for Linux
 
-A static version of ravensw(8) has been built for glibc 2.6.32-based Linuxen.  It has been prepackaged along with an initial configuration file to allow for quick installation.  To obtain the tarball:
 ```
-wget http://www.ravenports.com/repository/ravensw-linux-bootstrap.tar.gz
+> curl http://www.ravenports.com/repository/ravenports-downloader.sh | sudo /bin/bash
 ```
+This download script installs the latest ravensw(8) and sets the ravensw.conf to match the platform's release.
 
-## Quickstep 2: Extract contents
-
-To extract the contents to /raven:
-```
-sudo tar -C / -xzf ravensw-linux-bootstrap.tar.gz
-```
-
-## Quickstep 3. Fetch repository information
+## Quickstep 2. Fetch repository information
 ```
 sudo /raven/sbin/ravensw upgrade
 ```
 
-## Quickstep 4. Add /raven to sudo paths
+## Quickstep 3. Add /raven to sudo paths
 
 Edit /etc/sudoers secure_path to add /raven directories, e.g.
 ```
 Defaults   secure_path = /sbin:/bin:/usr/sbin:/usr/bin:/raven/sbin:/raven/bin
 ```
 
-## Quickstep 5. Install Ravenports metaport
+## Quickstep 4. Install Ravenports metaport
 ```
 sudo /raven/sbin/ravensw install -y ravenports-single-linux
 ```
 
-## Quickstep 6. Configure Ravenadm
+## Quickstep 5. Configure Ravenadm
 ```
 sudo /raven/bin/ravenadm configure
 ```
 The default configuration should be okay.  Just hit RETURN key.
 
-## Quickstep 7. Get latest version of ravenports
+## Quickstep 6. Get latest version of ravenports
 ```
 sudo /raven/bin/ravenadm update-ports
 ```
 
-## Quickstep 8. Try building some port
+## Quickstep 7. Try building some port
 ```
 sudo /raven/bin/ravenadm build libxml2
 ```
