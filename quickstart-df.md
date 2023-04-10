@@ -1,84 +1,40 @@
-# Quickstart guide for DragonFly testing
+# Quickstart guide for DragonFly/FreeBSD/MidnightBSD users
 
-Ravenports requires bootstrapping on each supported platform.  DragonFly only supports the x86_64 platform. 
+Ravenports requires bootstrapping on each supported platform.  
 
-## Quickstep 1.  Obtain bootstrap ravensw(8) for DragonFly
-
-A bootstrap version of ravensw(8) has been built for DragonFly 5.8 and later. It has been prepackaged along with an initial configuration file to allow for quick installation. To obtain the tarball:
-
-fetch http://www.ravenports.com/repository/ravensw-dragonfly-58-bootstrap.tar.gz
-
-Note: ravensw-dragonfly-56-bootstrap.tar.gz is currently still available for older DF 5.6 installations
-
-Note 2: ravensw(8) is functionally very similar to FreeBSD's and DPort's pkg(8).  The former has been modified with different configuration names and different defaults to avoid clashing with the standard pkg and programs with similar names (e.g. on OpenSolaris).  Also, ravensw(8) compresses with Zstandard which the stock pkg(8) does not support.
-
-## Quickstep 2. Extract contents
-
-To extract the contents to /raven:
-
-tar -xzf ravensw-dragonfly-58-bootstrap.tar.gz -C /
-
-## Quickstep 3. Determine latest available repository
-
-Point browser at http://www.ravenports.com/repository/
-
-It might show something like this:
-```
-../
-Darwin:17:i386/                                    15-Dec-2019 23:22                   -
-FreeBSD:11:amd64/                                  21-Dec-2020 14:29                   -
-FreeBSD:12:amd64/                                  28-Oct-2022 14:57                   -
-Linux:2.6.32:amd64/                                12-Nov-2022 06:27                   -
-NetBSD:9:amd64/                                    26-Oct-2021 12:01                   -
-Solaris:10:amd64/                                  30-Aug-2021 00:09                   -
-dragonfly:5.4:x86:64/                              20-Dec-2019 05:32                   -
-dragonfly:5.6:x86:64/                              14-Mar-2020 18:10                   -
-dragonfly:5.8:x86:64/                              11-Aug-2021 13:03                   -
-dragonfly:6.0:x86:64/                              13-Jun-2022 03:02                   -
-dragonfly:6.2:x86:64/                              26-Oct-2022 12:23                   -
-linux:2.6.32:x86:64/                               12-Nov-2022 06:27                   -
-raven-darwin-bootstrap.tar.gz                      15-Dec-2019 23:26             2214958
-ravensw-dragonfly-56-bootstrap.tar.gz              21-Dec-2019 22:00             3096771
-ravensw-dragonfly-58-bootstrap.tar.gz              15-Mar-2020 22:49             3146619
-ravensw-freebsd64-bootstrap.tar.gz                 11-Jul-2020 16:22             3348469
-ravensw-linux-bootstrap.tar.gz                     11-Jul-2020 17:36             3294374
-ravensw-netbsd64-bootstrap.tar.gz                  19-Oct-2021 22:21             2312244
-ravensw-sunos-bootstrap.tar.gz                     18-Jun-2020 18:57             3470613
-```
-
-Determine which set of packages is appropriate (normally the latest), and then edit the configuration file.
+## Quickstep 1.  Obtain bootstrap ravensw(8) for the platform
 
 ```
-> cat /raven/etc/ravensw.conf
-ABI = "dragonfly:5.8:x86:64"
-```
-Use your favorite editor, to change it, e.g. to
-```
-ABI = "dragonfly:6.2:x86:64"
+> su
+> fetch http://www.ravenports.com/repository/ravenports-downloader.sh -o - | /bin/sh
 ```
 
-## Quickstep 4. Fetch repository information
+This download script installs the latest ravensw(8) and sets the ravensw.conf to match the platform's release.
+
+Note 2: ravensw(8) is functionally very similar to FreeBSD's and DPort's pkg(8).  The former has been modified with different configuration names and different defaults to avoid clashing with the standard pkg and programs with similar names (e.g. on OpenSolaris).  Also, ravensw(8) compresses with Zstandard which the stock pkg(8) did not at the time.
+
+## Quickstep 2. Fetch repository information
 ```
 /raven/sbin/ravensw upgrade
 ```
 
-## Quickstep 5. Install Ravenports metaport
+## Quickstep 3. Install Ravenports metaport
 ```
 /raven/sbin/ravensw install -y ravenports-single-dragonfly
 ```
 
-## Quickstep 6. Configure Ravenadm
+## Quickstep 4. Configure Ravenadm
 ```
 /raven/bin/ravenadm configure
 ```
 The default configuration should be okay.  Just hit RETURN key.
 
-## Quickstep 7. Get latest version of ravenports
+## Quickstep 5. Get latest version of ravenports
 ```
 /raven/bin/ravenadm update-ports
 ```
 
-## Quickstep 8. Try building some port
+## Quickstep 6. Try building some port
 ```
 /raven/bin/ravenadm build libxml2
 ```
@@ -88,7 +44,7 @@ The default configuration should be okay.  Just hit RETURN key.
 
 That should result in functional Ravenports build system.
 
-## Quickset 9.  Update search paths and rc.conf directories
+## Quickset 7.  Update search paths and rc.conf directories
 
 Set ~/.profile, ~/.cshrc, etc files to add "/raven/sbin" and "/raven/bin" to the PATH environment variable.  You may also wish to remove "/usr/pkg/*" and even "/usr/local/*" paths at the same time.
 
