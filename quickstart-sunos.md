@@ -16,26 +16,12 @@ As Solaris 10u8 is very difficult to come by, for most users Ravenports is effec
 
 ## Quickstep 1.  Obtain bootstrap ravensw(8) for SunOS
 
-A static version of ravensw(8) has been built for Solaris 10u8 and later (including Illumos derivatives). It has been prepackaged along with an initial configuration file to allow for quick installation. To obtain the tarball:
 ```
-wget http://www.ravenports.com/repository/ravensw-sunos-bootstrap.tar.gz
-```
-## Quickstep 2: Extract contents
-
-To extract the contents to /raven, e.g:
-```
-tar -xzf ravensw-sunos-bootstrap.tar.gz -C /
+> su
+> /usr/sfw/bin/wget http://www.ravenports.com/repository/ravenports-downloader.sh -O - | /usr/bin/bash
 ```
 
-The following files should be installed now:
-```
-raven/sbin/ravensw
-raven/etc/ravensw/repos/01_raven.conf
-raven/etc/ravensw/keys/ravenports.key
-raven/etc/ravensw.conf
-```
-
-## Quickstep 3: Update search paths
+## Quickstep 2: Update search paths
 
 As root, edit the profile to alter path
 ```
@@ -60,13 +46,13 @@ printenv PATH
 It's important to set the path now because some installation scripts may assume raven-specific
 executables are available during install time.
 
-## Quickstep 4. Fetch repository information
+## Quickstep 3. Fetch repository information
 
 ```
 /raven/sbin/ravensw upgrade
 ```
 
-## Quickstep 5. Install a package
+## Quickstep 4. Install a package
 ```
 /raven/sbin/ravensw install -y vim-single-standard
 ```
