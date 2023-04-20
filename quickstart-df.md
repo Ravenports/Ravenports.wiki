@@ -19,8 +19,20 @@ Note 2: ravensw(8) is functionally very similar to FreeBSD's and DPort's pkg(8).
 ```
 
 ## Quickstep 3. Install Ravenports metaport
+
+For DragonFly:
 ```
 /raven/sbin/ravensw install -y ravenports-single-dragonfly
+```
+
+For FreeBSD:
+```
+/raven/sbin/ravensw install -y ravenports-single-freebsd
+```
+
+For MidnightBSD:
+```
+/raven/sbin/ravensw install -y ravenports-single-midnightbsd
 ```
 
 ## Quickstep 4. Configure Ravenadm
