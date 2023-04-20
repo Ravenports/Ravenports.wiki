@@ -27,12 +27,12 @@ For DragonFly:
 
 For FreeBSD:
 ```
-/raven/sbin/ravensw install -y ravenports-single-freebsd
+/raven/sbin/ravensw install -y ravenports-single-freebsd_amd64
 ```
 
 For MidnightBSD:
 ```
-/raven/sbin/ravensw install -y ravenports-single-midnightbsd
+/raven/sbin/ravensw install -y ravenports-single-mbsd_amd64
 ```
 
 ## Quickstep 4. Configure Ravenadm
