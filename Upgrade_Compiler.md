@@ -96,6 +96,45 @@ Obviously this package set includes updated compiler/binutils/toolchain packages
     ravenadm force ravensys-toolchain
     ```
 
+#### Second generation
+
+1. Remove toolchain
+    ```
+    ravensw remove "ravensys-toolchain-*"  (answer yes)
+    ```
+2. Install newly-built toolchain
+   ```
+   ravensw add /var/ravenports/nextgen/packages/All/ravensys-toolchain-5.0.tzst  (example)
+   ```
+3. Rename the packages directory of the new profile
+   ```
+   mv /var/ravenports/nextgen/packages /var/ravenports/nextgen/packages.1g  (example)
+   ```
+4. Recreate the packaged directory
+   ```
+   mkdir /var/ravenports/nextgen/packages  (example)
+   ```
+5. Remove SKIPCCRUN from environment
+
+   From the non-root user:
+   ```
+   vi ~/.profile
+   ```
+   Comment out the export SKIPCCRUN file and save.
+
+6. Log out and back in again
+
+   Log out, then back in as non-root user, then "su" to become root again.
+
+7. Rebuild toolchain
+    ```
+    ravenadm force ravensys-binutils
+    ravenadm force ravensys-gcc
+    ravenadm force ravensys-toolchain
+    ```
+
+
+***
 
 #### Steps to upgrade ports compiler and binutils (previous (last generation); archived)
 
