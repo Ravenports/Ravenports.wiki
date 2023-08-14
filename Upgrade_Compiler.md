@@ -1,5 +1,73 @@
 ## Steps to upgrade port compiler and binutils
 
+These instructions assume ravenadm has already been updated with the last ports compiler
+and/or binutils and that the task is to rebuild a fresh set of packages on a supported platform.
+Obviously this package set includes updated compiler/binutils/toolchain packages.
+
+### Latest procedure
+
+
+1. Update ravensource
+
+   The ravensource is required because ravensys-gcc is temporarily modified to speed up the process.
+   Also building ravenadm from source may prevent a version warning, potentially having to disable the
+   ncurses option to allow the build
+   ```
+   cd <ravensource repo location>
+   git pull
+   ```
+2. Rebuild ravenadm
+   ```
+   eval `ravenadm dev jump ravenadm`
+   ravenadm dev buildsheet . save
+   ravenadm force ravenadm
+   ```
+3. Install the latest ravenadm
+   ```
+   ravensw add --force /path/to/profile/packages/All/ravenadm-single-standard-<version>.tzst
+   ```
+4. Update conspiracy
+   ```
+   ravenadm update-ports
+   ```
+5. Modify ports compiler buildsheet
+   ```
+   eval `ravenadm dev jump ravensys-gcc`
+   vi specification
+   ```
+   add the following to the CONFIGURE_ARGS list:
+
+       --disable-bootstrap
+       --disable-cc1
+
+6. Build the latest ports compiler
+   ```
+   ravenadm dev buildsheet . save
+   ravenadm force ravensys-gcc
+   ```
+
+7. If binutils have been updated, build those as well
+   ```
+   ravenadm force ravensys-binutils
+   ```
+
+8. Package the new toolchain
+   ```
+   ravenadm force ravensys-toolchain
+   ```
+9. Make a copy of the current sysroot and toolchain just in case
+   ```
+   cd /raven/share
+   cp -a raven raven.backup
+   ```
+10. Replace the current toolchain with the updated one
+    ```
+    ravensw remove "ravensys-toolchain-*"  (answer yes)
+    ravensw add /var/ravenports/primary/packages/All/ravensys-toolchain-5.0.tzst  (example)
+    ```
+
+#### Steps to upgrade ports compiler and binutils (previous (last generation); archived)
+
 1. Upgrade binutils and/or compiler
    1. Update Scripts/Ravenports_Mk/raven.information.mk
        1. GCC[X]_POINT
@@ -47,7 +115,7 @@
 
 ***
 
-#### Steps to upgrade ports compiler and binutils (previous; archived)
+#### Steps to upgrade ports compiler and binutils (previous (2 generations ago); archived)
 
 1. Update ravenadm
    1. go to definitions and update
