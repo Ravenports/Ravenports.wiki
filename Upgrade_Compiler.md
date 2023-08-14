@@ -124,7 +124,7 @@ Obviously this package set includes updated compiler/binutils/toolchain packages
 
 6. Log out and back in again
 
-   Log out, then back in as non-root user, then "su" to become root again.
+   Log out, then back in as non-root user, then "su" to become root again.  Run "env" to verify SKIPCCRUN is no longer set in environment.
 
 7. Rebuild toolchain
     ```
