@@ -65,6 +65,37 @@ Obviously this package set includes updated compiler/binutils/toolchain packages
     ravensw remove "ravensys-toolchain-*"  (answer yes)
     ravensw add /var/ravenports/primary/packages/All/ravensys-toolchain-5.0.tzst  (example)
     ```
+11. Set SKIPCCRUN in environment
+    ```
+    vi ~/.profile         (as non-root user)
+    ```
+    * add "export SKIPCCRUN=yes" and save (:wq)
+    * "exit" to log off
+    * log back as the regular user
+    * "su" to become root
+    * "env" to confirm SKIPCCRUN is defined in the environment
+
+12. Create new profile in ravenadm and activate it
+    ```
+    ravenadm configure
+    ```
+    The purpose of this is to preserve the original packages.   Just duplicate the current profile and change the profile directory
+    the packages directory and the compiler ccache directory (if set).
+    
+    One trick is to bring up /raven/etc/ravenadm/ravenadm.ini in a text editor, copy the profile block and make the adjustments in
+    the editor.  Don't forget to activate the new profile, either with "ravenadm configure" or expertly by altering "profile_selected=" line.
+
+13. Create a new ccache directory
+
+    This should match the new profile.  You may want to copy "ccache.conf" file from the previous profile's ccache directory.
+
+14. Rebuild the toolchain with SKIPCCRUN set
+    ```
+    ravenadm force ravensys-binutils
+    ravenadm force ravensys-gcc
+    ravenadm force ravensys-toolchain
+    ```
+
 
 #### Steps to upgrade ports compiler and binutils (previous (last generation); archived)
 
