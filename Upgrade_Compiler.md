@@ -168,6 +168,26 @@ Obviously this package set includes updated compiler/binutils/toolchain packages
    ravenadm build ravensys-root:<variant>
    ```
 
+#### Final generation
+
+1. Remove toolchain
+    ```
+    ravensw remove "ravensys-toolchain-*"  (answer yes)
+    ```
+2. Install newly-built toolchain
+   ```
+   ravensw add /var/ravenports/nextgen/packages/All/ravensys-toolchain-5.0.tzst  (example)
+   ```
+3. Rename the packages directory of the new profile
+   ```
+   mv /var/ravenports/nextgen/packages /var/ravenports/nextgen/packages.3g  (example)
+   ```
+4. Recreate the packaged directory
+   ```
+   mkdir /var/ravenports/nextgen/packages  (example)
+5. Build everything
+
+
 
 
 ***
