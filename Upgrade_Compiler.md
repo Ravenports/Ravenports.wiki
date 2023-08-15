@@ -63,7 +63,7 @@ Obviously this package set includes updated compiler/binutils/toolchain packages
 10. Replace the current toolchain with the updated one
     ```
     ravensw remove "ravensys-toolchain-*"  (answer yes)
-    ravensw add /var/ravenports/primary/packages/All/ravensys-toolchain-5.0.tzst  (example)
+    ravensw add /var/ravenports/primary/packages/All/ravensys-toolchain-single-standard-5.0.tzst  (example)
     ```
 11. Set SKIPCCRUN in environment
     ```
@@ -104,7 +104,7 @@ Obviously this package set includes updated compiler/binutils/toolchain packages
     ```
 2. Install newly-built toolchain
    ```
-   ravensw add /var/ravenports/nextgen/packages/All/ravensys-toolchain-5.0.tzst  (example)
+   ravensw add /var/ravenports/nextgen/packages/All/ravensys-toolchain-single-standard-5.0.tzst  (example)
    ```
 3. Rename the packages directory of the new profile
    ```
@@ -141,29 +141,37 @@ Obviously this package set includes updated compiler/binutils/toolchain packages
     ```
 2. Install newly-built toolchain
    ```
-   ravensw add /var/ravenports/nextgen/packages/All/ravensys-toolchain-5.0.tzst  (example)
+   ravensw add /var/ravenports/nextgen/packages/All/ravensys-toolchain-single-standard-5.0.tzst  (example)
    ```
-3. Rename the packages directory of the new profile
+3. Remove system root
+   ```
+   ravenadm remove "ravensys-root-*"  (answer yes)
+   ```
+4. Install newly-built system root
+   ```
+   ravensw add /var/ravenports/nextgen/packages/All/ravensys-root-single-netbsd_amd64-3.4.tzst  (example)
+   ```
+5. Rename the packages directory of the new profile
    ```
    mv /var/ravenports/nextgen/packages /var/ravenports/nextgen/packages.2g  (example)
    ```
-4. Recreate the packaged directory
+6. Recreate the packaged directory
    ```
    mkdir /var/ravenports/nextgen/packages  (example)
    ```
-5. Remove modifications to ravensys-gcc
+7. Remove modifications to ravensys-gcc
    ```
    eval `ravenadm dev jump ravensys-gcc`
    git checkout .
    ravenadm dev buildsheet . save
    ```
-6. Rebuild toolchain
+8. Rebuild toolchain
     ```
     ravenadm force ravensys-binutils
     ravenadm force ravensys-gcc
     ravenadm force ravensys-toolchain
     ```
-7. Build ravensys-root
+9. Build ravensys-root
    ```
    ravenadm build ravensys-root:<variant>
    ```
