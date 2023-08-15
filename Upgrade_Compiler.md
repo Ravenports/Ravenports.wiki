@@ -178,19 +178,18 @@ Obviously this package set includes updated compiler/binutils/toolchain packages
    ```
    ravensw add /var/ravenports/nextgen/packages/All/ravensys-toolchain-5.0.tzst  (example)
    ```
-3. Rename the packages directory of the new profile
-   ```
-   mv /var/ravenports/nextgen/packages /var/ravenports/nextgen/packages.3g  (example)
-   ```
-4. Remove system root
+3. Remove system root
    ```
    ravenadm remove "ravensys-root-*"  (answer yes)
    ```
-5. Install newly-built system root
+4. Install newly-built system root
    ```
    ravensw add /var/ravenports/nextgen/packages/All/ravensys-root-single-netbsd_amd64-3.4.tzst  (example)
    ```
-
+5. Rename the packages directory of the new profile
+   ```
+   mv /var/ravenports/nextgen/packages /var/ravenports/nextgen/packages.3g  (example)
+   ```
 6. Recreate the packaged directory
    ```
    mkdir /var/ravenports/nextgen/packages  (example)
