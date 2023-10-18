@@ -18,7 +18,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | collectd | Predrag P. | server essentials |
 | influxdb | Predrag P. | server essentials |
 | grafana | Predrag P. | server essentials |
-| ipmitool | Predrag P. | server essentials |
 | librenms | Predrag P. | server essentials |
 | syslog-ng | Predrag P. | server essentials |
 | lsof | Predrag P. | server essentials (os-specific, REP:41) requires kernel sources for FBSD, not supported on DF|
@@ -49,7 +48,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | i2pd | Leonid B. | invisible internet (anonymizer) |
 | redeclipse | Leonid B. | game |
 | urbanterror | Leonid B. | game |
-| openjdk | Leonid B. / Antonio O. | Java! |
 | lwjgl | Leonid B. | graphics library |
 | luakit | Leonid B. | desktop |
 | audio/cmus | Leonid B. | trivial |
@@ -170,6 +168,8 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~net-snmp~ | Predrag P. | server essentials |
 | ~dwm~ | Uwe M. | desktop |
 | ~openntpd~ | Leonid B. | NTP daemon |
+| ~ipmitool~ | Predrag P. | server essentials |
+| ~openjdk~ | Leonid B. / Antonio O. | Java! |
 
 
 ## Requests that can't be accomplished (removed from wishlist)
