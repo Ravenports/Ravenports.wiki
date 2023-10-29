@@ -7,11 +7,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | exim                  | Andrey O. | mail server  (absurd # of patches)| 
 | graphics/okular  | Peeter M.  | for desktop |
 | www/chromium  | Peeter M. / Uwe. M | for desktop |
-| https://github.com/svn2github/abc | galutier d.M | ada |
-| https://github.com/svn2github/apdf | gautier d.M | ada |
-| https://github.com/svn2github/globe_3d | gautier d.M | ada |
-| https://github.com/svn2github/mathpaqs | gautier d.M | ada |
-| https://github.com/svn2github/p2ada | gautier d.M | ada |
 | bro | Predrag P. | needs ipsumdump, lbl-cf, lbl-hf|
 | apcupsd | Predrag P. | server essentials |
 | nut | Predrag P. | server essentials |
