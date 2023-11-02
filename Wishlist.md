@@ -32,29 +32,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | chinese/fcitx                | Aaron L. | Chinese input method |
 | mail/claws-mail              | Aaron L. | Lightweight mail client |
 | mail/opendkim                | Aaron L. | OpenDKIM server for mail service |
-| qtox | Leonid B. | desktop |
-| qutebrowser | Leonid B. | desktop |
-| graphics/xv | Leonid B. | trivial |
-| xpaint | Leonid B. | desktop |
-| zathura and its plugins | Leonid B. | desktop |
-| lldb | Leonid B. | debugger |
-| openiked and racoon | Leonid B. | VPN |
-| httpd | Leonid B. | OpenBSD HTTP daemon |
-| i2pd | Leonid B. | invisible internet (anonymizer) |
-| redeclipse | Leonid B. | game |
-| urbanterror | Leonid B. | game |
-| lwjgl | Leonid B. | graphics library |
-| luakit | Leonid B. | desktop |
-| audio/cmus | Leonid B. | trivial |
-| obs-studio | Leonid B. | streaming/recording software |
-| imv | Leonid B. | image viewer |
-| ghc | Leonid B. | Haskell compiler |
-| darcs | Leonid B. | distributed patch-based version control system, needs Haskell |
-| pijul | Leonid B. | distributed patch-based version control system, needs Rust |
-| daala | Leonid B. | video coding format |
-| tcc | Leonid B. | Tiny C Compiler |
-| weboob | Leonid B. | WEB Outside Of Browser |
-| wio | Leonid B. | Wayland compositor clone of Plan 9's rio |
 | ikiwiki | Aleksej L. | |
 | iced-tea | Antonio O. ||
 | mplayer | Antonio O. ||
@@ -67,6 +44,7 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | [lxde](https://wiki.lxde.org/en/Main_Page) | brenuga | Lightweight X11 Desktop Environment|
 | [gnustep](http://www.gnustep.org/) | brenuga | Gnu implementation of OpenStep / Cocoa GUI|
 | lang/pypy | Nick B | alternative python impl |
+| security/tripwire | John Marino | File and directory integrity checker |
 
 ## Ports accomplished (removed from wishlist)
 
@@ -166,6 +144,33 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~ipmitool~ | Predrag P. | server essentials |
 | ~openjdk~ | Leonid B. / Antonio O. | Java! |
 
+
+## Unfulfilled requests of Leonid B (who has moved on)
+| FPC Port / Software   | Requested by | Comment |
+| :-----                | :----        | :----   |
+| qtox | Leonid B. | desktop |
+| qutebrowser | Leonid B. | desktop |
+| graphics/xv | Leonid B. | trivial |
+| xpaint | Leonid B. | desktop |
+| zathura and its plugins | Leonid B. | desktop |
+| lldb | Leonid B. | debugger |
+| openiked and racoon | Leonid B. | VPN |
+| httpd | Leonid B. | OpenBSD HTTP daemon |
+| i2pd | Leonid B. | invisible internet (anonymizer) |
+| redeclipse | Leonid B. | game |
+| urbanterror | Leonid B. | game |
+| lwjgl | Leonid B. | graphics library |
+| luakit | Leonid B. | desktop |
+| audio/cmus | Leonid B. | trivial |
+| obs-studio | Leonid B. | streaming/recording software |
+| imv | Leonid B. | image viewer |
+| ghc | Leonid B. | Haskell compiler |
+| darcs | Leonid B. | distributed patch-based version control system, needs Haskell |
+| pijul | Leonid B. | distributed patch-based version control system, needs Rust |
+| daala | Leonid B. | video coding format |
+| tcc | Leonid B. | Tiny C Compiler |
+| weboob | Leonid B. | WEB Outside Of Browser |
+| wio | Leonid B. | Wayland compositor clone of Plan 9's rio |
 
 ## Requests that can't be accomplished (removed from wishlist)
 
