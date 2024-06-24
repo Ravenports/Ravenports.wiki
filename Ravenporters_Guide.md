@@ -8,7 +8,7 @@
 1. [Descriptions](Chapter-4)
 1. [Distinfo](Chapter-5)
 1. [Manifests](Chapter-6)
-1. [Files, Triggers and Patches](Chapter-7)
+1. [# Messages, Triggers, Patches and Files](Chapter-7)
 1. Scripts
 1. [Port Options](Chapter-9)
 1. [USES modules](Chapter-10)
