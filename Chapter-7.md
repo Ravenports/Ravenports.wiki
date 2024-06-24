@@ -116,69 +116,53 @@ messages: [
 ]
 ```
 
-#### pkg-message-[subpackage]
+#### messages-[subpackage].ucl.in
 
-To display a message when the package is installed, place the message in files/pkg-message. This capability is often useful to display additional installation steps to be taken after a pkg install or to display licensing information.  If files/pkg-message-[subpackage].in is present, it must be listed in SUB_FILES.  It is an error if both are present.
+This is the standard message file for the indicated subpackage.
+When files/messages-[subpackage].ucl.in is present, SUB_FILES must contain "messages-[subpackage].ucl".
 
-#### pkg-message-[subpackage]-[opsys]
+#### message-[subpackage]-[opsys].ucl.in
 
-This is an operating system-specific message that is appended to any existing pkg-message.  The [opsys] must be one of the supported platforms written in lowercase, e.g. files/pkg-message-single-dragonfly or files/pkg-message-server-sunos.in.  
+This file defines system-specific messages.  To avoid definition conflict, use "[opsys]" for the array's name.
+The [opsys] must be one of the supported platforms written in lowercase, e.g. files/messages-primary-dragonfly.ucl.in .
+When used, SUB_FILES must contain "messages-[subpackage]-[opsys].ucl".
 
-#### pkg-message-[subpackage]-[opsys]-[arch]
+#### messages-[subpackage]-[arch].ucl.in
 
-This is an operating and architecture specific message that is appended to any existing pkg-message definitions.  The [opsys] is subject to the same rules and above and the [arch] is one of the standard architecture definitions, e.g. files/pkg-message-complete-freebsd-i386 or files/pkg-message-client-netbsd-x86_64.in.
+This file defines architecture-specific messages.  To avoid definition conflict, use "[arch]" for the array's name.
+Example: files/messages-single-x86_64.ucl.in.
+When used, SUB_FILES must contain "messages-[subpackage]-[arch].ucl".
 
-#### pkg-message-[subpackage]-[arch]
+#### messages-[subpackage]-[opsys]-[arch].ucl.in
 
-This is an architecture-specific message that applies to all supported platforms.  The rules for [arch] are the same as above, e.g. files/pkg-message-single-i386 or files/pkg-message-complete-aarch64.in.  The message is appended to any previously defined messages. 
+This file defines system- and architecture-specific messages.  To avoid definition conflict, use "[opsys]-[arch]" for the array's name.
+Example: files/messages-tools-freebsd-x86_64.ucl.in.
+When used, SUB_FILES must contain "messages-[subpackage]-[opsys]-[arch].ucl".
 
-#### pkg-install-[subpackage]
-
-If the port needs to execute commands when the binary package is installed with **pkg add **or **pkg install**, use the pkg-install file to define them. This script will automatically be added to the package. It will be run twice by pkg, the first time as ${SH} pkg-install ${PKGNAME} PRE-INSTALL before the package is installed, and the second time as ${SH} pkg-install ${PKGNAME} POST-INSTALL after it has been installed. $2 can be tested to determine which mode the script is being run in. The PKG_PREFIX environmental variable will be set to the package installation directory.
-
-#### pkg-upgrade-[subpackage]
-
-This file defines the script to be executed when a package is upgraded.
-
-It will be run twice by pkg, the first time as ${SH} pkg-upgrade ${PKGNAME} PRE-UPGRADE before the package is upgraded, and the second time as ${SH} pkg-upgrade ${PKGNAME} POST-UPGRADE after it has been upgraded. $2 can be tested to determine which mode the script is being run in. The PKG_PREFIX environmental variable will be set to the package installation directory.
-
-#### pkg-deinstall-[subpackage]
-
-This file defines the script to be executed when a package is removed.
-
-This script will be run twice by pkg delete The first time as ${SH} pkg-deinstall ${PKGNAME} DEINSTALL before the port is de-installed and the second time as ${SH} pkg-deinstall ${PKGNAME} POST-DEINSTALL after the port has been de-installed. $2 can be tested to determine which mode the script is being run in. The PKG_PREFIX environmental variable will be set to the package installation directory.
-
-#### Other package variations:
-
-These should work as one would expect (details to be confirmd):
-
-* pkg-pre-install-[subpackage]
-* pkg-pre-upgrade-[subpackage]
-* pkg-pre-deinstall-[subpackage]
-* pkg-post-install-[subpackage]
-* pkg-post-upgrade-[subpackage]
-* pkg-post-deinstall-[subpackage]
 
 ## Making use of SUB_FILES and SUB_LIST
 
-SUB_FILES and SUB_LIST are useful for dynamic values in port files, such as the installation PREFIX in pkg-message-single.
+SUB_FILES and SUB_LIST are useful for dynamic values in port files, such as the installation PREFIX in trigger and message templates.
 
 SUB_FILES specifies a list of files to be automatically modified. Each file in the SUB_FILES list must have a corresponding _file.in_ present in FILESDIR. A modified version will be created as ${WRKDIR}/_file_. Files defined as a value of USE_RC_SUBR are automatically added to SUB_FILES.
 
 SUB_LIST is a list of VAR=VALUE pairs. For each pair, %%VAR%% will be replaced with VALUE in each file listed in SUB_FILES. Two common pairs are automatically defined: PREFIX and LOCALBASE. Any line beginning with @comment followed by a space, will be deleted from resulting files after a variable substitution.
 
-This example replaces %%ARCH%% with the system architecture in a pkg-message-single:
+This example replaces %%ARCH%% with the system architecture in a messages-single.ucl.in:
 ```
-SUB_FILES=	pkg-message-single
+SUB_FILES=	messages-single.ucl
 SUB_LIST=	ARCH=${ARCH}
 ```
-Note that for this example, pkg-message-single.in must exist in FILESDIR.
+Note that for this example, messages-single.ucl.in must exist in FILESDIR.
 
-Example of a good pkg-message-single.in:
+Example of a good messages-single.ucl.in:
 ```
+messages: {type: "install", message: <<EOF
 Now it is time to configure this package.
 Copy %%PREFIX%%/share/examples/putsy/%%ARCH%%.conf into your home directory
 as .putsy.conf and edit it.
+EOF
+}
 ```
 
 ## Patches
