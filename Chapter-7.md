@@ -1,44 +1,118 @@
 # Files and Patches
-
-This chapter describes significant files and how patches work.
-
-## Special files
-
 All files listed below are to be located in the **files** subdirectory.
 
-### pkg-message-[subpackage]
+### Triggers
+
+A subpackage may have multiple triggers, but they all have to be captured in the same file.  The file format is 
+[Universal Configuration Language (UCL)](https://github.com/vstakhov/libucl/blob/master/README.md) which is validated during the specification generation.
+
+rvn triggers are executed at the end of installation, removal, and upgrade operations.  The associated script is only executed once even if the trigger was hit multiple times, although the arguments to the script might increase with multiple hits.
+
+The scripts are triggered when files and directories matching the pattern definitions are installed or upgraded.  The trigger scripts are exclusively written in Lua.
+
+#### format
+
+The trigger files consist of one or more named objects whose elements are described below.
+
+     dir_path     An array of strings exactly matching the full path of a
+                  directory.  Each time a package creates a directory in this
+                  array, or installs a file within that directory's tree, the
+                  script is triggered.  If glob or regular expression matching
+                  of directories is desired, use the file_glob or file_regexp
+                  definitions to accomplish that.
+
+     file_path    An array of strings exactly matching the full path of a
+                  file.  Each time a package installs or upgrades a file in
+                  this array, the script is triggered.
+
+     file_glob    An array of glob patterns matching the full path of a file.
+                  Each time a package installs or upgrades a file matching a
+                  pattern in this array, the script is triggered.
+
+     file_regexp  An array of regular expressions matching the full path of a
+                  file.  Each time a package installs or upgrades a file
+                  matching a pattern in this array, the script is triggered.
+
+     cleanup      This is a string which contains an entire Lua script which
+                  is run when the package that created the trigger is removed.
+
+     trigger      This is a string that contains the entire Lua script that is
+                  run at the end of the install or upgrade operation.  Every
+                  directory or file that triggered the script is passed as an
+                  argument to the script.
+
+There must be at least least one path array defined as well as "clean" and/or "trigger" strings.
+
+#### triggers-[subpackage].ucl.in
+
+See the rvn-lua-scripts.5 man page for information about Lua scripts.
+The following variables are predefined: pkg_namebase, pkg_subpackage, pkg_variant, pkg_prefix, pkg_rootdir, and the boolean pkg_upgrade.
+In particular, pkg_prefix could be used in the cleanup/trigger component rather than relying on "%%PREFIX%% template replacements.
+The pkg_variant could be used by the script if the behavior of the trigger is affected by the variant that hosts it.  If the behavior is
+also affected by the operating system or architecture, template replacements will have to be used.
+
+example:
+
+```
+giomodules: {
+  dir_path: ["%%PREFIX%%/lib/gio/modules"]
+  cleanup: <<EOS
+os.remove("%%PREFIX%%/lib/gio/modules/giomodule.cache")
+EOS
+  trigger: <<EOS
+print("Generating GIO modules cache")
+pkg.exec({"%%PREFIX%%/bin/gio-querymodules", "%%PREFIX%%/lib/gio/modules"})
+EOS
+}
+schemas: {
+  dir_path: ["%%PREFIX%%/share/glib-2.0/schemas"]
+  cleanup: <<EOS
+os.remove("%%PREFIX%%/share/glib-2.0/schemas/gschemas.compiled")
+EOS
+  trigger: <<EOS
+print("Compiling glib schemas")
+pkg.exec({"%%PREFIX%%/bin/glib-compile-schemas", "%%PREFIX%%/share/glib-2.0/schemas"})
+EOS
+}
+```
+
+The key name for the triggers are not internally used, so they can be anything.  In the example above, the key names are "giomodules" and "schemas".
+
+### Messages
+
+#### pkg-message-[subpackage]
 
 To display a message when the package is installed, place the message in files/pkg-message. This capability is often useful to display additional installation steps to be taken after a pkg install or to display licensing information.  If files/pkg-message-[subpackage].in is present, it must be listed in SUB_FILES.  It is an error if both are present.
 
-### pkg-message-[subpackage]-[opsys]
+#### pkg-message-[subpackage]-[opsys]
 
 This is an operating system-specific message that is appended to any existing pkg-message.  The [opsys] must be one of the supported platforms written in lowercase, e.g. files/pkg-message-single-dragonfly or files/pkg-message-server-sunos.in.  
 
-### pkg-message-[subpackage]-[opsys]-[arch]
+#### pkg-message-[subpackage]-[opsys]-[arch]
 
 This is an operating and architecture specific message that is appended to any existing pkg-message definitions.  The [opsys] is subject to the same rules and above and the [arch] is one of the standard architecture definitions, e.g. files/pkg-message-complete-freebsd-i386 or files/pkg-message-client-netbsd-x86_64.in.
 
-### pkg-message-[subpackage]-[arch]
+#### pkg-message-[subpackage]-[arch]
 
 This is an architecture-specific message that applies to all supported platforms.  The rules for [arch] are the same as above, e.g. files/pkg-message-single-i386 or files/pkg-message-complete-aarch64.in.  The message is appended to any previously defined messages. 
 
-### pkg-install-[subpackage]
+#### pkg-install-[subpackage]
 
 If the port needs to execute commands when the binary package is installed with **pkg add **or **pkg install**, use the pkg-install file to define them. This script will automatically be added to the package. It will be run twice by pkg, the first time as ${SH} pkg-install ${PKGNAME} PRE-INSTALL before the package is installed, and the second time as ${SH} pkg-install ${PKGNAME} POST-INSTALL after it has been installed. $2 can be tested to determine which mode the script is being run in. The PKG_PREFIX environmental variable will be set to the package installation directory.
 
-### pkg-upgrade-[subpackage]
+#### pkg-upgrade-[subpackage]
 
 This file defines the script to be executed when a package is upgraded.
 
 It will be run twice by pkg, the first time as ${SH} pkg-upgrade ${PKGNAME} PRE-UPGRADE before the package is upgraded, and the second time as ${SH} pkg-upgrade ${PKGNAME} POST-UPGRADE after it has been upgraded. $2 can be tested to determine which mode the script is being run in. The PKG_PREFIX environmental variable will be set to the package installation directory.
 
-### pkg-deinstall-[subpackage]
+#### pkg-deinstall-[subpackage]
 
 This file defines the script to be executed when a package is removed.
 
 This script will be run twice by pkg delete The first time as ${SH} pkg-deinstall ${PKGNAME} DEINSTALL before the port is de-installed and the second time as ${SH} pkg-deinstall ${PKGNAME} POST-DEINSTALL after the port has been de-installed. $2 can be tested to determine which mode the script is being run in. The PKG_PREFIX environmental variable will be set to the package installation directory.
 
-### Other package variations:
+#### Other package variations:
 
 These should work as one would expect (details to be confirmd):
 
