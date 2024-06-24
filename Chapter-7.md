@@ -77,8 +77,44 @@ EOS
 ```
 
 The key name for the triggers are not internally used, so they can be anything.  In the example above, the key names are "giomodules" and "schemas".
+When files/triggers-[subpackage].ucl.in file is present, SUB_FILES must contain "triggers-[subpackage].ucl"
 
 ### Messages
+
+With the replacement of the ravenadm administration tool with rvn, the message format has changed.  The normal practice is to keep all the messages in a single file, but should some messages be operating system or architecture specific, they can be defined in separate files.
+
+The messages are UCL objects contained within named array with the following components:
+
+    type          There are 3 message types: "install", "remove" and "upgrade".
+                  This required definition is a string that must be one of these 3 values.
+                  The associated message is displayed during package installation,
+                  package removal, or package upgrade depending on the type definiton.
+
+    message       This required string is the message to display.
+
+    min_version   This string definition is optional, and only applies to the "upgrade"
+                  type.  It displays the message when the currently installed package
+                  is the defined version or higher.
+
+    max_version   This string definition is optional, and only applies to the "upgrade"
+                  type.  It displays the message when the currently installed package
+                  is at the defined version or lower.
+
+There may be multiple messages, so they are contained in a named array.  The name does
+not matter.  By convention, the key is "messages" but the only requirement is that it
+be unique considering messages defined by Mk modules in the framework.
+
+Example:
+```
+messages: [
+  {message: "This package is being removed", type: "remove"}
+  {message: "This package is being installed", type: "install"}
+  {message: "This package is being upgraded", type: "upgrade"}
+  {message: "Upgrading from lower than 1.0", type: "upgrade", max_version: "1.0"}
+  {message: "Upgrading from higher than 1.0", type: "upgrade", min_version: "1.0"},
+  {message: "Upgrading from >= 1.0 <= 3.0", type: "upgrade", max_version: "3.0", min_version: "1.0"}
+]
+```
 
 #### pkg-message-[subpackage]
 
