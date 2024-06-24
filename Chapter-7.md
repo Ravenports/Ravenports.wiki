@@ -43,7 +43,7 @@ The trigger files consist of one or more named objects whose elements are descri
 
 There must be at least least one path array defined as well as "clean" and/or "trigger" strings.
 
-#### triggers-[subpackage].ucl.in
+#### triggers-[subpackage].ucl & triggers-[subpackage].ucl.in
 
 See the rvn-lua-scripts.5 man page for information about Lua scripts.
 The following variables are predefined: pkg_namebase, pkg_subpackage, pkg_variant, pkg_prefix, pkg_rootdir, and the boolean pkg_upgrade.
@@ -116,28 +116,28 @@ messages: [
 ]
 ```
 
-#### messages-[subpackage].ucl.in
+#### messages-[subpackage].ucl & messages-[subpackage].ucl.in
 
 This is the standard message file for the indicated subpackage.
 When files/messages-[subpackage].ucl.in is present, SUB_FILES must contain "messages-[subpackage].ucl".
 
-#### message-[subpackage]-[opsys].ucl.in
+#### message-[subpackage]-[opsys].ucl & message-[subpackage]-[opsys].ucl.in
 
 This file defines system-specific messages.  To avoid definition conflict, use "[opsys]" for the array's name.
 The [opsys] must be one of the supported platforms written in lowercase, e.g. files/messages-primary-dragonfly.ucl.in .
-When used, SUB_FILES must contain "messages-[subpackage]-[opsys].ucl".
+When the template version is used, SUB_FILES must contain "messages-[subpackage]-[opsys].ucl".
 
-#### messages-[subpackage]-[arch].ucl.in
+#### messages-[subpackage]-[arch].ucl & messages-[subpackage]-[arch].ucl.in
 
 This file defines architecture-specific messages.  To avoid definition conflict, use "[arch]" for the array's name.
 Example: files/messages-single-x86_64.ucl.in.
-When used, SUB_FILES must contain "messages-[subpackage]-[arch].ucl".
+When the template version used, SUB_FILES must contain "messages-[subpackage]-[arch].ucl".
 
-#### messages-[subpackage]-[opsys]-[arch].ucl.in
+#### messages-[subpackage]-[opsys]-[arch].ucl & messages-[subpackage]-[opsys]-[arch].ucl.in
 
 This file defines system- and architecture-specific messages.  To avoid definition conflict, use "[opsys]-[arch]" for the array's name.
 Example: files/messages-tools-freebsd-x86_64.ucl.in.
-When used, SUB_FILES must contain "messages-[subpackage]-[opsys]-[arch].ucl".
+When the template version is used, SUB_FILES must contain "messages-[subpackage]-[opsys]-[arch].ucl".
 
 
 ## Making use of SUB_FILES and SUB_LIST
