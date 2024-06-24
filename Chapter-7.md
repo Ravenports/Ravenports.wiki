@@ -157,12 +157,12 @@ Note that for this example, messages-single.ucl.in must exist in FILESDIR.
 
 Example of a good messages-single.ucl.in:
 ```
-messages: {type: "install", message: <<EOF
+messages: [{type: "install", message: <<EOF
 Now it is time to configure this package.
 Copy %%PREFIX%%/share/examples/putsy/%%ARCH%%.conf into your home directory
 as .putsy.conf and edit it.
 EOF
-}
+}]
 ```
 
 ## Patches
