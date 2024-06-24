@@ -64,3 +64,60 @@ The complete Lua API is available with the exception of the following changes:
     os.execute()  has been disabled.
     os.exit()     has been disabled.
 
+## Definitions
+
+This section describes how to define scripts per subpackage.
+
+### Format
+
+A subpackage may have multiple scripts, but they all have to be captured in the same file.  The file format is 
+[Universal Configuration Language (UCL)](https://github.com/vstakhov/libucl/blob/master/README.md) which is validated during the specification generation.
+
+The script files consist of exactly one named objects whose elements are named arrays of objects.
+Those names are restricted to the 8 script times above.
+Each object inside the array have two required elements:
+
+    args     String with arguments to pass to script.
+             The arguments separated by a single space.
+    code     String containing the entire script.
+
+The arguments are not escaped or quoted, so it's not possible to define an argument that contains
+a space.  One possible workaround is replace the space with a dummy character (e.g. '@') and
+have the script replace the dummy character with a space during execution.
+
+Example:
+```
+scripts: {
+   pre-install: [{code: "exit 1", args: ""}]
+   post-install: [{
+      args: "A B"
+      code: "echo \$1 \$2"
+   }]
+   post-install-lua: [
+    {
+       args: ''
+       code: 'print("this is post install1")'
+    }
+    {
+       args: ''
+       code: 'print("this is post install2")'
+    }
+    {
+       args: 'b.sample'
+       code: <<EOS
+  sample_file = pkg.prefixed_path(arg[1])
+  if arg[2] == nil then
+    target_file = string.gsub(sample_file,'.sample', "")
+  else
+    target_file = pkg.prefixed_path(arg[2])
+  end
+  if not pkg.stat(target_file) then
+    pkg.copy(sample_file, target_file)
+  end
+EOS
+    }
+  ]
+}
+```
+
+The first level object name can be anything, but "scripts" is the convention.
