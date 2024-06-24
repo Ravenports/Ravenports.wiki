@@ -1,4 +1,4 @@
-# Files, Triggers and Patches
+# Messages, Triggers, Patches and Files
 All files listed below are to be located in the **files** subdirectory.
 
 ### Triggers
