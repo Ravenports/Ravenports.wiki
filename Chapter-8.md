@@ -124,25 +124,25 @@ The first level object name can be anything, but "scripts" is the convention.
 
 ### Files
 
-#### scripts-[subpackage].ucl.in
+#### scripts-[subpackage].ucl & scripts-[subpackage].ucl.in
 
 This is the standard script file for the indicated subpackage.
-When files/scripts-[subpackage].ucl.in is present, SUB_FILES must contain "scripts-[subpackage].ucl".
+When files/scripts-[subpackage].ucl.in template file is present, SUB_FILES must contain "scripts-[subpackage].ucl".
 
-#### scripts-[subpackage]-[opsys].ucl.in
+#### scripts-[subpackage]-[opsys].ucl & scripts-[subpackage]-[opsys].ucl.in
 
 This file defines system-specific scripts.  To avoid definition conflict, use "[opsys]" for the object's name.
 The [opsys] must be one of the supported platforms written in lowercase, e.g. files/scripts-primary-dragonfly.ucl.in .
-When used, SUB_FILES must contain "scripts-[subpackage]-[opsys].ucl".
+When the template version is used, SUB_FILES must contain "scripts-[subpackage]-[opsys].ucl".
 
-#### scripts-[subpackage]-[arch].ucl.in
+#### scripts-[subpackage]-[arch].ucl & scripts-[subpackage]-[arch].ucl.in
 
 This file defines architecture-specific scripts.  To avoid definition conflict, use "[arch]" for the object's name.
 Example: files/scripts-single-x86_64.ucl.in.
-When used, SUB_FILES must contain "scripts-[subpackage]-[arch].ucl".
+When the template version is used, SUB_FILES must contain "scripts-[subpackage]-[arch].ucl".
 
-#### scripts-[subpackage]-[opsys]-[arch].ucl.in
+#### scripts-[subpackage]-[opsys]-[arch].ucl & scripts-[subpackage]-[opsys]-[arch].ucl.in
 
 This file defines system- and architecture-specific scripts.  To avoid definition conflict, use "[opsys]-[arch]" for the object's name.
 Example: files/scripts-tools-freebsd-x86_64.ucl.in.
-When used, SUB_FILES must contain "scripts-[subpackage]-[opsys]-[arch].ucl".
+When the template version is used, SUB_FILES must contain "scripts-[subpackage]-[opsys]-[arch].ucl".
