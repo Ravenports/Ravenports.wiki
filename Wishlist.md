@@ -5,7 +5,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | FPC Port / Software   | Requested by | Comment | Grabbed |
 | :-----                | :----        | :----   | :----   |
 | exim                  | Andrey O. | mail server  (absurd # of patches)| 
-| graphics/okular  | Peeter M.  | for desktop |
 | www/chromium  | Peeter M. / Uwe. M | for desktop |
 | bro | Predrag P. | needs ipsumdump, lbl-cf, lbl-hf|
 | apcupsd | Predrag P. | server essentials |
@@ -42,7 +41,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | zotero | kerma | citation management software|
 | ap24-py27-mod_wsgi | kerma | Python WSGI adapter module for Apache|
 | [lxde](https://wiki.lxde.org/en/Main_Page) | brenuga | Lightweight X11 Desktop Environment|
-| [gnustep](http://www.gnustep.org/) | brenuga | Gnu implementation of OpenStep / Cocoa GUI|
 | lang/pypy | Nick B | alternative python impl |
 | security/tripwire | John Marino | File and directory integrity checker |
 
@@ -143,6 +141,8 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~openntpd~ | Leonid B. | NTP daemon |
 | ~ipmitool~ | Predrag P. | server essentials |
 | ~openjdk~ | Leonid B. / Antonio O. | Java! |
+| ~gnustep~ | brenuga | Gnu implementation of OpenStep / Cocoa GUI|
+| ~graphics/okular~ | Peeter M.  | for desktop |
 
 
 ## Unfulfilled requests of Leonid B (who has moved on)
