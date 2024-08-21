@@ -917,6 +917,21 @@ The C_USES array appends USES for the given operating system.
 C_USES[sunos]=          cclibs
 ```
 
+## Miscellaneous
+
+### Monster ports
+
+There is a class of port that is skipped by default - a monster port that consumes so much memory and disk space
+that it would not be desirable to build any other port concurrently.  If KAIJU is set, the build is skipped unless the
+profile is set to 1 builder and not to use tmpfs.
+
+In practical terms, the Kaiju ports need their own profile and the ports would be built individually.
+At the time of this writing, there is only one such port: Chromium.
+
+```
+KAIJU=          yes
+```
+
 ## Test phase variables
 
 ### TEST_TARGET
