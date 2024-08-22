@@ -891,19 +891,19 @@ In rare cases, a port will have additional dependencies for certain operating sy
 
 The B_DEPS array appends BUILD_DEPENDS for the given operating system.
 ```
-B_DEPS[linux]=          libbsd
+B_DEPS[netbsd]=          libmd:dev:std
 ```
 #### BR_DEPS[opsys]
 
 The BR_DEPS array appends BUILDRUN_DEPENDS for the given operating system.
 ```
-BR_DEPS[linux]=         libbsd
+BR_DEPS[linux]=         nspr:primary:std
 ```
 #### R_DEPS[opsys]
 
 The R_DEPS array appends RUN_DEPENDS for the given operating system.
 ```
-R_DEPS[freebsd]=        bash
+R_DEPS[freebsd]=        bsdisks:primary:std
 ```
 
 ### Required modules defined as a function of the operating system
@@ -914,7 +914,7 @@ In rare cases, a port will have require unique modules for certain operating sys
 
 The C_USES array appends USES for the given operating system.
 ```
-C_USES[sunos]=          cclibs
+C_USES[freebsd]=        gold
 ```
 
 ## Miscellaneous
