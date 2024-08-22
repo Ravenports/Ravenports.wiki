@@ -855,8 +855,8 @@ Many ports depend on other ports and, consequently, the package products may dep
 
 This variable specifies packages the port requires to be installed in order to build.  The format is simple a list of the full origin of the port, for example:
 ```
-BUILD_DEPENDS=          zlib:static:standard
-                        xz:single:static
+BUILD_DEPENDS=          zlib:primary:std
+                        xz:primary:std
 ```
 This line causes these ports to produce packages _before_ the current port builds.  In fact, the result packages are installed during the "dependencies" phase which is the earliest phase of the build cycle.
 
@@ -864,8 +864,8 @@ This line causes these ports to produce packages _before_ the current port build
 
 This variable specifies packages that the port needs both for building and for executing.  Unlike BUILD_DEPENDS, the packages from all lists ports will be added to the port package's manifest.  Being listed on the manifest causes the **pkg(8)** binary package manager to install the requisite packages first when requested to install the port's package.  Example:
 ```
-BUILDRUN_DEPENDS_ON=         lzo:shared:standard
-                             lz4:shared:standard
+BUILDRUN_DEPENDS_ON=         lzo:primary:std
+                             lz4:primary:std
 ```
 Note that these will be added to only a single package manifest.  Subpackages with the names of "complete", "docs", or "examples" will be ignored.  The first subpackage listed that doesn't have one of those names will be considered the main package, and its that package's manifest that is affected.
 
@@ -873,15 +873,16 @@ Note that these will be added to only a single package manifest.  Subpackages wi
 
 This variable specifies packages that the port requires to properly run, but is not required for building in any way.  It affects the manifest of the main package in the same way that occurs for the BUILDRUN_DEPENDS variable.
 ```
-RUN_DEPENDS=                m4:primary:standard
+RUN_DEPENDS=                m4:primary:std
 ```
 
 ### EXRUN
 
-This variable specifies "extra" run dependencies for non-main packages as a list.  It is an array variable that requires subpackage names as indexes.  Without this variable, only one subpackage would feature feature dependencies on its manifest.
+This variable specifies "extra" run dependencies for non-main packages as a list.  It is an array variable that requires subpackage names as indexes.  Without this variable, only one subpackage would feature feature dependencies on its manifest.  If only a subpackage is given, then it is assumed one subpackage depends on another.
 
 ```
-EXRUN[asprintf]=            gcc6:libstdcxx:standard
+EXRUN[cdb]=                 tinycdb:primary:std
+EXRUN[tools]=               primary
 ```
 ### Dependencies defined as a function of the operating system
 
