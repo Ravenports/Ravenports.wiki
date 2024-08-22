@@ -457,8 +457,13 @@ Requirements: optional
 
 ### DISTNAME
 
-The ${WRKSRC} directory appears under the ${WRKDIR} directory.  The ${WRKSRC} directory holds the contents of the unpacked distribution file.  By definition, WRKSRC is defined as ${WRKDIR}/${DISTNAME}.  By default, DISTNAME is ${NAMEBASE}-${VERSION}.  After extraction, the value of ${WRKSRC} must match where the extract files are actually located.
-Related, DISTNAME also influences the single distribution file defaults of GitHub.  The effect of DISTNAME on ${WRKSRC} will be negated if EXTRACT_DIRTY list contains "1".
+The ${WRKSRC} directory appears under the ${WRKDIR} directory.  The ${WRKSRC} directory holds the contents of the unpacked distribution file.  By definition, WRKSRC is defined as ${WRKDIR}/${DISTNAME}.
+By default, DISTNAME is ${NAMEBASE}-${VERSION}.
+
+After extraction, the value of $ {WRKSRC} must match where the extract files are actually located.
+Related, DISTNAME also influences the single distribution file defaults of GitHub.
+The effect of DISTNAME on ${WRKSRC} will be negated if EXTRACT_DIRTY list contains "1".
+
 ```
 DISTNAME=               QProg
 ```
