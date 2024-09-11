@@ -119,7 +119,9 @@ Include Common Platform Enumeration (CPE) information in package manifest as a C
 
 ## desktop-utils
 
-TBW
+Arguments: [none]
+
+This module creates a BUILDRUN dependency on the desktop-file-utils package.
 
 ## destdirfix
 
@@ -282,10 +284,6 @@ This module defines a dependency on iconv library and tool.
     ICONV_LIBRARY        : set to ${LOCALBASE}/lib/libiconv.so
 
 These variables were designed as if there were an alternative iconv location (e.g on the base system) but on Ravenports, this module is the only source for libiconv.
-
-## imake
-
-to be written
 
 ## intltoolfix
 
@@ -494,7 +492,15 @@ This module adds a dependency on the png package.  The given argument determines
 
 ## python
 
-TBW
+Arguments: [none], (v11|v12), wheel, sutools, build
+
+This module creates a dependency on the Python programming language.
+
+The "v11" and "v12" arguments specify whether Python 3.11 or 3.12 should be used, respectively, with "v12" being the default if not specified.
+
+The "wheel" argument adds a build dependency on **python-pip:single:v11** or **python-pip:single:v12**, depending on the specified Python version. Same goes with "sutools" argument, for **python-setuptools:single**.
+
+Specifying the "build" argument will make Python a build-only dependency.
 
 ## readline
 
@@ -504,11 +510,20 @@ This module creates a BUILD/RUN dependency on the readline library.
 
 ## ruby
 
-tbw
+Arguments: [none], (v31|v32|v33), build
+
+This module creates a dependency on the Ruby programming language.
+
+The "v31", "v32", and "v33" arguments specify whether Ruby 3.1, 3.2, or 3.3 should be used, respectively, with "v32" being the default if not specified.
+
+Specifying the "build" argument will make Ruby a build-only dependency.
+
 
 ## schemas
 
-tbw
+Arguments: [none]
+
+This module creates a RUN dependency on the glib package, used when the package installs GSettings schemas.
 
 ## scons
 
@@ -573,11 +588,24 @@ This module sets a BUILD/RUN dependency SQLite version 3.
 
 ## ssl
 
-TBW
+Arguments: [none], build, run, buildrun
+
+This module creates a dependency on the SSL library specified by an argument, with the user-preferred SSL library or else "libressl" being the default if not specified.
+
+The "build", "run", and "buildrun" arguments determine the dependency type.
+
 
 ## tcl
 
-TBW
+Arguments: [none], (8.5|8.6), tk, build, run
+
+This module creates a dependency on the Tcl programming language.
+
+The "8.5" and "8.6" arguments specify whether Tcl 8.5 or 8.6 should be used, respectively, with "8.6" being the default if not specified.
+
+The "tk" argument adds a dependency on the Tk toolkit.
+
+The "build" and "run" arguments determine the dependency type.
 
 ## terminfo
 
