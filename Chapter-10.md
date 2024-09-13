@@ -55,6 +55,18 @@ No given argument implies: build
 
 This module defines a dependency on the bison parser generator.  By befault, it's a build only dependency, but a runtime dependency can be defined in addition using the "buildrun" argument or instead by using the "run" argument.  The "build" argument is redundant to no arguments.
 
+## bz2
+
+Arguments: [none], build
+
+This module creates a BUILDRUN dependency on the bzip2 package. Specifying the "build" argument will make bzip2 a build-only dependency.
+
+## cargo
+
+Arguments: [none]
+
+This module creates a BUILD dependency on the Rust programming language, which provides access to the Cargo package manager.
+
 ## c++
 
 Arguments: subpackage list (at least one required)
@@ -72,6 +84,12 @@ This module will add a runtime dependency on the GCC subpackage containing misce
 Arguments: [none]
 
 Prevents the port from installing charset.alias. This must be installed only by **libiconv:single:standard** package. CHARSETFIX_MAKEFILEIN can be set to a path relative to WRKSRC if charset.alias is not installed by ${WRKSRC}/Makefile.in.
+
+## clang
+
+Arguments: [none]
+
+This module adds a BUILD dependency on the clang package.
 
 ## cmake
 
@@ -117,6 +135,18 @@ Include Common Platform Enumeration (CPE) information in package manifest as a C
 > 
 > 3. The entire CPE string can be defined with CPE_STR which overrides all other settings.
 
+## cran
+
+Arguments: [none]
+
+This module adds a BUILD/RUN dependency on the cran package, a BUILD dependency on the icu package, and a RUN dependency on the R programming language.
+
+## curl
+
+Arguments: [none], build
+
+This module creates a BUILDRUN dependency on the curl package. Specifying the "build" argument will make curl a build-only dependency.
+
 ## desktop-utils
 
 Arguments: [none]
@@ -155,6 +185,12 @@ Arguments: [none], build
 
 This module defines a dependency on the backtrace library, libexecinfo.  By befault, it's a BUILD/RUN dependency but the runtime dependency can be excluded by setting the "build" argument.
 
+## expat
+
+Arguments: [none], build
+
+This module creates a BUILDRUN dependency on the expat package. Specifying the "build" argument will make expat a build-only dependency.
+
 ## fbsd10fix
 
 Arguments: [none]
@@ -171,6 +207,12 @@ This module automatically loads the default version of the Firebird SQL server a
 **READONLY VARIABLES DEFINED**
 
     FIREBIRD_VER : Returns the release version of the selected FireBSD server/client
+
+## fontconfig
+
+Arguments: [none], build
+
+This module creates a BUILDRUN dependency on the fontconfig package. Specifying the "build" argument will make fontconfig a build-only dependency.
 
 ## fonts
 
@@ -227,19 +269,32 @@ Arguments: subpackage list (at least one required)
 
 This module will add a runtime dependency on the GCC subpackage containing the Fortran runtime libraries (libgfortran, libgomp, libquadmath) on the subpackage indicated by the arguments list.  This subpackage automatically pulls in the GCC libs subpackage, so explicitly adding the "cclibs" module is redundant (and discouraged).
 
-## gettext-runtime
+## freetype
 
-Arguments: [none], (buildrun or build or run), asprint  
+Arguments: [none], build
+
+This module creates a BUILDRUN dependency on the freetype package. Specifying the "build" argument will make freetype a build-only dependency.
+
+## gem
+
+Arguments: [none], (v31|v32|v33)
+
+This module creates a dependency on RubyGems.
+
+The "v31", "v32", and "v33" arguments specify what version of Ruby to use, whether Ruby 3.1, 3.2, or 3.3 should be used, respectively, with "v32" being the default if not specified.
+
+## gettext
+
+Arguments: [none], (buildrun or build or run), asprintf
 No given argument implies: buildrun
 
-The module sets a dependency on the **gettext:runtime:standard** package, primarily so the intl library can be used.  The build, buildrun, and run arguments set BUILD_DEPENDS, BUILDRUN_DEPENDS, and RUN_DEPENDS respectively.  The asprintf argument adds the gettext:asprintf:standard package the same way.  The asprintf library implies a dependency on the gcc c++ libraries.
+The module sets a dependency on the **gettext:runtime:standard** package, primarily so the intl library can be used.  The build, buildrun, and run arguments set BUILD_DEPENDS, BUILDRUN_DEPENDS, and RUN_DEPENDS respectively.  The asprintf argument adds the gettext:asprintf:standard package the same way.  The asprintf library implies a dependency on the gcc c++ libraries. This also sets a dependency on the **gettext:tools:standard** package, primarily to provide access to gettext tools such as msgfmt.
 
-## gettext-tools
+## gif
 
-Arguments: [none], (build or buildrun or run)  
-No given argument implies: build
+Arguments: [none], build
 
-The module sets a dependency on the **gettext:tools:standard** package, primarily to provide access to gettext tools such as msgfmt.
+This module creates a BUILDRUN dependency on the giflib package. Specifying the "build" argument will make giflib a build-only dependency.
 
 ## gmake  
 
@@ -264,6 +319,12 @@ Arguments: [none], (build or run or buildrun)
 No argument implies: build
 
 This module defines a dependency on the gprbuild software build tool.  The type of dependency can be defined by arguments, although it is a build dependency by default to match the overwhelming use case.
+
+## gtk-doc
+
+Arguments: [none]
+
+This module creates a BUILD dependency on the gtkdoc package.
 
 ## iconv
 
@@ -322,6 +383,18 @@ This module defines a dependency on some version of the Lua language.  The argum
     LUA_MODSHAREDIR : path to Lua module share directory
     LUA_LIBDIR      : path to Lua libraries (standard LOCALBASE location)
 
+## lz4
+
+Arguments: [none], build
+
+This module creates a BUILDRUN dependency on the lz4 package. Specifying the "build" argument will make lz4 a build-only dependency.
+
+## lzo
+
+Arguments: [none], build
+
+This module creates a BUILDRUN dependency on the lzo package. Specifying the "build" argument will make lzo a build-only dependency.
+
 ## makeinfo
 
 Arguments: [none]
@@ -344,6 +417,18 @@ This module creates a build dependency on the meson build system, which in turn 
 
     MESON_ARGS      : Arguments list passed to meson (format: -Denable_foo=true)
     MESON_BUILD_DIR : Path to the build directory (default: ${WRKSRC}/_build)
+
+## mime-info
+
+Arguments: [none]
+
+This module adds a RUN dependency on the shared-mime-info package, used when there are .desktop files with the MimeType key.
+
+## mold
+
+Arguments: [none]
+
+This module adds a BUILD dependency on the mold package.
 
 ## mysql
 
@@ -387,6 +472,18 @@ Arguments: [none]
 
 This module creates a build dependency on the ninja build system.
 The cmake module must be specified whenever the ninja module is specified.
+
+## pcre
+
+Arguments: [none], build
+
+This module creates a BUILDRUN dependency on the pcre package. Specifying the "build" argument will make pcre a build-only dependency.
+
+## pcre2
+
+Arguments: [none], build
+
+This module creates a BUILDRUN dependency on the pcre2 package. Specifying the "build" argument will make pcre2 a build-only dependency.
 
 ## perl
 
@@ -616,11 +713,29 @@ This module causes the "@terminfo" keyword to be added the packing manifest of t
 USES=                   gmake terminfo:single
 ```
 
+## tiff
+
+Arguments: [none], build
+
+This module creates a BUILDRUN dependency on the tiff package. Specifying the "build" argument will make tiff a build-only dependency.
+
+## xz
+
+Arguments: [none], build
+
+This module creates a BUILDRUN dependency on the xz package. Specifying the "build" argument will make xz a build-only dependency.
+
 ## zlib
 
 Arguments: [none]
 
-This module adds a BUILDRUN dependency on the zlib package.
+This module creates a BUILDRUN dependency on the zlib package.
+
+## zstd
+
+Arguments: [none], build
+
+This module creates a BUILDRUN dependency on the zstd package. Specifying the "build" argument will make zstd a build-only dependency.
 
 | Previous Chapter: [Port Options](../wiki/Chapter-9) | [home](Ravenporters_Guide) | Next Chapter: [Special considerations](../wiki/Chapter-11)  |
 | ----- |:-----:| -----:|
