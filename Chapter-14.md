@@ -67,17 +67,17 @@ drwxr-xr-x  2 root    wheel  512 Sep 28 08:33 manifests
 
 # Step 4: Try to define subpackages now
 
-Any given port can have between one and an unlimited number of subpackages.  Ports with more than one subpackage can have a metapackage created automatically by naming the first subpackage as "complete".  So examples for the current conventions for subpackage selection are:
+Any given port can have between one and an unlimited number of subpackages.  Ports with more than one subpackage can have a metapackage created automatically by naming the first subpackage as "set".  So examples for the current conventions for subpackage selection are:
 
     single
-    complete primary docs
-    complete primary examples docs
-    complete primary manpages
-    complete server client
-    complete static shared
+    set primary docs
+    set primary examples docs
+    set primary manpages
+    set server client
+    set static shared
     single common
 
-If the first subpackage is called "complete", a run dependency on all following subpackages will automatically be created. It is not necessary to provide descriptions or manifests for "complete" subpackages.  These are also taken care of automatically.
+If the first subpackage is called "set", a run dependency on all following subpackages will automatically be created. It is not necessary to provide descriptions or manifests for "set" subpackages.  These are also taken care of automatically.
 
 If the subpackage "docs" is defined, the manifest and descriptions are taken care of if they are not present.  All files in the ${LOCALBASE}/share/doc/${namebase} subdirectory of the stage directory will be automatically added to docs manifest, but only if no manifests/plist.doc* files exist.
 
@@ -89,14 +89,14 @@ It's not always possible to know if a port will have documentation and examples 
 
 (If you haven't been able to finalize your subpackage definition yet, you can skip to Step 7 and come back to this step afterwards.)
 
-The full name for a description file uses the format, "desc.[subpackage].[variant]", e.g. "desc.single.standard".  However, if the last component is omitted, the same description file will be used for all variants.  If both files are present, the former takes precedence for the given variant.
+The full name for a description file uses the format, "desc.[subpackage].[variant]", e.g. "desc.single.std".  However, if the last component is omitted, the same description file will be used for all variants.  If both files are present, the former takes precedence for the given variant.
 
-For example, say a port has two variants, "standard" and "loaded".  Two files are present in the descriptions directory:
+For example, say a port has two variants, "std" and "loaded".  Two files are present in the descriptions directory:
 ```
 desc.single.loaded
 desc.single
 ```
-The "standard" variant will use "desc.single" file and the "loaded" variant will use the "desc.single.loaded" file.
+The "std" variant will use "desc.single" file and the "loaded" variant will use the "desc.single.loaded" file.
 
 A quick way to create this file is just copy and edit a freebsd version, e.g.
 ```
@@ -135,8 +135,8 @@ The default template starts the specification file like this:
 NAMEBASE=               ...
 VERSION=                ${PORTVERSION}
 KEYWORDS=               ...
-VARIANTS=               standard
-SDESC[standard]=        ...
+VARIANTS=               std
+SDESC[std]=             ...
 HOMEPAGE=               none
 CONTACT=                Jay_Leno[jay@aarp.org]
 
@@ -144,7 +144,7 @@ DOWNLOAD_GROUPS=        main
 SITES[main]=            http://www.example.com/
 DISTFILE[1]=            x-${PORTVERSION}.tar.gz:main
 
-SPKGS[standard]=        single
+SPKGS[std]=             single
 
 OPTIONS_AVAILABLE=      none
 OPTIONS_STANDARD=       none
@@ -160,8 +160,8 @@ DEF[PORTVERSION]=       0.26.0
 NAMEBASE=               libgit2
 VERSION=                ${PORTVERSION}
 KEYWORDS=               devel
-VARIANTS=               standard
-SDESC[standard]=        Library providing Git core methods
+VARIANTS=               std
+SDESC[std]=             Library providing Git core methods
 HOMEPAGE=               https://libgit2.github.com/
 CONTACT=                John_Marino[draco@marino.st]
 
@@ -169,7 +169,7 @@ DOWNLOAD_GROUPS=        main
 SITES[main]=            GITHUB/libgit2:libgit2:v${PORTVERSION}
 DISTFILE[1]=            generated:main
 
-SPKGS[standard]=        single
+SPKGS[std]=             single
 
 OPTIONS_AVAILABLE=      none
 OPTIONS_STANDARD=       none
@@ -189,8 +189,8 @@ DEF[SOMAJOR]=           ${SOVERSION:R:E}
 NAMEBASE=               libgit2
 VERSION=                ${PORTVERSION}
 KEYWORDS=               devel
-VARIANTS=               standard
-SDESC[standard]=        Library providing Git core methods
+VARIANTS=               std
+SDESC[std]=             Library providing Git core methods
 HOMEPAGE=               https://libgit2.github.com/
 CONTACT=                John_Marino[draco@marino.st]
 
@@ -198,7 +198,7 @@ DOWNLOAD_GROUPS=        main
 SITES[main]=            GITHUB/libgit2:libgit2:v${PORTVERSION}
 DISTFILE[1]=            generated:main
 
-SPKGS[standard]=        single
+SPKGS[std]=             single
 
 OPTIONS_AVAILABLE=      none
 OPTIONS_STANDARD=       none
@@ -210,8 +210,8 @@ LICENSE_SCHEME=         solo
 
 FPC_EQUIVALENT=         devel/libgit2
 
-BUILDRUN_DEPENDS=       libssh2:single:standard
-                        curl:primary:standard
+BUILDRUN_DEPENDS=       libssh2:single:std
+                        curl:primary:std
 
 USES=                   cmake pkgconfig python:build ssl zlib
 CMAKE_ARGS=             -DUSE_SSH=ON
@@ -275,7 +275,7 @@ Let's test the port:
 If it fails to build, check the log:
 
 ```
-vi  /mech/var/ravenports/primary/logs/logs/libgit2___standard.log
+vi  /mech/var/ravenports/primary/logs/logs/libgit2___std.log
 ```
 
 In this case, it did fail to build due to manifest file errors (I forgot to update the %% variables and change libdata/pkgconfig to lib/pkgconfig and one header is different from FreeBSD's version):
@@ -324,7 +324,7 @@ I recheck the log anyway:
 ### WARNING ###  /raven/lib/libgit2.so.0.26.0 is not stripped.  See Ravenporter's guid
 e.
 ### WARNING ###  /raven/lib/libgit2.so.26 is not stripped.  See Ravenporter's guide.
-===> libgit2-single-standard-0.26.0 subpackage:
+===> libgit2-single-std-0.26.0 subpackage:
      NEEDED               libcurl.so.4
      NEEDED               libz.so.1
      NEEDED               libssl.so.43
