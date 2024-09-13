@@ -2,16 +2,28 @@
 
 Ravenports requires bootstrapping on each supported platform.  For Linux, the only platform currently supported is x86_64. 
 
-## Quickstep 1.  Obtain bootstrap ravensw(8) for Linux
+If you bootstraped Ravenports using the older ravenports-downloader.sh script, then remove the /var/db/ravensw directory before proceeding.
+
+## Quickstep 1.  Obtain bootstrap rvn(8) for Linux
 
 ```
-> curl http://www.ravenports.com/repository/ravenports-downloader.sh | sudo /bin/bash
+> curl http://www.ravenports.com/repository/ravenports-downloader.new.sh | sudo /bin/bash
 ```
-This download script installs the latest ravensw(8) and sets the ravensw.conf to match the platform's release.
+This download script installs the latest rvn(8) and sets the rvn.conf to match the platform's release. If you receive an error saying that the repository is unsigned, run:
+
+```
+curl -O http://www.ravenports.com/repository/ravenports-downloader.new.sh
+```
+
+Then replace `signature_type : fingerprints` with `signature_type : none` and remove `fingerprints   : ${LOCAL_FPRINTDIR}`, then run:
+
+```
+sudo /bin/bash ravenports-downloader.new.sh
+```
 
 ## Quickstep 2. Fetch repository information
 ```
-sudo /raven/sbin/ravensw upgrade
+sudo /raven/sbin/rvn upgrade
 ```
 
 ## Quickstep 3. Add /raven to sudo paths
@@ -23,7 +35,7 @@ Defaults   secure_path = /sbin:/bin:/usr/sbin:/usr/bin:/raven/sbin:/raven/bin
 
 ## Quickstep 4. Install Ravenports metaport
 ```
-sudo /raven/sbin/ravensw install -y ravenports-single-linux
+sudo /raven/sbin/rvn install -y ravenports
 ```
 
 ## Quickstep 5. Configure Ravenadm
