@@ -61,17 +61,17 @@ Arguments: [none], build
 
 This module creates a BUILDRUN dependency on the bzip2 package. Specifying the "build" argument will make bzip2 a build-only dependency.
 
-## cargo
-
-Arguments: [none]
-
-This module creates a BUILD dependency on the Rust programming language, which provides access to the Cargo package manager.
-
 ## c++
 
 Arguments: subpackage list (at least one required)
 
 This module will add a runtime dependency on the GCC subpackage containing the C++ runtime libraries on the subpackage indicated by the arguments list.  This subpackage automatically pulls in the GCC libs subpackage, so explicitly adding the "cclibs" module is redundant (and discouraged).
+
+## cargo
+
+Arguments: [none]
+
+This module creates a BUILD dependency on the Rust programming language, which provides access to the Cargo package manager.
 
 ## cclibs
 
@@ -313,6 +313,12 @@ The module is not for QT-based applications.
 
 The module will add a RUN dependency on the gtk-update-icon-cache tool.
 
+## gold
+
+Arguments: [none]
+
+This module adds a linker flag to switch to the Gold linker.
+
 ## gprbuild
 
 Arguments: [none], (build or run or buildrun)  
@@ -395,11 +401,23 @@ Arguments: [none], build
 
 This module creates a BUILDRUN dependency on the lzo package. Specifying the "build" argument will make lzo a build-only dependency.
 
+## macfix
+
+Arguments: [none]
+
+This module utomatically updates scripts to make MacOS have the same library symlinks as their POSIX contemporaries.
+
 ## makeinfo
 
 Arguments: [none]
 
 This module creates a build dependency on the makeinfo tool.
+
+## mbsdfix
+
+Arguments: [none]
+
+This module automatically adds MidnightBSD support to GNU autotools scripts.
 
 ## mesa
 
@@ -422,7 +440,7 @@ This module creates a build dependency on the meson build system, which in turn 
 
 Arguments: [none]
 
-This module adds a RUN dependency on the shared-mime-info package, used when there are .desktop files with the MimeType key.
+This module adds a RUN dependency on the shared-mime-info package.
 
 ## mold
 
@@ -599,6 +617,18 @@ The "wheel" argument adds a build dependency on **python-pip:single:v11** or **p
 
 Specifying the "build" argument will make Python a build-only dependency.
 
+## qt5
+
+Arguments: [none]
+
+This module is only used to build the Qt5 framework, and should not be used by other ports.
+
+## qt6
+
+Arguments: [none]
+
+This module is only used to build the Qt6 framework, and should not be used by other ports.
+
 ## readline
 
 Arguments: [none]
@@ -676,6 +706,33 @@ Some software uses strange locations for an interpreter. For example, an applica
 
 > NOTE:  
 > The fixing of shebangs is done during the patch phase. If scripts are created with incorrect shebangs during the build phase, the build process (for examples, the configure script, or the Makefiles) must be patched to generate the right shebangs. Correct paths for supported interpreters are available in _interp_\_CMD.
+
+## solaris-funcs
+
+Arguments: [none]
+
+This module inserts static functions into source code on a per-file basis to allow building on the old Solaris 10.
+
+The following functions/headers are supported:
+
+* asprintf/vasprintf
+* mkdtemp
+* dirfd
+* strnlen
+* strndup
+* strsep
+* strcasestr
+* getline
+* timegm
+* err.h
+
+Use the SOL_FUNCTIONS variable to specify which files to be patched. The format is `function:path-to-file`, where `function` is one of the functions/headers listed above and `path-to-file` is a filename relative to WRKSRC.
+
+## solfix
+
+Arguments: [none]
+
+This module automatically corrects ancient configure and libtool scripts so that i?86 triplets are converted to x86_64 triplets.
 
 ## sqlite
 
