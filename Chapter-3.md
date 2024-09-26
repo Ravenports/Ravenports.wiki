@@ -893,6 +893,69 @@ This variable specifies "extra" run dependencies for non-main packages as a list
 EXRUN[cdb]=                 tinycdb:primary:std
 EXRUN[tools]=               primary
 ```
+
+### Dependencies from specific providers
+
+Some ports tend to use multiple dependencies coming from the same provider, such as GNOME.
+
+#### GNOME_COMPONENTS
+This variable specifies GNOME packages and libraries that are used by the port. Available packages are:
+```
+atk
+atkmm
+atkmm16
+cairo
+cairomm
+cairomm10
+dconf
+gconf
+gdkpixbuf
+glib
+glibmm
+glibmm24
+gtk2
+gtk3
+gtk4
+gtkmm30
+gtkmm40
+gtksourceview3
+gtksourceview4
+gtksourceview5
+intltool
+introspection
+libcroco
+libglade
+libgsf
+libidl
+librsvg
+libsigcxx2
+libsigcxx3
+libxml2
+libxmlxx5
+libxslt
+orbit2
+pango
+pangomm
+pangomm14
+pygobject
+vte
+```
+
+#### SDL_COMPONENTS
+This variable specifies SDL packages and libraries that are used by the port. Available packages are:
+```
+sdl
+image
+mixer
+net
+sound
+ttf
+```
+Version 1 or 2 of SDL must be specified, by adding the suffixes `1` and `2`, respectively.
+
+#### XORG_COMPONENTS
+This variable specifies Xorg packages and libraries that are used by the port. Any package that starts with "xorg-" can be used, excluding said prefix. Packages that end in proto are build-only dependencies, while the others are considered libraries.
+
 ### Dependencies defined as a function of the operating system
 
 In rare cases, a port will have additional dependencies for certain operating systems.  An example would be a Linux system requiring the BSD library to build BSD-based software where the BSDs wouldn't need that library. 
