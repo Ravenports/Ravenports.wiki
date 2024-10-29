@@ -91,6 +91,12 @@ ravenadm purge-distfiles
 ```
 This command is used to delete unneeded distribution tarballs to reclaim a significant amount of disk space.  As the ports tree is updated, already downloaded distribution files become obsolete.  Without periodic purging, the distfiles directory will grow by gigabytes.
 
+## Purge-logs command
+```
+ravenadm purge-logs
+```
+This command is used to delete obsolete logs from deleted ports.
+
 ## Set-options command
 ```
 ravenadm set-options <namebase>[:<variant>]
@@ -110,6 +116,12 @@ This is essentially a developer command.  It acts the same as the "force" comman
 ravenadm test-everything
 ```
 This command will rebuild every port in the collection using the additional procedures described in the above section.  Take care as this command *will* remove all packages before starting the bulk build.  Typical users will not need this command.
+
+## Test-Incremental command
+```
+ravenadm test-incremental
+```
+This command will build every package that doesn't already exist with the additional test procedures explained above.  This is typically used by repository maintainers to complete package sets under the more stringent quality checks.
 
 ## Locate command
 ```
@@ -136,12 +148,6 @@ This is a helper command that will quickly list the subpackages when given a por
 ## ravenadm generate-website
 
 This command will generate the searchable catalog web pages.  This is how http://ravenports.ironwolf.systems/catalog is updates.  The website is placed at the "www" subdirectory of the configured "profile" directory.
-
-## Future: Install command 
-```
-ravenadm install <namebase>:<subpackage>:<variant>
-```
-This command is not implemented yet.  It will be a wrapper to "pkg add", which installs packages directly from files (in other words, not through a repository).
 
 ## Future: Search command
 To be implemented.  Will allow searching on port name, descriptions, maintainer, etc.
