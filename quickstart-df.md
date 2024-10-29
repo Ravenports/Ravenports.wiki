@@ -7,8 +7,7 @@ Ravenports requires bootstrapping on each supported platform.
  Obtain bootstrap rvn(8) for the platform
 
 ```
-> su
-> fetch http://www.ravenports.com/repository/ravenports-downloader.sh -o - | /bin/sh
+root> fetch http://www.ravenports.com/repository/ravenports-downloader.sh -o - | /bin/sh
 ```
 
 This download script installs the latest rvn(8) and sets the rvn.conf to match the platform's release.
