@@ -100,18 +100,6 @@ USES=                  pgsql:9.3+ cpe python:2.7,build
 * [zlib](modules_zlib)
 * [zstd](modules_zstd)
 
-## ada
-
-Arguments: subpackage list (at least one required)
-
-This module will add a runtime dependency on the GCC subpackage containing the Ada runtime libraries (libgnarl and libgnat) on the subpackage indicated by the arguments list.
-
-## autoreconf
-
-Arguments: [none], build
-
-This module pulls in the complete set of GNU autotools.  By default it will automatically run the aclocal, autoconf, autoheader, automake, autopoint and libtoolize tools as necessary.  If the "build" argument is given, the tools are only pulled in but not automatically executed.
-
 ## bdb
 
 Arguments: [none], (5 or 6), static  
