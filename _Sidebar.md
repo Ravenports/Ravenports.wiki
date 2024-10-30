@@ -12,3 +12,9 @@
 12. [RPG Ch. 12: Testing](Chapter-12)
 13. [RPG Ch. 13: Updating](Chapter-13)
 14. [RPG Ch. 14: Walk-Through](Chapter-14)
+
+* [Appendix A: Keywords](keywords)
+* [Appendix B: SITES](Sites)
+* [Appendix C: Standard Options](Options)
+* [Appendix D: Option Helpers](OptionHelpers)
+* [Appendix E: Licensing](Licensing)
