@@ -100,12 +100,6 @@ USES=                  pgsql:9.3+ cpe python:2.7,build
 * [zlib](modules_zlib)
 * [zstd](modules_zstd)
 
-## desktop-utils
-
-Arguments: [none]
-
-This module creates a BUILDRUN dependency on the desktop-file-utils package.
-
 ## destdirfix
 
 Arguments: [none]
@@ -149,17 +143,6 @@ This module creates a BUILDRUN dependency on the expat package. Specifying the "
 Arguments: [none]
 
 Some ports featuring GNU autotools that haven't seen a release in several years will not configure on FreeBSD Release 10 and later.  The case statements interpret these releases as the ancient FreeBSD release 1.x.  This module will search for the old freebsd patterns and correct them to the port to configure on newer FreeBSD.  The corrections are only applied when Ravenports are built on a FreeBSD host.
-
-## firebird
-
-Arguments: [none], client, server  
-No given argument implies: client
-
-This module automatically loads the default version of the Firebird SQL server and/or client and sets them as BUILDRUN dependencies.
-
-**READONLY VARIABLES DEFINED**
-
-    FIREBIRD_VER : Returns the release version of the selected FireBSD server/client
 
 ## fontconfig
 
@@ -254,17 +237,6 @@ This module creates a BUILDRUN dependency on the giflib package. Specifying the 
 Arguments: [none]
 
 Adds gmake make tool (lite variant) as a build dependency and sets up the environment to use gmake as the default make for the build.
-
-## gnome-icons
-
-Arguments: subpackage (exactly one required)
-
-If a GTK+ port installs Freedesktop-style icons to
-Freedesktop-style icons to  ${LOCALBASE}/share/icons, then you should use
-this module which ensures that icons are cached and will display properly.
-The module is not for QT-based applications.
-
-The module will add a RUN dependency on the gtk-update-icon-cache tool.
 
 ## gold
 
