@@ -372,11 +372,28 @@ Requirement: optional, use as many unique variations as necessary
 
 ### BROKEN_SSL
 
-This directive will add a broken message if the default SSL version matches one of the four accepted values.
+This directive will add a broken message if the default SSL version matches one of the three accepted values.
 ```
-BROKEN_SSL=             openssl-devel libressl libressl-devel
+BROKEN_SSL=             libressl-devel
 ```
-Requirement: optional list, items limited to "openssl", "libressl", "openssl-devel", "libressl-devel"
+Requirement: optional list, items limited to "openssl30", "libressl", "libressl-devel"
+
+### BROKEN_MYSQL
+
+This directive will add a broken message if the default MySQL variant matches an accepted value.
+```
+BROKEN_MYSQL=       oracle-8.0 mariadb-10.6
+```
+Requirement: optional list, items limited to "innovation", "oracle-8.0", "oracle-8.4", "mariadb-10.5",
+"mariadb-10.6", "mariadb-10.11", "mariadb-11"
+
+### BROKEN_PGSQL
+
+This directive with add a broken message if the default PGSQL variant matches an accepted value.
+```
+BROKEN_PGSQL=       13 14    
+```
+Requirement: optional list, items limited to "13", "14", "15", "16", "17"
 
 ### NOT_FOR_OPSYS
 
