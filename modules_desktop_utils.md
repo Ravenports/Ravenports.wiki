@@ -11,7 +11,8 @@ This dependency is needed for packages that are meant to be run on desktops that
 
 ### Ravenadm Incorporation
 ```
-BUILDRUN_DEPENDS+= desktop-file-utils:primary:std
+BUILD_DEPENDS+=     desktop-file-utils:primary:std
+EXRUN[subpackage]+= desktop-file-utils:primary:std
 ```
 
 ***
