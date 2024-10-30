@@ -756,6 +756,36 @@ This is a very common conventional that was previously duplicated across many bu
 
 ## Flags and other settings that affect building
 
+### CC
+
+This setting redefines the invocation of the C compiler.  The make program sets the initial value, typically "cc".
+This almost never needs to be defined on the specification file.  It is more common to see it manipulated via
+an environment variable or the special.mk file.
+
+```
+CC=                     gcc
+```
+
+### CXX
+
+This setting redefines the invocation of the C++ compiler.  The make program sets the initial value, typically "c++".
+This almost never needs to be defined on the specification file.  It is more common to see it manipulated via
+an environment variable or the special.mk file.
+
+```
+CXX=                     clang++
+```
+
+### CPP
+
+This setting redefines the invocation of the C preprocessor.  The make program sets the initial value, typically "cpp".
+This almost never needs to be defined on the specification file.  It is more common to see it manipulated via
+an environment variable or the special.mk file.
+
+```
+CPP=                     {{BSPREFIX}}/bin/{{TGTSYS}}-cpp
+```
+
 ### CFLAGS
 
 Additional switches to pass to the C compiler
