@@ -25,14 +25,17 @@
 | NLS     | Native Language Support
 | OPENGL  | 2D/3D rendering support via OpenGL
 | OSS     | Open Sound System support
-| PERL524 | Build using Perl 5.24
-| PERL526 | Build using Perl 5.26
+| PERL538 | Build using Perl 5.38
+| PERL540 | Build using Perl 5.40
 | PGSQL   | PostgreSQL database support
 | PNG     | PNG image format support
 | PULSEAUDIO | PulseAudio sound server support
-| PY27    | Build using Python 2.7
-| PY34    | Build using Python 3.4
-| PY35    | Build using Python 3.5
+| PY311   | Build using Python 3.11
+| PY312   | Build using Python 3.12
+| READLINE | Command line editing via libreadline
+| RUBY31  | Build using Ruby version 3.1
+| RUBY32  | Build using Ruby version 3.2
+| RUBY33  | Build using Ruby version 3.3
 | SNDIO   | Sndio audio support
 | SOUND   | Sound (audio) support
 | SQLITE  | SQLite database support
