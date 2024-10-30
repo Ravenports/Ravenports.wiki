@@ -100,34 +100,6 @@ USES=                  pgsql:9.3+ cpe python:2.7,build
 * [zlib](modules_zlib)
 * [zstd](modules_zstd)
 
-## bdb
-
-Arguments: [none], (5 or 6), static  
-No given argument implies: 5
-
-This module adds a dependency on either Berkeley Database version 5 or version 6.  If the "static" argument is given, that will be a build dependency on the static BDB package, otherwise the the port will have a BUILD/RUN depends on the shared version of the BDB package.
-
-**READONLY VARIABLES GENERATED**
-
-    BDB_LIB_NAME     : Name of BDB library
-    BDB_LIB_CXX_NAME : Name of BDB C++ library
-    BDB_INCLUDE_DIR  : Location of BDB include directory
-    BDB_LIB_DIR      : Location of the BDB library directory
-    BDB_VER          : BDB DB version 
-
-## bison
-
-Arguments: [none], (build or buildrun or run)  
-No given argument implies: build
-
-This module defines a dependency on the bison parser generator.  By befault, it's a build only dependency, but a runtime dependency can be defined in addition using the "buildrun" argument or instead by using the "run" argument.  The "build" argument is redundant to no arguments.
-
-## bz2
-
-Arguments: [none], build
-
-This module creates a BUILDRUN dependency on the bzip2 package. Specifying the "build" argument will make bzip2 a build-only dependency.
-
 ## c++
 
 Arguments: subpackage list (at least one required)
