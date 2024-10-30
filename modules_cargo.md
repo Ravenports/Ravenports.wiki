@@ -81,8 +81,9 @@ RUSTFLAGS             custom flags to pass to all compiler invocations that Carg
 
 
 ### Ravenadm Incorporation
-
-x
+```
+BUILD_DEPENDS+=    rust:single:std
+```
 
 
 ***
