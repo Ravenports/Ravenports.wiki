@@ -12,7 +12,8 @@ This module provides a quick method set a version of the Berkely DB as a depende
 This is currently limited to versions 5 and 18.
 
 ```
-This module sets the following variables:
+This module sets the following read-only variables:
+
 BDB_LIB_NAME     - Set to the name of the Berkeley DB library
 BDB_LIB_CXX_NAME - Set to the name of the Berkeley DB C++ library
 BDB_INCLUDE_DIR  - Set to the location of the Berkeley DB include directory
