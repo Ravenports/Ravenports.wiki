@@ -100,30 +100,6 @@ USES=                  pgsql:9.3+ cpe python:2.7,build
 * [zlib](modules_zlib)
 * [zstd](modules_zstd)
 
-## c++
-
-Arguments: subpackage list (at least one required)
-
-This module will add a runtime dependency on the GCC subpackage containing the C++ runtime libraries on the subpackage indicated by the arguments list.  This subpackage automatically pulls in the GCC libs subpackage, so explicitly adding the "cclibs" module is redundant (and discouraged).
-
-## cargo
-
-Arguments: [none]
-
-This module creates a BUILD dependency on the Rust programming language, which provides access to the Cargo package manager.
-
-## cclibs
-
-Arguments: subpackage list (at least one required)
-
-This module will add a runtime dependency on the GCC subpackage containing miscellaneous runtime libraries (e.g. libatomic, libcc1, libcilkrts, libitm, libssp, and libgcc_s) on the subpackage indicated by the arguments list.  
-
-## charsetfix
-
-Arguments: [none]
-
-Prevents the port from installing charset.alias. This must be installed only by **libiconv:single:standard** package. CHARSETFIX_MAKEFILEIN can be set to a path relative to WRKSRC if charset.alias is not installed by ${WRKSRC}/Makefile.in.
-
 ## clang
 
 Arguments: [none]
