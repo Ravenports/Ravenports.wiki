@@ -8,7 +8,7 @@
 8. [RPG Ch. 8: Package Operations Scripts](Chapter-8)
 9. [RPG Ch. 9: Port Options](Chapter-9)
 10. [RPG Ch. 10: USES Modules](Chapter-10)
-11. [RPG Ch. 11: special Considerations](Chapter-11)
+11. [RPG Ch. 11: Special Considerations](Chapter-11)
 12. [RPG Ch. 12: Testing](Chapter-12)
 13. [RPG Ch. 13: Updating](Chapter-13)
 14. [RPG Ch. 14: Walk-Through](Chapter-14)
