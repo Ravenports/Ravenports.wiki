@@ -100,68 +100,6 @@ USES=                  pgsql:9.3+ cpe python:2.7,build
 * [zlib](modules_zlib)
 * [zstd](modules_zstd)
 
-## clang
-
-Arguments: [none]
-
-This module adds a BUILD dependency on the clang package.
-
-## cmake
-
-Arguments: [none], outsource, run
-
-This module pulls in the cmake make utility as a build dependency.  This can be configure to be a BUILD/RUN dependency if the "run" argument is present.  If the "outsource" argument is present, the build products are created in a directory external to the port's sources.
-
-**INFLUENTIAL PORT VARIABLES**
-
-    CMAKE_ARGS        : Additional arguments passed to make
-    CMAKE_BUILD_TYPE  : Defaults to "Release" or "Debug", but can be customized to fit the port
-    CMAKE_SOURCE_PATH : Defaults to ${WRKSRC}.  Provides location of source directory
-
-## compiler
-
-Arguments: [none]
-
-This adds a runtime dependency on the ports compiler metapackage.  That is, setting this will cause the port's package to pull in the entire compiler when installed.  It is rarely needed.
-
-## cpe
-
-Arguments: [none]
-
-Include Common Platform Enumeration (CPE) information in package manifest as a CPE 2.3 formatted string. See the 
-[CPE specification](http://static.nvd.nist.gov/feeds/xml/cpe/dictionary/official-cpe-dictionary_v2.3.xml) for details. To add CPE information to a port, follow these steps:
-
-> 1. Search for the official CPE para for the software product either by using the NVD's CPE search engine or in the [official CPE dictionary](http://static.nvd.nist.gov/feeds/xml/cpe/dictionary/official-cpe-dictionary_v2.3.xml) (warning, very large XML file). Do not ever make up CPE data.
->
-> 1. Add cpe to USES.  The resultant value can be seen with **pkg info** and reviewing annotations/cpe field.  You would see something like 
-> ```
-> cpe:2.3:a:gnu:gmake:4.2.1:::::dragonfly4.7:x64
-> ```
-> * The product name defaults to NAMEBASE, but can be reset with CPE_PRODUCT in the specification.
-> * The vendor name defaults to the product name, but can be reset with CPE_VENDOR.> 
-> * The version defaults to the specification's VERSION, but can be reset with CPE_VERSION.
-> * The update field is empty by default, but can be set with CPE_UPDATE
-> * The edition field is empty by default, but can be set with CPE_EDITION
-> * The language field is empty by default, but can be set with CPE_LANG
-> * The software edition field is empty by default, but can be set with CPE_SW_EDITION
-> * The software target defaults to the lower case operating system name and major release, but can be reset with CPE_TARGET_SW.
-> * The hardware target defaults to the "x86" for 32-bit Intel machines, "x64" for amd64/x86_64 machines and the standard architecture names otherwise.  It can be reset with CPE_TARGET_HW.
-> * The "other" field is set to the REVISION number if it's greater than zero.  It can be overridden with CPE_OTHER
-> 
-> 3. The entire CPE string can be defined with CPE_STR which overrides all other settings.
-
-## cran
-
-Arguments: [none]
-
-This module adds a BUILD/RUN dependency on the cran package, a BUILD dependency on the icu package, and a RUN dependency on the R programming language.
-
-## curl
-
-Arguments: [none], build
-
-This module creates a BUILDRUN dependency on the curl package. Specifying the "build" argument will make curl a build-only dependency.
-
 ## desktop-utils
 
 Arguments: [none]
