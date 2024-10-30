@@ -8,7 +8,7 @@ None
 
 This module creates a BUILD dependency on the Rust programming language, which provides access to the Cargo package manager.
 
-#### Variables set via specification
+#### Variables that may be set via specification file
 
 ```
 CARGO_FEATURES        List of features to build (space separated list)
@@ -38,12 +38,45 @@ CARGO_SKIP_CONFIGURE  Boolean that skips configuration when cargo module present
                       Allowed value: "yes"
 
 CARGO_SKIP_BUILD      Boolean that skips build phase when cargo module present
-                      Default: False  
+                      Default: False
                       Allowed value: "yes"
 
 CARGO_SKIP_INSTALL    Boolean that skips install phase when cargo module present
                       Default: False  
                       Allowed value: "yes"
+
+CARGO_CONFIG_ARGS     Custom additions to cargo configure arguments
+                      Default: (blank string)
+
+CARGO_BUILD_ARGS      Custom additions to cargo build arguments
+                      Default: (blank string)
+```
+
+#### Variables that may be set via special.mk file
+```
+CARGO_TEST_ARGS       Custom additions to cargo test arguments
+                      Default: (blank string)
+```
+
+#### Variables that may be reset via the environment
+```
+CARGO_HOME            local cache of the registry index
+                      Default: ${WRKDIR}/cargo-home
+
+CARGO_BUILD_JOBS      configure number of jobs to run
+                      Default: ${MAKE_JOBS_NUMBER}
+
+CARGO_TARGET_DIR      location of where to place all generated artifacts
+                      Default: Value of CARGO_TARGET_DIR from specification
+
+RUSTC                 path of rustc binary
+                      Default: ${LOCALBASE}/bin/rustc
+
+RUSTDOC               path of rustdoc binary
+                      ${LOCALBASE}/bin/rustdoc
+
+RUSTFLAGS             custom flags to pass to all compiler invocations that Cargo performs
+                      Default: "${RUSTFLAGS} -C linker=${CC:Q} ${LDFLAGS:S/^/-C link-arg=/}"
 ```
 
 
