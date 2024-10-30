@@ -23,7 +23,7 @@ USES=                  pgsql:9.3+ cpe python:2.7,build
 
 ## Supported Modules
 
-* [ada](modules/ada)
+* [ada](ada)
 * [autoreconf](modules/autoreconf)
 * [bdb](modules/bdb)
 * [bison](modules/bison)
