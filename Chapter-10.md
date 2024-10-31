@@ -100,35 +100,6 @@ USES=                  pgsql:9.3+ cpe python:2.7,build
 * [zlib](modules_zlib)
 * [zstd](modules_zstd)
 
-
-
-## fortran
-
-Arguments: subpackage list (at least one required)
-
-This module will add a runtime dependency on the GCC subpackage containing the Fortran runtime libraries (libgfortran, libgomp, libquadmath) on the subpackage indicated by the arguments list.  This subpackage automatically pulls in the GCC libs subpackage, so explicitly adding the "cclibs" module is redundant (and discouraged).
-
-## freetype
-
-Arguments: [none], build
-
-This module creates a BUILDRUN dependency on the freetype package. Specifying the "build" argument will make freetype a build-only dependency.
-
-## gem
-
-Arguments: [none], (v31|v32|v33)
-
-This module creates a dependency on RubyGems.
-
-The "v31", "v32", and "v33" arguments specify what version of Ruby to use, whether Ruby 3.1, 3.2, or 3.3 should be used, respectively, with "v32" being the default if not specified.
-
-## gettext
-
-Arguments: [none], (buildrun or build or run), asprintf
-No given argument implies: buildrun
-
-The module sets a dependency on the **gettext:runtime:standard** package, primarily so the intl library can be used.  The build, buildrun, and run arguments set BUILD_DEPENDS, BUILDRUN_DEPENDS, and RUN_DEPENDS respectively.  The asprintf argument adds the gettext:asprintf:standard package the same way.  The asprintf library implies a dependency on the gcc c++ libraries. This also sets a dependency on the **gettext:tools:standard** package, primarily to provide access to gettext tools such as msgfmt.
-
 ## gif
 
 Arguments: [none], build
