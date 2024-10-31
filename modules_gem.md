@@ -18,3 +18,6 @@ If the argument list contains "skiplist", the packing list auto-generation is su
 ```
 BUILDRUN_DEPENDS+=	ruby-rubygems:single:v(31,32,33)
 ```
+
+***
+[Back to Modules List](../wiki/Chapter-10)
