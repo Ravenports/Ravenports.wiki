@@ -13,5 +13,7 @@ This module defines a dependency on the lz4 compression library.
 BUILD_DEPENDS+=       lz4:dev:std
 
 if argument does not contain "build":
-BUILDRUN_DEPENDS+=         lz4:primary:std
+BUILDRUN_DEPENDS+=    lz4:primary:std
 ```
+***
+[Back to Modules List](../wiki/Chapter-10)
