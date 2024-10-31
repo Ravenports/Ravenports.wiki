@@ -16,3 +16,6 @@ BUILD_DEPENDS+=	      freetype:primary:std
 if argument contains "buildrun":
 RUN_DEPENDS+=         freetype:primary:std
 ```
+
+***
+[Back to Modules List](../wiki/Chapter-10)
