@@ -360,29 +360,6 @@ This module causes the "@terminfo" keyword to be added the packing manifest of t
 USES=                   gmake terminfo:single
 ```
 
-## tiff
-
-Arguments: [none], build
-
-This module creates a BUILDRUN dependency on the tiff package. Specifying the "build" argument will make tiff a build-only dependency.
-
-## xz
-
-Arguments: [none], build
-
-This module creates a BUILDRUN dependency on the xz package. Specifying the "build" argument will make xz a build-only dependency.
-
-## zlib
-
-Arguments: [none]
-
-This module creates a BUILDRUN dependency on the zlib package.
-
-## zstd
-
-Arguments: [none], build
-
-This module creates a BUILDRUN dependency on the zstd package. Specifying the "build" argument will make zstd a build-only dependency.
 
 | Previous Chapter: [Port Options](../wiki/Chapter-9) | [home](Ravenporters_Guide) | Next Chapter: [Special considerations](../wiki/Chapter-11)  |
 | ----- |:-----:| -----:|
