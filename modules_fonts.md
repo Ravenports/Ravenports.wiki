@@ -28,6 +28,17 @@ This is because other ports using @fontsdir update fonts.dir in these
 font directories upon installation and deinstallation.  mkfontdir will
 overwrite manually-added entries.
 
+#### Specification definition
+```
+FONTNAME	Mandatory definition - name of the font
+
+FONTROOTDIR	Font installation root location (don't change)
+                Default: ${PREFIX}/share/fonts
+
+FONTSDIR	Font installation location
+                Default: ${FONTROOTDIR}/${FONTNAME}
+```
+
 ### Ravenadm Incorporation
 ```
 if argument = fc:
