@@ -100,46 +100,6 @@ USES=                  pgsql:9.3+ cpe python:2.7,build
 * [zlib](modules_zlib)
 * [zstd](modules_zstd)
 
-
-## iconv
-
-Arguments: [none], (build or buildrun)  
-No argument implies: buildrun
-
-This module defines a dependency on iconv library and tool.
-
-**READONLY VARIABLES GENERATED**
-
-    ICONV_CMD            : location of iconv program
-    ICONV_LIB            : cflag (-liconv)
-    ICONV_PREFIX         : set to ${LOCALBASE}
-    ICONV_CONFIGURE_ARG  : typical GNU configure argument for iconv (--with-libiconv-prefix)
-    ICONV_CONFIGURE_BASE : typical GNU configure argument for iconv (--with-libiconv)
-    ICONV_INCLUDE_PATH   : set to ${LOCALBASE}/include
-    ICONV_LIBRARY_PATH   : set to ${LOCALBASE}/lib
-    ICONV_LIBRARY        : set to ${LOCALBASE}/lib/libiconv.so
-
-These variables were designed as if there were an alternative iconv location (e.g on the base system) but on Ravenports, this module is the only source for libiconv.
-
-## intltoolfix
-
-Arguments: [none]
-
-This module will automatically adjust _intltool-merge.in_ and _configure_ files to allow libtool to properly work within the Ravenports framework.
-
-## jpeg
-
-Arguments: [none], build, run, buildrun
-No argument implies: buildrun
-
-This module adds a dependency on the jpeg-turbo package.  The given argument determines the dependency type.
-
-## libtool
-
-Arguments: [none], keepla, build
-
-Patches libtool scripts. This must be added to all ports that use libtool. The _:keepla_ argument can be used to keep .la files. Some ports do not ship with their own copy of libtool and need a build time dependency on **libtool:single:standard**, use the _:build_ argument to add such dependency.
-
 ## lua
 
 Arguments: [none], (5.2 or 5.3), (build or buildrun or run)  
