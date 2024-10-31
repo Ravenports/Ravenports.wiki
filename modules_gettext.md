@@ -22,3 +22,6 @@ if arguments include "buildrun":
 if arguments include both "buildrun" and "asprintf":
   BUILDRUN_DEPENDS+=  gettext:asprintf:std
 ```
+
+***
+[Back to Modules List](../wiki/Chapter-10)
