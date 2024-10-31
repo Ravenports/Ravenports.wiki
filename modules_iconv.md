@@ -23,10 +23,9 @@ ICONV_LIBRARY        : set to ${LOCALBASE}/lib/libiconv.so
 ### Ravenadm Incorporation
 ```
 BUILD_DEPENDS+=       libiconv:dev:std
-BUILD_DEPENDS+=	      libiconv:primary:std
 
-if argument contains "buildrun":
-RUN_DEPENDS+=         libiconv:primary:std
+if argument does not contain "build":
+BUILDRUN_DEPENDS+=    libiconv:primary:std
 ```
 
 ***
