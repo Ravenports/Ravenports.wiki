@@ -21,3 +21,6 @@ The generated html pages are located at share/gtk-doc/${GTKDOC_INTERMED_DIR}${GT
 ```
 BUILD_DEPENDS+= gtk-doc:single:std
 ```
+
+***
+[Back to Modules List](../wiki/Chapter-10)
