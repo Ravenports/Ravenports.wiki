@@ -17,3 +17,6 @@ else if arguments contains "buildrun":
 else if arguments contains "run":
     RUN_DEPENDS+=       gprbuild:primary:std
 ```
+
+***
+[Back to Modules List](../wiki/Chapter-10)
