@@ -2,8 +2,9 @@ Module: mysql
 
 ### Arguments
 
-* server
-* build
+* none
+* "server"
+* "build"
 
 ### Description
 
@@ -22,6 +23,11 @@ The version is selected by setting a specific version of mysql in ravenadm versi
 
 The client subpackage is always installed.
 The server subpackage is installed when "server" is in the argument list.
+
+Readonly variables exported by module:
+```
+MYSQL_VER : Version of database used (e.g. 5.7.18)
+```
 
 ### Ravenadm Incorporation
 ```
