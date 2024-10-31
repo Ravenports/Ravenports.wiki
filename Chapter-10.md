@@ -100,55 +100,6 @@ USES=                  pgsql:9.3+ cpe python:2.7,build
 * [zlib](modules_zlib)
 * [zstd](modules_zstd)
 
-## destdirfix
-
-Arguments: [none]
-
-This module will correct GNU configure scripts that do not properly support DESTDIR.
-
-## display
-
-Arguments: [none], fetch, extract, patch, configure, build, install, stage, test  
-No given argument implies: install 
-
-This module will start the X server early in the directed build phase and shut it down before the end of the phase.  This can occur in multiple phases, which are specified through the arguments.  The module is necessary when a running X server is required to build a port.
-
-## dos2unix
-
-Arguments: [none]
-
-This module is used to convert files from DOS-style line feeds to UNIX-style line feeds.  If none of DOS2UNIX_REGEX, DOS2UNIX_FILES and DOS2UNIX_GLOB variables are defined, all files in ${WRKSRC} will be converted.
-
-**INFLUENTIAL PORT VARIABLES**
-
-    DOS2UNIX_WRKSRC : Top-level path for directory traversal (instead of ${WRKSRC})
-    DOS2UNIX_FILES  : List of files of glob pattern relative to ${DOS2UNIX_WRKSRC}
-    DOS2UNIX_GLOB   : List of glob patterns find(1) will use to match target files
-    DOS2UNIX_REGEX  : A single regular expression used by find(1) to match target files
-
-## execinfo
-
-Arguments: [none], build
-
-This module defines a dependency on the backtrace library, libexecinfo.  By befault, it's a BUILD/RUN dependency but the runtime dependency can be excluded by setting the "build" argument.
-
-## expat
-
-Arguments: [none], build
-
-This module creates a BUILDRUN dependency on the expat package. Specifying the "build" argument will make expat a build-only dependency.
-
-## fbsd10fix
-
-Arguments: [none]
-
-Some ports featuring GNU autotools that haven't seen a release in several years will not configure on FreeBSD Release 10 and later.  The case statements interpret these releases as the ancient FreeBSD release 1.x.  This module will search for the old freebsd patterns and correct them to the port to configure on newer FreeBSD.  The corrections are only applied when Ravenports are built on a FreeBSD host.
-
-## fontconfig
-
-Arguments: [none], build
-
-This module creates a BUILDRUN dependency on the fontconfig package. Specifying the "build" argument will make fontconfig a build-only dependency.
 
 ## fonts
 
