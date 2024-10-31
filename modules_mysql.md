@@ -2,7 +2,6 @@ Module: mysql
 
 ### Arguments
 
-* client
 * server
 * build
 
@@ -21,11 +20,23 @@ The current versions of MySQL this modules handles are:
 
 The version is selected by setting a specific version of mysql in ravenadm versions menu.  The default is to use MySQL 8.0 (as of the time of writing).
 
+The client subpackage is always installed.
+The server subpackage is installed when "server" is in the argument list.
+
 ### Ravenadm Incorporation
 ```
 BUILD_DEPENDS+= <version>:dev:std
+
 if arguments contain "build":
-   BUILDRUN_DEPENDS+= <version>:primary:std
+    BUILD_DEPENDS+= <version>:client:std
+else:
+    BUILDRUN_DEPENDS+= <version>:client:std
+
+if arguments contain "server":
+   if arguments contain "build":
+      BUILD_DEPENDS+= <version>:server:std
+   else:
+      BUILDRUN_DEPENDS+= <version>:client:std
 ```
 
 ***
