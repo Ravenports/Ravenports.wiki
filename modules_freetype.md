@@ -11,10 +11,9 @@ This module defines a dependency on the Freetype TrueType font rendering engine.
 ### Ravenadm Incorporation
 ```
 BUILD_DEPENDS+=       freetype:dev:std
-BUILD_DEPENDS+=	      freetype:primary:std
 
-if argument contains "buildrun":
-RUN_DEPENDS+=         freetype:primary:std
+if argument does not contain "build":
+BUILDRUN_DEPENDS+=    freetype:primary:std
 ```
 
 ***
