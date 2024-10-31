@@ -14,3 +14,6 @@ BUILD_DEPENDS+=       lzo:dev:std
 
 if argument does not contain "build":
 BUILDRUN_DEPENDS+=    lzo:primary:std
+```
+***
+[Back to Modules List](../wiki/Chapter-10)
