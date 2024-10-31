@@ -11,7 +11,6 @@ This module defines a dependency on jpeg-turbo which is a high-speed jpeg librar
 ### Ravenadm Incorporation
 ```
 BUILD_DEPENDS+=       jpeg-turbo:dev:std
-BUILD_DEPENDS+=	      jpeg-turbo:primary:std
 
 if argument does not contain "build":
 RUN_DEPENDS+=         jpeg-turbo:primary:std
