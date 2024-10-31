@@ -100,36 +100,6 @@ USES=                  pgsql:9.3+ cpe python:2.7,build
 * [zlib](modules_zlib)
 * [zstd](modules_zstd)
 
-## gif
-
-Arguments: [none], build
-
-This module creates a BUILDRUN dependency on the giflib package. Specifying the "build" argument will make giflib a build-only dependency.
-
-## gmake  
-
-Arguments: [none]
-
-Adds gmake make tool (lite variant) as a build dependency and sets up the environment to use gmake as the default make for the build.
-
-## gold
-
-Arguments: [none]
-
-This module adds a linker flag to switch to the Gold linker.
-
-## gprbuild
-
-Arguments: [none], (build or run or buildrun)  
-No argument implies: build
-
-This module defines a dependency on the gprbuild software build tool.  The type of dependency can be defined by arguments, although it is a build dependency by default to match the overwhelming use case.
-
-## gtk-doc
-
-Arguments: [none]
-
-This module creates a BUILD dependency on the gtkdoc package.
 
 ## iconv
 
@@ -443,13 +413,6 @@ This module creates a dependency on the Ruby programming language.
 The "v31", "v32", and "v33" arguments specify whether Ruby 3.1, 3.2, or 3.3 should be used, respectively, with "v32" being the default if not specified.
 
 Specifying the "build" argument will make Ruby a build-only dependency.
-
-
-## schemas
-
-Arguments: [none]
-
-This module creates a RUN dependency on the glib package, used when the package installs GSettings schemas.
 
 ## scons
 
