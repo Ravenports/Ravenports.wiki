@@ -50,3 +50,6 @@ if argument = fontsdir:
   BUILDRUN_DEPENDS+=	fontconfig:primary:std
   BUILDRUN_DEPENDS+=	xorg-mkfontscale:primary:std
 ```
+
+***
+[Back to Modules List](../wiki/Chapter-10)
