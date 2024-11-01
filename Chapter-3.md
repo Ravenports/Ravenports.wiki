@@ -1068,6 +1068,31 @@ At the time of this writing, there is only one such port: Chromium.
 KAIJU=          yes
 ```
 
+### BLOCK_WATCHDOG
+
+This is a boolean setting that by definition can only be set to "yes".
+Typically this setting is used during testing as it disabled the watch dog which protects from a runaway build that never ends.
+The length of time to detect a stalled build is variable and affected by the average CPU load and the build phase, but it could range from 15 minutes to 2 hours.  It might be wise to set it on a heavy port to ensure it builds on a loaded slow system.
+
+### FPC_EQUIVALENT
+
+This string should be set when the port has a direct counterpart in the FreeBSD collection.  For example:
+```
+FPC_EQUIVALENT=              irc/weechat
+```
+This data is used to detect out of date ports.  This was mostly made by Repology, but there are a few out of date ports it can detect
+that is masked by Repology.
+
+### GENERATED
+
+This boolean setting is set by various port generators (python, ruby, CRAN, etc).  This setting is internally used, usually to
+automatically build the manifests.  It should never be manually set.
+
+### INFRASTRUCTURE
+
+This boolean setting is reserved for ports that form the Ravenports infrastructure.  Setting this effectively blocks the port from appearing
+on Repology reports for Ravenports because they are by definition unique.  This setting is reserved for the Ravenports architects.
+
 ## Test phase variables
 
 ### TEST_TARGET
