@@ -59,11 +59,11 @@ SITE_MAN3       Absolute path to site-specific man3 pages
 
 Automatic additions to the PLIST substitutions:
 ```
-PERL_VERSION = ${PERL_VERSION} \
-PERL_VER     = ${PERL_VER} \
-PERL5_MAN1   = ${SITE_MAN1_REL} \
-PERL5_MAN3   = ${SITE_MAN3_REL} \
-SITE_PERL    = ${SITE_PERL_REL} \
+PERL_VERSION = ${PERL_VERSION}
+PERL_VER     = ${PERL_VER}
+PERL5_MAN1   = ${SITE_MAN1_REL}
+PERL5_MAN3   = ${SITE_MAN3_REL}
+SITE_PERL    = ${SITE_PERL_REL}
 SITE_ARCH    = ${SITE_ARCH_REL}
 ```
 
