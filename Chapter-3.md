@@ -683,6 +683,16 @@ SINGLE_JOB=             yes
 ```
 Requirements: optional, but must be set to "yes" if defined.
 
+### MAKE_JOBS_NUMBER_LIMIT
+
+The number of jobs per builder is set by the ravenadm profile being used.  it's common to disable parallel building (see SINGLE_JOB above)
+but if there is desire to limit the jobs somewhere between the profile value and 1, MAKE_JOBS_NUMBER_LIMIT can be used to hard-code the
+builder limit.  If it's set higher than the profile limit, the profile limit will be used instead.
+```
+MAKE_JOBS_NUMBER_LIMIT= 3
+```
+Requirements: optional, but must be set to positive integer if defined.
+
 ## Staging-related components
 
 ### SKIP_INSTALL
