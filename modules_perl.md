@@ -22,7 +22,7 @@ none           (just sets BUILDRUN_DEPENDS with default version of perl)
 
 This module handles the building of perl modules, but not for the perl interpret ports.
 
-Read-only Make variables set by this module
+#### Read-only Make variables set by this module
 ```
 PERL_VERSION    Full version of perl5 (e.g. "5.38.2")
 PERL_VER        Short version of perl5 (major.minor without patchlevel, e.g. "5.38")
@@ -62,7 +62,7 @@ SITE_MAN3       Absolute path to site-specific man3 pages
                 definition: ${PREFIX}/${SITE_MAN3_REL}
 ```
 
-Automatic additions to the PLIST substitutions:
+#### Automatic additions to the PLIST substitutions:
 ```
 PERL_VERSION = ${PERL_VERSION}
 PERL_VER     = ${PERL_VER}
