@@ -55,6 +55,22 @@ PHP_MODNAME      : Set module's name (default is the $NAMEBASE with the phpXX- p
 ```
 
 ### Ravenadm Incorporation
+```
+if arguments contains at least one of "build", "phpize", "ext", "zend":
+   BUILD_DEPENDS+=     phpXX:dev:std
+   BUILDRUN_DEPENDS+=  phpXX:primary:std
+else:
+   RUN_DEPENDS+=       phpXX:primary:std
+
+if arguments contain at least one of "phpize", "ext", "zend":
+   BUILD_DEPENDS+=     autoconf:primary:std
+
+for each extension:
+   if arguments contain "build" or "ext":
+       BUILD_DEPENDS+= phpXX-<extension>:single:std
+   else:
+       RUN_DEPENDS+=   phpXX-<extension>:single:std
+```
 
 ***
 [Back to Modules List](../wiki/Chapter-10)
