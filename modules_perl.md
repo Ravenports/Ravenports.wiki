@@ -2,17 +2,22 @@ Module: perl
 
 ### Arguments
 
-none | [ "configure" | "build" | "run" | "buildmod" | "buildmodtiny" ] | 536 | 538 
+* none 
+* [ "configure" | "build" | "run" ] 
+* ["buildmod" | "buildmodtiny" ]
+* [ 538 | 540 ] 
 
-* none  (just sets BUILDRUN_DEPENDS with default version of perl)
-* "configure" (implies build & run)
-* "build" (do not use with configure or run)
-* "run"   (do not use with configure or build)
-* "buildmod" (implies build, do not use with buildmodtiny)
-* "buildmodtiny" (implies build, do not use with buildmod)
-* 536   (specify perl-536 for build/run)
-* 538   (specify perl-538 for build/run)
-          
+```
+none           (just sets BUILDRUN_DEPENDS with default version of perl)
+"configure"    (implies build & run)
+"build"        (do not use with configure or run)
+"run"          (do not use with configure or build)
+"buildmod"     (implies build, do not use with buildmodtiny)
+"buildmodtiny" (implies build, do not use with buildmod)
+"538"          (specify perl-536 for build/run)
+"540"          (specify perl-538 for build/run)
+```   
+       
 ### Description
 
 This module handles the building of perl modules, but not for the perl interpret ports.
