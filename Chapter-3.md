@@ -695,6 +695,19 @@ Requirements: optional, but must be set to positive integer if defined.
 
 ## Staging-related components
 
+### PREFIX
+
+The PREFIX is the top-level directory that package files are intended to be installed.
+The default value of PREFIX is ${LOCALBASE} which is set to "/raven".  This prefix rarely needs to be changed.
+One legitimate reason to change the prefix is to support multiple concurrent versions of a port, e.g. gcc13 and gcc14:
+```
+PREFIX=                        {{LOCALBASE}}/gcc14
+```
+So gcc13 would be installed at under /raven/gcc13 and gcc14 files would be under /raven/gcc14.
+
+In theory ${LOCALBASE} could be set to other than "/raven" such as "/opt" or "/usr/local", but this has never been
+tested.
+
 ### SKIP_INSTALL
 
 If there is nothing to install by the main do-install target, the SKIP_INSTALL variable has to be set to "yes".  This skips the do-install target but all other targets in the stage sequence are still enabled.
