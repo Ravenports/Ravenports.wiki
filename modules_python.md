@@ -55,9 +55,35 @@ PYTHON_PLATFORM       Python's idea of the OS release.
                       after a certain target has been built.
 ```
 
+#### PLIST substitutions
+```
+PYTHON_INCLUDEDIR   = ${PYTHON_INCLUDEDIR:S;${PREFIX}/;;}
+PYTHON_LIBDIR       = ${PYTHON_LIBDIR:S;${PREFIX}/;;}
+PYTHON_PLATFORM     = ${OPSYS:tl}${MAJOR:R}
+PYTHON_PYOEXTENSION = opt-1.pyc
+PYTHON_SITELIBDIR   = ${PYTHON_SITELIBDIR:S;${PREFIX}/;;}
+PYTHON_SUFFIX       = ${PYTHON_SUFFIX}
+PYTHON_VER          = ${PYTHON_VER}
+PYTHON_VERSION      = python${PYTHON_VER}
+PYTHON_MAJOR_VER    = ${PYTHON_MAJOR_VER}
+PYTHON_ABIVER       = ${PYTHON_ABIVER}
+```
+
 ### Ravenadm Incorporation
 ```
-x
+BUILD_DEPENDS+=       python3XX:dev:std
+
+if arguments contain "build":
+   BUILD_DEPENDS+=    python3XX:primary:std
+else:
+   BUILDRUN_DEPENDS+= python3XX:primary:std
+
+if arguments contain "wheel":
+   BUILD_DEPENDS+=    python-pip:single:vXX
+
+if arguments contain "sutools":
+   BUILD_DEPENDS+=    python-setuptools:single:vXX
+
 ```
 ***
 [Back to Modules List](../wiki/Chapter-10)
