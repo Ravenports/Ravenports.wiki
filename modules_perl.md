@@ -20,7 +20,7 @@ none           (just sets BUILDRUN_DEPENDS with default version of perl)
        
 ### Description
 
-This module handles the building of perl modules, but not for the perl interpret ports.
+This module handles the building of perl modules, but not for the perl interpreter ports.
 
 #### Read-only Make variables set by this module
 ```
