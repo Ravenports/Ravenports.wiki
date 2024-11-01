@@ -57,7 +57,39 @@ SITE_MAN3       Absolute path to site-specific man3 pages
                 definition: ${PREFIX}/${SITE_MAN3_REL}
 ```
 
+Automatic additions to the PLIST substitutions:
+```
+PERL_VERSION = ${PERL_VERSION} \
+PERL_VER     = ${PERL_VER} \
+PERL5_MAN1   = ${SITE_MAN1_REL} \
+PERL5_MAN3   = ${SITE_MAN3_REL} \
+SITE_PERL    = ${SITE_PERL_REL} \
+SITE_ARCH    = ${SITE_ARCH_REL}
+```
+
 ### Ravenadm Incorporation
+```
+if perl_ARGS contain ("buildmod" or "buildmodtiny"), but not "run":
+BUILD_DEPENDS+=	    perl-5.XX:primary:std
+
+if perl_ARGS contain "run" and "buildmod" or "buildmodtiny"):
+BUILDRUN_DEPENDS+=  perl-5.XX:primary:std
+
+if perl ARGS contain only "configure" or are empty.
+BUILDRUN_DEPENDS+=  perl-5.XX:primary:std
+
+if perl_ARGS contain only "run"
+RUN_DEPENDS+=       perl-5.XX:primary:std
+
+if perl_ARGS contain only "build"
+BUILD_DEPENDS+=     perl-5.XX:primary:std
+
+if perl_ARGS contain "buildmod"
+BUILD_DEPENDS+=     perl-Module-Build:single:5XX
+
+if perl_ARGS contain "buildmodtiny"
+BUILD_DEPENDS+=     perl-Module-Build-Tiny:single:5XX
+```
 
 ***
 [Back to Modules List](../wiki/Chapter-10)
