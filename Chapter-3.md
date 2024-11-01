@@ -846,12 +846,28 @@ Requirements: optional single string
 
 ## Info files
 
-If the package needs to install GNU info files, list them in INFO (without the trailing .info), one entry per document. These files are assumed to be installed to PREFIX/INFO_PATH. Change INFO_PATH if the package uses a different location. However, this is not recommended. These entries contain just the path relative to PREFIX/INFO_PATH. Appropriate installation/de-installation code will be automatically added to the manifest before package registration. Each variable must be prefixed by the subpackage target plus a colon. For example, lang/gcc34 installs info files to PREFIX/INFO_PATH/gcc34, and INFO will be something like this:
+If the package needs to install GNU info files, list them in INFO (without the trailing .info), one entry per document. These files are assumed to be installed to ${PREFIX}/${INFO_PATH}/${INFO_SUBDIR}. Change INFO_PATH if the package uses a different location. However, this is not recommended. These entries contain just the path relative to ${PREFIX}/${INFO_PATH}/${INFO_SUBDIR}. Appropriate installation/de-installation code will be automatically added to the manifest before package registration. Each variable must be prefixed by the subpackage target plus a colon. For example, lang/gcc34 installs info files to ${PREFIX}/${INFO_PATH}/${INFO_SUBDIR}/gcc34, and INFO will be something like this:
 
 ```
-INFO=                  clang:gcc34/cpp clang:gcc34/cppinternals fortran:gcc34/g77 ...
+INFO=                  clang:gcc34/cpp clang:gcc34/cppinternals fortran:gcc34/g77
 ```
+Using INFO_SUBDIR, this example could be changed to:
+```
+INFO_SUBDIR=           gcc34
+INFO=                  clang:cpp clang:cppinternals fortran:g77
+```
+
+Note that it's a convention to have a subpackage named "info" and to place the pages in that subpackage, so the example below is more modern.
 Requirement: If a subdirectory is used, all INFO entries must use the same exact subdirectory.
+
+The default value of INFO_PATH is "share/info".  An example of overriding that:
+```
+INFO_PATH=             share/emacs/info
+INFO=                  info:ada-mode
+                       info:auth
+                       info:autotype
+```
+
 
 ## Conditional variables
 
