@@ -35,7 +35,7 @@ USES=                   shebangfix
 SHEBANG_GLOB=           *.py hpps pstotiff
 ```
 
-### Example of SHEBANG_ADD_SH usage:
+#### Example of SHEBANG_ADD_SH usage:
 This will fix Bourne shell scripts that a lacking the shebang.
 ```
 USES=                   shebangfix
