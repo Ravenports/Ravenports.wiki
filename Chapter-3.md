@@ -1128,12 +1128,34 @@ to accomplish that.
 
 ## Test phase variables
 
+There is the possibility to create user-defined tests of the ports that would execute after the STAGE phase.
+The TEST phase does not run normally.  It has to be forced by defining "SELFTEST" in the environment before executing
+"ravenadm test" command.  If the test fails, the port build fails.
+
 ### TEST_TARGET
-tbw
+
+The TEST_TARGET definition is mandatory to activate the user defined test.
+This is the makefile target that controls the test, e.g.:
+```
+TEST_TARGET=            check
+```
+
 ### TEST_ARGS
-tbw
+
+The TEST_ARGS parameter is passed thought the command line when make runs the TEST_TARGET.
+These arguments are optional and are blank by default.  Example:
+```
+TEST_ARGS=           TESTOPTS=-j{{MAKE_JOBS_NUMBER}}
+```
+
 ### TEST_ENV
-tbw
+
+The TEST_ENV parameter modifies the environment during the TEST phase.
+It is a blank string by default, but the user can define it, e.g.:
+```
+TEST_ENV=            {{MAKE_ENV}}
+```
+
 
 | Previous Chapter: [Making a New Port](../wiki/Chapter-2) | [home](Ravenporters_Guide) | Next Chapter: [Descriptions](../wiki/Chapter-4)  |
 | ----- |:-----:| -----:|
