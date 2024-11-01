@@ -1093,6 +1093,16 @@ automatically build the manifests.  It should never be manually set.
 This boolean setting is reserved for ports that form the Ravenports infrastructure.  Setting this effectively blocks the port from appearing
 on Repology reports for Ravenports because they are by definition unique.  This setting is reserved for the Ravenports architects.
 
+### SKIP_CCACHE
+
+The boolean setting blocks the use of CCACHE which is automatically turned on when the [I] setting is configured on ravenadm.
+For example:
+```
+[I] Compiler cache directory   /var/cache/ccache-raven
+```
+It is extremely rare to find a port that needs CCACHE to be actively disabled, but if one is found, setting SKIP_CCACHE is how
+to accomplish that.
+
 ## Test phase variables
 
 ### TEST_TARGET
