@@ -10,6 +10,7 @@ Module: ruby
 ### Description
 
 The module handles dependencies on the ruby interpreter.
+If the module is called on the interpreter port, the argument "interpret" must be set.
 
 #### Variables that can be set on the specification sheet:
 ```
@@ -38,9 +39,9 @@ RUBY_LIBDIR          Installation path for architecture independent libraries
 RUBY_ARCHLIBDIR      Installation path for architecture dependent libraries
                      defined: ${RUBY_LIBDIR}/${RUBY_ARCH}
 RUBY_SITELIBDIR      Installation path for site architecture independent libraries
-                     defined: ${RUBY_SITEDIR}/${RUBY_VER}
+                     defined: ${PREFIX}/lib/ruby/site_ruby/${RUBY_VER}
 RUBY_SITEARCHLIBDIR  Installation path for site architecture dependent libraries 
-                     defined: ${RUBY_SITELIBDIR}/${RUBY_ARCH}
+                     defined: ${PREFIX}/lib/${RUBY_ARCH}
 RUBY_DOCDIR          Installation path for documents
                      defined: ${PREFIX}/share/doc/${RUBY_NAME}
 RUBY_EXAMPLESDIR     Installation path for examples
@@ -51,4 +52,31 @@ RUBY_SITERIDIR       Installation path for site architecture dependent ri docume
                      defined: ${PREFIX}/share/ri/${RUBY_VER}/site
 ```
 
+#### PLIST substitutions set by module
+```
+RUBY_VERSION          = ${RUBY_VERSION}
+RUBY_VER              = ${RUBY_VER}
+RUBY_SHLIBVER         = ${RUBY_SHLIBVER}
+RUBY_ARCH             = ${RUBY_ARCH}
+RUBY_SUFFIX           = ${RUBY_SUFFIX}
+RUBY_NAME             = ${RUBY_NAME}
+RUBY_LIBDIR           = lib/ruby/${RUBY_VER}
+RUBY_ARCHLIBDIR       = lib/ruby/${RUBY_VER}/${RUBY_ARCH}
+RUBY_SITELIBDIR       = lib/ruby/site_ruby/${RUBY_VER}
+RUBY_SITEARCHLIBDIR   = lib/${RUBY_ARCH}
+RUBY_VENDORLIBDIR     = lib/ruby/vendor_ruby/${RUBY_VER}
+RUBY_VENDORARCHLIBDIR = lib/ruby/vendor_ruby/${RUBY_VER}/${RUBY_ARCH}
+RUBY_DOCDIR           = share/doc/${RUBY_NAME}
+RUBY_EXAMPLESDIR      = share/examples/${RUBY_NAME}
+RUBY_RIDIR            = share/ri/${RUBY_VER}/system
+RUBY_SITERIDIR        = share/ri/${RUBY_VER}/site
+```
+
 ### Ravenadm Incorporation
+```
+if arguments do not contain "interpret":
+   if arguments contain "build":
+      BUILD_DEPENDS+=    rubyXX:primary:std
+   else:
+      BUILDRUN_DEPENDS+= rubyXX:primary:std
+```
