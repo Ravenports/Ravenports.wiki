@@ -467,6 +467,16 @@ EXTRACT_WITH_LHA=     3
 ```
 Requirements: optional, no default.
 
+
+### EXTRACT_DEB_PACKAGE
+
+If the distribution file is a Debian package, it can be extracted using the "ar" tool that is part of the ports compiler toolchain. See EXTRACT_DEB_PACKAGE to the distribution file index.
+
+```
+EXTRACT_DEB_PACKAGE=    2
+```
+Requirements: optional, no default
+
 ### EXTRACT_HEAD / EXTRACT_TAIL
 
 These setting provide exact control over the extraction of a specific distribution file.  The concept of operation is "(cd ${WRKDIR} && ${EXTRACT_HEAD[x]} ${path-to-distribution-file} ${EXTRACT_TAIL[x]}".  These values are normally taken care of by ravenports, so it's rare to need to set these.  You should always set both; they are a pair.  The index has to match one of the items of ${DF_INDEX}.
