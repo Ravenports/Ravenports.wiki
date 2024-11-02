@@ -2,6 +2,52 @@
 
 This section explains special handling and common things to consider when creating a port.
 
+## Setting port-specific users and groups
+
+Ravenports provides the ability to automatically create groups and users during the installation of packages.
+This is done by script execution during package extraction, so the script has to be attached to a specific subpackage.
+
+#### GROUPS
+
+This parameter is a list of groups to be created (if necessary) during package installation.  
+Typically it only lists one group, but there is no limit. Example:
+```
+GROUPS=                 postfix maildrop mail
+```
+The group must exist in the Mk/Templates/GID.ravenports file before it can used in the specification file.
+
+#### USERS
+
+This parameter is a list of users to be created (if necessary) during package installation.  
+Typically it only lists one user, but there is no limit. Example:
+```
+USERS=                  dovecot dovenull
+```
+The user must exist in the Mk/Templates/UID.ravenports file before it can used in the specification file.
+
+#### USERGROUP_SPKG
+
+This parameter designates one subpackage that is responsible for creating the users and groups.
+Ideally it should be the package containing files owned by those users and groups.  Example:
+```
+USERGROUP_SPKG=         primary
+```
+
+#### New groups and users
+The groups are defined within Mk/Templates/GID.ravenports file.  There is one group definition
+per line, and the format is "<group>:*:<gid>".  The gid number starts with 60000 but there is a
+per-platform offset.  For example, there's a -10,000 offset on Solaris, so each 10,000 is subtracted
+from each GID on that platform.  The GID needs to be correspond to UID, so in rare cases it may be
+necessary to skip GIDs to make that happen.  The convention is to increment the last defined GID
+for new entries.
+
+The users are defined within Mk/Templates/UID.ravenports file.  There is one user definition
+per line, and the format is "<user>:*:<uid>::0:0:<full name>:<home directory>:<shell>".
+The uid number starts with 60000 and there is a corresponding gid with the same number usually.
+The convention is to increment the last defined UID for new entries.
+
+New users and groups need to be approved by Ravenports architects.
+
 ## Github retrieval
 
 The distribution for many ports comes from github.  Sometimes these are official releases (with named tags) and other times pulling the repository from a specific commit hash is necessary.  This section describes how to conveniently configure the port to use an unlimited number of distribution files from github.org.
@@ -10,7 +56,7 @@ The distribution for many ports comes from github.  Sometimes these are official
 
 There must be one download group defined for each distribution file pulled from github.  If the port only has one distfile, the download group must still be called "main" as with any port.
 
-### SITES
+#### SITES
 
 The format for a github site is one of the two following patterns:
 ```
@@ -34,7 +80,7 @@ SITES[main]=            GITHUB/bapt:indexinfo:306dbc7
 ```
 SITES[main]=            GITHUB/jrmarino:synth:v1.68:new_wrkdir
 ```
-### DISTFILE 
+#### DISTFILE 
 
 The distribution file is a function of the github account, project and tagname.  All distfile from github have the following format: 
 ```
