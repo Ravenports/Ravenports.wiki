@@ -144,7 +144,7 @@ When the template version is used, SUB_FILES must contain "messages-[subpackage]
 
 SUB_FILES and SUB_LIST are useful for dynamic values in port files, such as the installation PREFIX in trigger and message templates.
 
-SUB_FILES specifies a list of files to be automatically modified. Each file in the SUB_FILES list must have a corresponding _file.in_ present in FILESDIR. A modified version will be created as ${WRKDIR}/_file_. Files defined as a value of USE_RC_SUBR are automatically added to SUB_FILES.
+SUB_FILES specifies a list of files to be automatically modified. Each file in the SUB_FILES list must have a corresponding _file.in_ present in FILESDIR. A modified version will be created as ${WRKDIR}/_file_. Files defined as a value of RC_SUBR are automatically added to SUB_FILES (see below).
 
 SUB_LIST is a list of VAR=VALUE pairs. For each pair, %%VAR%% will be replaced with VALUE in each file listed in SUB_FILES. Two common pairs are automatically defined: PREFIX and LOCALBASE. Any line beginning with @comment followed by a space, will be deleted from resulting files after a variable substitution.
 
@@ -164,6 +164,53 @@ as .putsy.conf and edit it.
 EOF
 }]
 ```
+
+####  Support for RC scripts
+
+The BSD platforms use RC Init scripts to control services.
+This is well supported on Ravenports.  These scripts are templated, and the populate script is 
+automatically installed in the designated subpackage.  Example (specification):
+```
+RC_SUBR=               aria2:tools
+```
+Example (files/aria2.in):
+```
+#!/bin/sh
+#
+# PROVIDE: aria2
+# REQUIRE: NETWORKING
+# KEYWORD: shutdown
+
+#
+# Add the following lines to /etc/rc.conf to enable aria2:
+#
+# aria2_enable="YES"
+#
+# You can define flags for aria2 running. See aria2c(1) for details.
+#
+
+. /etc/rc.subr
+
+name=aria2
+rcvar=aria2_enable
+
+command=%%PREFIX%%/bin/aria2c
+
+# read configuration and set defaults
+load_rc_config $name
+aria2_enable=${aria2_enable:-"NO"}
+aria2_config=${aria2_config:-"%%PREFIX%%/etc/aria2.conf"}
+aria2_flags=${aria2_flags:-""}
+aria2_user=${aria2_user:-"nobody"}
+aria2_group=${aria2_group:-"nobody"}
+
+required_files=${aria2_config}
+command_args="-D --conf-path=${aria2_config} ${aria2_flags}"
+
+run_rc_command "$1"
+```
+In this example, the "aria2" file will be created to be installed at **${PREFIX}/etc/rc.conf/aria2**.
+This entry will be added the manifest of the "tools" subpackage.
 
 ## Patches
 
