@@ -1101,6 +1101,16 @@ At the time of this writing, there is only one such port: Chromium.
 KAIJU=          yes
 ```
 
+### Proc filesystem support
+
+By default, the proc filesystem is not mounted on the builders.  However, if the MOUNT_PROCFS boolean variable is set, it will be.
+
+```
+MOUNT_PROCFS=           yes
+```
+
+This is known to be necessary for ports that build with the Go compiler on NetBSD.
+
 ### BLOCK_WATCHDOG
 
 This is a boolean setting that by definition can only be set to "yes".
