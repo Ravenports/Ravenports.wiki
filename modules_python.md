@@ -2,7 +2,7 @@ Module: python
 
 ### Arguments
 
-none, "build", "wheel", "sutools", [v11 | v12]
+none, "build", ["wheel", "sutools", "pep517"], [ v12 | v13 ]
 
 ### Description
 
@@ -10,6 +10,9 @@ This module handles dependencies on a python interpreter.
 
 #### Variables which can be set by the port
 ```
+PEP517_CONFIG         Options for the build backend. Must include -C or --config-setting per option.
+                      default: <empty>
+
 Note that distutils is not longer provided by python and is systematically
 being replaced.  Few ports still use it.
 
@@ -78,10 +81,17 @@ if arguments contain "build":
 else:
    BUILDRUN_DEPENDS+= python3XX:primary:std
 
-if arguments contain "wheel":
+if arguments contain "pep517":
+   BUILD_DEPENDS+=    python-pip:single:vXX
+   BUILD_DEPENDS+=    python-setuptools:single:vXX
+   BUILD_DEPENDS+=    python-wheel:single:vXX
+   BUILD_DEPENDS+=    python-build:single:vXX
+   BUILD_DEPENDS+=    python-installer:single:vXX
+
+or if arguments contain "wheel":
    BUILD_DEPENDS+=    python-pip:single:vXX
 
-if arguments contain "sutools":
+or if arguments contain "sutools":
    BUILD_DEPENDS+=    python-setuptools:single:vXX
 
 ```
