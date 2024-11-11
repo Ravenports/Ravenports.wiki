@@ -2,7 +2,7 @@ Module: python
 
 ### Arguments
 
-none, "build", ["wheel", "sutools", "pep517"], [ v12 | v13 ]
+none, "build", ["wheel", "sutools", "pep517"], [ v12 | v13 ], sqlite
 
 ### Description
 
@@ -80,6 +80,9 @@ if arguments contain "build":
    BUILD_DEPENDS+=    python3XX:primary:std
 else:
    BUILDRUN_DEPENDS+= python3XX:primary:std
+
+if arguments contain "sqlite":
+   BUILDRUN_DEPENDS+= python3XX:sqlite:std
 
 if arguments contain "pep517":
    BUILD_DEPENDS+=    python-pip:single:vXX
