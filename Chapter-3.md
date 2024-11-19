@@ -321,6 +321,7 @@ This array establishes the default options for the main variant.  The user can m
 | dragonfly | These options are set "ON" if OPSYS is "DragonFly".
 | netbsd    | These options are set "ON" if OPSYS is "NetBSD"
 | openbsd   | These options are set "ON" if OPSYS is "OpenBSD"
+| midnightbsd | These options are set "ON" if OPSYS is "MidnightBSD"
 | linux     | These options are set "ON" if OPSYS is "Linux"
 | sunos     | These options are set "ON" if OPSYS is "SunOS"
 | darwin    | These options are set "ON" if OPSYS is "Darwin"
