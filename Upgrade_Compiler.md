@@ -4,6 +4,44 @@ These instructions assume ravenadm has already been updated with the last ports 
 and/or binutils and that the task is to rebuild a fresh set of packages on a supported platform.
 Obviously this package set includes updated compiler/binutils/toolchain packages.
 
+### Latest rvn-based procedure
+
+1. Build latest version of ravenadm that changed the primary gcc and binutil versions
+1. Set "SKIPCCRUN=1" at .cshrc of user
+1. exit and log back in (verify SKIPCCRUN is set in environment)
+1. **ravenadm test ravensys-binutils**
+1. **ravenadm test ravensys-gcc**
+1. **ravenadm test ravensys-toolchain**
+1. **ravenadm generate-repository**
+1. move /raven/share/raven/toolchain -> /raven/share/raven/toolchain.old
+1. **rvn remove ravensys-toolchain**  (file not found errors expected)
+1. **rvn install ravensys-toolchain** (assumes rvn configured ravenadm output as primary repo)
+1. comment out "SKIPCCRUN" definition at user's .cshrc
+1. exit and log back in (verify SKIPCCRUN is NOT set in environment)
+1. manually exact ravenadm using **xrvn -o /tmp -x <path-to-ravenadm~primary spkg>
+1. manually replace /raven/bin/ravenadm with new version of ravenadm (rename old version first)
+1. clear ccache directory or create blank one
+1. Create a new ravenadm profile copying the current one and updating ccache directory and having new package directory
+1. Switch to new profile
+1. **rvn clean -a** to delete package cache
+1. **ravenadm test ravensys-binutils**
+1. **ravenadm test ravensys-gcc**
+1. **ravenadm test ravensys-toolchain**
+1. **ravenadm generate-repository**
+1. update rvn repo definition to point to new local repository
+1. **rvn remove ravensys-toolchain**
+1. **rvn install ravensys-toolchain**
+1. **ravenadm test ravensys-root-<opsys>**
+1. **ravenadm generate-repository**
+1. **rvn remove ravensys-root~**
+1. **rvn install ravensys-root~**
+1. **ravenadm test-incremental** (to rebuild all packages with new toolchain)
+
+
+---
+
+# everything below is archived (pre-rvn)
+
 ### Latest procedure
 
 
