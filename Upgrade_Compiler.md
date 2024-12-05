@@ -18,7 +18,7 @@ Obviously this package set includes updated compiler/binutils/toolchain packages
 1. **rvn install ravensys-toolchain** (assumes rvn configured ravenadm output as primary repo)
 1. comment out "SKIPCCRUN" definition at user's .cshrc
 1. exit and log back in (verify SKIPCCRUN is NOT set in environment)
-1. manually exact ravenadm using **xrvn -o /tmp -x <path-to-ravenadm~primary spkg>
+1. manually exact ravenadm using **xrvn -o /tmp -x <path-to-ravenadm~primary spkg>**
 1. manually replace /raven/bin/ravenadm with new version of ravenadm (rename old version first)
 1. clear ccache directory or create blank one
 1. Create a new ravenadm profile copying the current one and updating ccache directory and having new package directory
