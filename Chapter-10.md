@@ -86,6 +86,7 @@ USES=                  pgsql:9.3+ cpe python:2.7,build
 * [qt5](modules_qt5)
 * [qt6](modules_qt6)
 * [readline](modules_readline)
+* [rootca](modules_rootca)
 * [ruby](modules_ruby)
 * [schemas](modules_schemas)
 * [scons](modules_scons)
