@@ -17,7 +17,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | lsof | Predrag P. | server essentials (os-specific, REP:41) requires kernel sources for FBSD, not supported on DF|
 | unison | Predrag P. | requires ocaml |
 | duplicity | Predrag P. | trivial |
-| darktable | Uwe M. | desktop |
 | docbook-utils | Uwe M. | desktop |
 | dvd+rw-tools | Uwe M. | desktop |
 | eclipse | Uwe M. | JAVA!! |
@@ -34,7 +33,6 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ikiwiki | Aleksej L. | |
 | iced-tea | Antonio O. ||
 | mplayer | Antonio O. ||
-| vlc | Antonio O. | REP:46 |
 | calibre | kerma | ebook manager and reader|
 | seamonkey | kerma | alternate web browser|
 | rkward-kde | kerma | qt based frontend for the R statistical environment|
@@ -143,6 +141,8 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | ~openjdk~ | Leonid B. / Antonio O. | Java! |
 | ~gnustep~ | brenuga | Gnu implementation of OpenStep / Cocoa GUI|
 | ~graphics/okular~ | Peeter M.  | for desktop |
+| ~darktable~ | Uwe M. | desktop |
+| ~vlc~ | Antonio O. | REP:46 |
 
 
 ## Unfulfilled requests of Leonid B (who has moved on)
