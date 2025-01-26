@@ -991,6 +991,24 @@ EXRUN[cdb]=                 tinycdb:primary:std
 EXRUN[tools]=               primary
 ```
 
+A new feature is limit "extra" run dependencies to a specific variant or a specific operating system.
+To limit to a non-standard variant, add a trailing "/< variant >".
+
+```
+EXRUN[cdb]=                 tinycdb:primary:std/loaded
+EXRUN[tools]=               primary/loaded
+```
+
+To limit to an operationing system, add a trailing "/< platform >" after the variant filter.  If
+there's not limit on the variant, it would be shown with two slashes.
+
+```
+EXRUN[cdb]=                 tinycdb:primary:std/loaded/linux
+EXRUN[cdb]=                 tinycdb:primary:std//linux
+EXRUN[tools]=               primary/loaded/freebsd
+EXRUN[tools]=               primary//freebsd
+```
+
 ### Dependencies from specific providers
 
 Some ports tend to use multiple dependencies coming from the same provider, such as GNOME.
