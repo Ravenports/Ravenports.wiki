@@ -27,6 +27,7 @@ USES=                  pgsql:9.3+ cpe python:2.7,build
 * [autoreconf](modules_autoreconf)
 * [bdb](modules_bdb)
 * [bison](modules_bison)
+* [bsd](modules_bsd)
 * [bz2](modules_bz2)
 * [c++](modules_cxx)
 * [cargo](modules_cargo)
