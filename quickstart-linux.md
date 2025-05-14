@@ -24,7 +24,15 @@ Edit /etc/sudoers secure_path to add /raven directories, e.g.
 ```
 Defaults   secure_path = /sbin:/bin:/usr/sbin:/usr/bin:/raven/sbin:/raven/bin
 ```
-## Build packages from source
+
+## Update search path for ravenports packages
+
+Create /etc/profile.d/searchraven.sh
+```
+PATH=$PATH:/raven/sbin:/raven/bin
+```
+
+# Build packages from source
 
 ### Obtain the Ravenports package set
 
