@@ -15,6 +15,7 @@ Typically it only lists one group, but there is no limit. Example:
 GROUPS=                 postfix maildrop mail
 ```
 The group must exist in the Mk/Templates/GID.ravenports file before it can used in the specification file.
+The group name itself must be no longer than 8 characters in length.
 
 #### USERS
 
@@ -24,6 +25,7 @@ Typically it only lists one user, but there is no limit. Example:
 USERS=                  dovecot dovenull
 ```
 The user must exist in the Mk/Templates/UID.ravenports file before it can used in the specification file.
+The user name itself must be no longer than 8 characters in length.
 
 #### USERGROUP_SPKG
 
