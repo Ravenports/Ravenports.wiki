@@ -41,6 +41,13 @@ Generally this software exists in FreeBSD ports collection, and people want the 
 | [lxde](https://wiki.lxde.org/en/Main_Page) | brenuga | Lightweight X11 Desktop Environment|
 | lang/pypy | Nick B | alternative python impl |
 | security/tripwire | John Marino | File and directory integrity checker |
+| multimedia/obs-studio | Michael Neumann | Open Broadcaster Software |
+| multimedia/shotcut | Michael Neumann | Video Cut |
+| finance/ledger | Michael Neumann | Command line accounting |
+| www/gohugo | Michael Neumann | Static Site Generator |
+| textproc/ripgrep | Michael Neumann | Command line search tool |
+
+
 
 ## Ports accomplished (removed from wishlist)
 
