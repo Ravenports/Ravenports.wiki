@@ -92,6 +92,7 @@ USES=                  pgsql:9.3+ cpe python:2.7,build
 * [schemas](modules_schemas)
 * [scons](modules_scons)
 * [shebangfix](modules_shebangfix)
+* [smf](modules_smf)
 * [solaris-funcs](modules_solaris-funcs)
 * [solfix](modules_solfix)
 * [sqlite](modules_sqlite)
