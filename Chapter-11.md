@@ -126,5 +126,36 @@ Downloading tarballs from Gitlab.com works very similarly to github.  Rather tha
 
 The tags with leading 'v' characters and plus signs will not be transformed by githab.  If the account or project has a weird character in it, it may have to be converted to URL encoding in order to get retrieval to work.
 
+## Service variable data location
+
+Typically Unix systems have standard locations for variable data.
+
+* **/var/log**: Contains system and application log files (e.g., syslog, messages, or web server logs).
+* **/var/cache**: Stores cached data from applications, such as package manager downloads or man pages, to speed up future access.
+* **/var/spool**: Holds data waiting for further processing, such as print queues, mail queues, and cron jobs.
+* **/var/lib**: Contains dynamic state information for various applications and the OS, including database files (like MySQL/PostgreSQL) and package manager status.
+* **/var/tmp**: A location for temporary files that persist across reboots, unlike the standard /tmp which is often cleared upon restart.
+* **/var/run**: Historically used for process ID (PID) files and lock files for running services (though modern systems often symlink this to /run). 
+
+For Ravenports, these are located under the prefix, i.e. **/raven**
+
+The ports need to create name-based subdirectories.  For example, using lighttpd as an example, you might have these directories created by the package:
+
+* **/raven/var/log/lighttpd**
+* **/raven/var/run/lighttpd**
+
+The cups package might define these:
+
+* **/raven/var/log/cups**
+* **/raven/var/run/cups**
+* **/raven/var/spool/cups**
+
+All the third level directories (log, run, spool, cache, etc) should have normal permissions and ownership.  However the fourth level directories (based on the package's name, should have modes of "0750".  If the package has assigned users and/or groups, the fourth-level directories should have their ownership and/or groups assigned to the package's user and group.
+
+During QA checks, any reference to /var will trigger a notice.  At some point this may change to a warning or failure.
+Any permissions on the 4th level directory (e.g. /raven/var/log/lighttpd) that is not "0750" will trigger a failure during the QA checks.
+
+As a matter of policy, don't place pid files in **/raven/var/run**.   It is better to have a dedicated 4th level directory to contain it.  For example, php-fpm83 should write the pid to **/raven/var/run/php83** instead of **/var/run** or **/raven/var/run**.
+
 | Previous Chapter: [USES modules](../wiki/Chapter-10) | [home](Ravenporters_Guide) | Next Chapter: [Testing](../wiki/Chapter-12)  |
 | ----- |:-----:| -----:|
