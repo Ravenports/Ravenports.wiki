@@ -2,8 +2,10 @@
 1. Update **Scripts/Ravenports_Mk/raven.versions.mk** file, system root version
 1. Bump **bucket_10/bmake** revision, rebuild (or update version)
 1. Bump **bucket_54/ravensys-utils** revision, rebuild
-1. Bump **bucket_B4/ravensys-root** revision, rebuild
-1. Use ravensw to uninstall ravensys-root-single-*, install rebuilt version
+1. Find the appropriate "ravensys-root-" port for the system, bump the revision and rebuild
+1. Generate a new repository
+1. Verify rvn is pointing to the locally built repository
+1. Use rvn to uninstall "ravensys-root-", then install install rebuilt version
 1. Rename profile directory, recreate directory and packages subdirectory
 1. Rebuild ravensys-root:* package
 1. Use ravensw to uninstall ravensys-root-single-*, install rebuilt version
