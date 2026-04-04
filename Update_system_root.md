@@ -6,9 +6,10 @@
 1. Generate a new repository
 1. Verify rvn is pointing to the locally built repository
 1. Use rvn to uninstall "ravensys-root-", then install install rebuilt version
-1. Rename profile directory, recreate directory and packages subdirectory
-1. Rebuild ravensys-root:* package
-1. Use ravensw to uninstall ravensys-root-single-*, install rebuilt version
+1. Rename profile's packages directory (archive)
+1. Rebuild ravensys-root-* package
+1. Generate repository again
+1. Use rvn to uninstall ravensys-root-single-*, install rebuilt version
 1. ravenadm force ravensys-binutils
 1. env SKIPCCRUN=1 ravenadm force ravensys-gcc
 1. env SKIPCCRUN=1 ravenadm build ravensys-toolchain
