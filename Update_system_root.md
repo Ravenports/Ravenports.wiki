@@ -6,7 +6,7 @@
 1. Generate a new repository
 1. Verify rvn is pointing to the locally built repository
 1. Use rvn to uninstall "ravensys-root-", then install install rebuilt version
-1. Rename profile's packages directory (archive)
+1. Rename profile's packages directory (archive) with gen1 suffix
 1. Rebuild ravensys-root-* package
 1. Generate repository again
 1. Use rvn to uninstall ravensys-root-single-*, install rebuilt version
@@ -20,9 +20,10 @@ touch /raven/share/raven/sysroot/*/usr/share/GENESIS
 1. generate repository
 1. rvn remove ravensys-toolchain
 1. rvn install ravensys-toolchain
-1. Rename profile directory, recreate directory and packages subdirectory
-1. Rebuild ravensys-root:* package
+1. delete /raven/share/raven/sysroot/*/usr/share/GENESIS
+1. Rename packages subdirectory (archive) with gen2 suffix
 1. Delete ccache directory
+1. Rebuild ravensys-root-* package
 1. ravenadm force ravensys-binutils
 1. Rename profile directory, recreate directory and packages subdirectory
 1. ravenadm force ravensys-gcc
