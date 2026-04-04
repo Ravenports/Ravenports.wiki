@@ -24,8 +24,9 @@
 1. generate repository
 1. remove, install ravensys-root
 1. ravenadm force ravensys-binutils
-1. Rename profile directory, recreate directory and packages subdirectory
 1. ravenadm force ravensys-gcc
-1. ravenadm build ravensys-toolchain
-1. ravensw remove ravensys-toolchain-single-standard
-1. ravensw add /build/ravenports/releaseXX/packages/All/ravensys-toolchain-single-standard...
+1. ravenadm force ravensys-toolchain
+1. generate repository
+1. remove, install ravensys-toolchain
+1. Rename packages subdirectory (archive) with gen3 suffix
+1. Build everything
