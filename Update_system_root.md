@@ -1,4 +1,4 @@
-1. Create new profile for the new release
+1. Create new profile for the new release, set ccache to "none"
 1. Update **Scripts/Ravenports_Mk/raven.versions.mk** file, system root version
 1. Bump **bucket_10/bmake** revision, rebuild (or update version)
 1. Bump **bucket_54/ravensys-utils** revision, rebuild
