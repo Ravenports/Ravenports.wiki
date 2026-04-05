@@ -25,7 +25,7 @@
 1. remove, install ravensys-root
 1. ravenadm force ravensys-binutils
 1. ravenadm force ravensys-gcc
-1. ravenadm force ravensys-toolchain
+1. ravenadm test ravensys-toolchain
 1. generate repository
 1. remove, install ravensys-toolchain
 1. Rename packages subdirectory (archive) with gen3 suffix
