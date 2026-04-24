@@ -6,8 +6,8 @@ none
 
 ### Description
 
-This module adds a linker flag to switch to Gold linker which is part of the
-ports binutils suite.
+This module sets LINKER=gold in the configure and build environments.
+On non-SunOS platforms, this will force the toolchain's ld to execute ld.gold.
 
 ### Ravenadm Incorporation
 
