@@ -6,7 +6,8 @@ none
 
 ### Description
 
-This module adds a linker flag to switch to using the Mold linker as well as set a build dependency for it.
+This module sets LINKER=gold in the configure and build environments.
+On non-SunOS platforms, this will force the toolchain's ld to execute /raven/bin/ld.mold.
 
 ### Ravenadm Incorporation
 ```
