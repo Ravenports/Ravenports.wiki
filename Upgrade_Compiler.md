@@ -35,7 +35,7 @@ Obviously this package set includes updated compiler/binutils/toolchain packages
 1. **ravenadm generate-repository**
 1. **rvn remove ravensys-root-**
 1. **rvn install ravensys-root-**
-1. **ravenadm test-incremental** (to rebuild all packages with new toolchain)
+1. **ravenadm test-everything** (to rebuild all packages with new toolchain)
 
 
 ---
