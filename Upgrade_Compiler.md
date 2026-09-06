@@ -31,7 +31,7 @@ Obviously this package set includes updated compiler/binutils/toolchain packages
 1. update rvn repo definition to point to new local repository
 1. **rvn remove ravensys-toolchain**
 1. **rvn install ravensys-toolchain**
-1. **ravenadm test ravensys-root-<opsys>**
+1. **ravenadm test ravensys-root-< opsys >**
 1. **ravenadm generate-repository**
 1. **rvn remove ravensys-root~**
 1. **rvn install ravensys-root~**
