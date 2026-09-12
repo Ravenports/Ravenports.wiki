@@ -7,8 +7,8 @@ Obviously this package set includes updated compiler/binutils/toolchain packages
 ### Latest rvn-based procedure
 
 1. Build latest version of ravenadm that changed the primary gcc and binutil versions
-1. Set "SKIPCCRUN=1" at .cshrc of user
-1. exit and log back in (verify SKIPCCRUN is set in environment)
+1. Set "SKIPCCRUN=1" at .cshrc of user (or .shrc on FreeBSD)
+1. exit and log back in (verify SKIPCCRUN is set in environment).  Use "su -l" on FreeBSD.
 1. **ravenadm test ravensys-binutils**
 1. **ravenadm test ravensys-gcc**
 1. **ravenadm test ravensys-toolchain**
